@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T09:44:36Z",
+ "updated_at": "2026-11-29T21:31:34Z",
  "fields": [
   "Cybersecurity",
   "Data & AI",
@@ -21,22 +21,22 @@
    "id": "eand",
    "company": "e& (Etisalat)",
    "careers_page": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 10,
-   "listed": 25,
-   "in_location": 25,
-   "it": 10,
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 1,
+   "listed": 5,
+   "in_location": 5,
+   "it": 1,
    "new": 0
   },
   {
    "id": "fortinet",
    "company": "Fortinet",
    "careers_page": "https://www.fortinet.com/corporate/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 15,
    "listed": 1079,
    "in_location": 26,
@@ -47,9 +47,9 @@
    "id": "g42",
    "company": "G42",
    "careers_page": "https://careers.g42.ai/global/en/home",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 32,
    "listed": 40,
    "in_location": 33,
@@ -60,9 +60,9 @@
    "id": "ifs",
    "company": "IFS",
    "careers_page": "https://www.ifs.com/en/about/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 27,
    "listed": 255,
    "in_location": 37,
@@ -73,22 +73,22 @@
    "id": "accenture",
    "company": "Accenture",
    "careers_page": "https://www.accenture.com/ae-en/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 33,
-   "listed": 36,
-   "in_location": 36,
-   "it": 33,
-   "new": 2
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 30,
+   "listed": 34,
+   "in_location": 34,
+   "it": 30,
+   "new": 0
   },
   {
    "id": "syscolabs",
    "company": "Sysco LABS",
    "careers_page": "https://syscolabs.lk/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 42,
    "listed": 48,
    "in_location": 48,
@@ -99,12 +99,12 @@
    "id": "presight",
    "company": "Presight",
    "careers_page": "https://careers.presight.ai/",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 2,
-   "listed": 4,
-   "in_location": 4,
+   "listed": 3,
+   "in_location": 3,
    "it": 2,
    "new": 0
   },
@@ -112,9 +112,9 @@
    "id": "khazna",
    "company": "Khazna Data Centers",
    "careers_page": "https://khaznadatacenters.com/careers/",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 0,
    "listed": 6,
    "in_location": 6,
@@ -125,12 +125,12 @@
    "id": "m42",
    "company": "M42",
    "careers_page": "https://careers.m42.ae/jobs",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 2,
-   "listed": 81,
-   "in_location": 81,
+   "listed": 77,
+   "in_location": 77,
    "it": 2,
    "new": 0
   },
@@ -138,22 +138,22 @@
    "id": "astratech",
    "company": "Astra Tech",
    "careers_page": "https://careers.astratech.ae/jobs",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 4,
-   "listed": 20,
-   "in_location": 18,
-   "it": 4,
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 3,
+   "listed": 19,
+   "in_location": 17,
+   "it": 3,
    "new": 0
   },
   {
    "id": "amazon",
    "company": "Amazon",
    "careers_page": "https://www.amazon.jobs/content/en/locations/united-arab-emirates",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 33,
    "listed": 143,
    "in_location": 143,
@@ -164,9 +164,9 @@
    "id": "apple",
    "company": "Apple",
    "careers_page": "https://jobs.apple.com/en-ae/search?location=united-arab-emirates-ARE",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 0,
    "listed": 56,
    "in_location": 29,
@@ -177,35 +177,35 @@
    "id": "edge",
    "company": "EDGE",
    "careers_page": "https://careers.edgegroup.ae/go/View-All-Jobs/4166222/",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 47,
-   "listed": 185,
-   "in_location": 185,
-   "it": 47,
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 46,
+   "listed": 179,
+   "in_location": 179,
+   "it": 46,
    "new": 0
   },
   {
    "id": "adnoc",
    "company": "ADNOC",
    "careers_page": "https://jobs.adnoc.ae/us/en/search-results",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 3,
-   "listed": 72,
-   "in_location": 72,
-   "it": 3,
-   "new": 0
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 4,
+   "listed": 68,
+   "in_location": 68,
+   "it": 4,
+   "new": 2
   },
   {
    "id": "michaelpage",
    "company": "Michael Page (recruiter)",
    "careers_page": "https://www.michaelpage.ae/jobs/technology/united-arab-emirates",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 16,
    "listed": 27,
    "in_location": 27,
@@ -216,12 +216,12 @@
    "id": "fab",
    "company": "First Abu Dhabi Bank (FAB)",
    "careers_page": "https://www.bankfab.com/en-ae/about-fab/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 8,
-   "listed": 83,
-   "in_location": 80,
+   "listed": 73,
+   "in_location": 70,
    "it": 8,
    "new": 0
   },
@@ -229,48 +229,48 @@
    "id": "altayer",
    "company": "Al Tayer Group",
    "careers_page": "https://www.altayer.com/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 2,
-   "listed": 93,
-   "in_location": 93,
-   "it": 2,
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 1,
+   "listed": 81,
+   "in_location": 81,
+   "it": 1,
    "new": 0
   },
   {
    "id": "maf",
    "company": "Majid Al Futtaim",
    "careers_page": "https://careers.majidalfuttaim.com/global/en/home",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 17,
-   "listed": 252,
-   "in_location": 159,
-   "it": 17,
-   "new": 0
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 18,
+   "listed": 250,
+   "in_location": 160,
+   "it": 18,
+   "new": 1
   },
   {
    "id": "nyuad",
    "company": "NYU Abu Dhabi",
    "careers_page": "https://nyuad.nyu.edu/en/about/careers.html",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
-   "it_jobs": 1,
+   "last_ok_at": "2026-11-29T21:31:34Z",
+   "it_jobs": 0,
    "listed": 20,
    "in_location": 20,
-   "it": 1,
+   "it": 0,
    "new": 0
   },
   {
    "id": "salt",
    "company": "SALT (recruiter)",
    "careers_page": "https://welovesalt.com/job-category/united-arab-emirates",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 13,
    "listed": 13,
    "in_location": 13,
@@ -281,9 +281,9 @@
    "id": "charterhouse",
    "company": "Charterhouse (recruiter)",
    "careers_page": "https://www.charterhouseme.ae/jobs/information-technology",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 1,
    "listed": 1,
    "in_location": 1,
@@ -294,9 +294,9 @@
    "id": "nvidia",
    "company": "NVIDIA",
    "careers_page": "https://jobs.nvidia.com/careers",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 2,
    "listed": 2,
    "in_location": 2,
@@ -307,9 +307,9 @@
    "id": "enec",
    "company": "ENEC",
    "careers_page": "https://careers.enec.ae/search/",
-   "checked_at": "2026-11-29T09:44:36Z",
+   "checked_at": "2026-11-29T21:31:34Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T09:44:36Z",
+   "last_ok_at": "2026-11-29T21:31:34Z",
    "it_jobs": 5,
    "listed": 53,
    "in_location": 53,
@@ -319,58 +319,12 @@
  ],
  "jobs": [
   {
-   "id": "accenture:R00363432",
-   "source": "accenture",
-   "company": "Accenture",
+   "id": "adnoc:33955",
+   "source": "adnoc",
+   "company": "ADNOC",
    "via": "",
-   "title": "SAP Solutions Analyst",
-   "field": "ERP & Business Apps",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, Sowwah Square - Al Sila Tower"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-29",
-   "summary": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Abu-Dhabi-Sowwah-Square---Al-Sila-Tower/SAP-Solutions-Analyst_R00363432",
-   "first_seen": "2026-11-29T09:44:36Z",
-   "description": "Role Overview\n\nWe are seeking an experienced SAP Consultant to lead and support the design, implementation, and optimisation of SAP solutions. The successful candidate will bring deep functional and/or technical expertise across SAP modules relevant to operations, including logistics, asset management, procurement, finance, and human resources. You will work closely with client stakeholders, programme managers, and technical teams to deliver mission-critical SAP solutions.\n\nKey Responsibilities\n\n• Lead end-to-end SAP implementation and support projects\n• Gather and translate complex business requirements into SAP functional and technical specifications\n• Configure, test, and deploy SAP modules in line with SAP standards and regulatory frameworks\n• Provide subject matter expertise across relevant SAP modules (listed below)\n• Liaise with stakeholders to manage expectations and drive solution adoption\n• Conduct workshops, training sessions, and user acceptance testing (UAT)\n• Ensure data integrity, security compliance, and audit readiness across all SAP environments\n• Contribute to solution architecture design and continuous improvement initiatives\n• Manage and mentor junior consultants and client-side SAP teams\n\nSAP Modules – Required Knowledge\n\nFinance & Controlling\n\n• SAP FI (Financial Accounting) – General ledger, accounts payable/receivable, asset accounting for assets\n• SAP CO (Controlling) – Cost centre accounting, internal orders, project cost tracking\n• SAP FM (Funds Management) – Budget management, commitment accounting aligned to regulatory spending controls\n• SAP GM (Grants Management) – Funding from agencies\n• SAP PSM (Public Sector Management) –Budget execution and compliance\n\nLogistics & Supply Chain\n\n• SAP MM (Materials Management) – Procurement, inventory management, catalogue management\n• SAP WM / EWM (Warehouse / Extended Warehouse Management) – Depot management, spare parts logistics\n• SAP IM (Inventory Management) – Stock control including serialised and batch-managed items\n• SAP SD (Sales & Distribution) – Inter-agency sales, cross-charging, equipment loans and returns\n• SAP TM (Transportation Management) – Movement of equipment, vehicles, and materiel\n• SAP GTS (Global Trade Services) – Export controls, dual-use goods compliance, ITAR/EAR adherence\n\nPlant Maintenance & Asset Management\n\n• SAP PM (Plant Maintenance) – Equipment maintenance scheduling, corrective and preventive maintenance\n• SAP EAM (Enterprise Asset Management) – Full lifecycle management of assets\n• SAP CS (Customer Service) – Equipment repair and return management\n\nProject & Programme Management\n\n• SAP PS (Project System) – Management of acquisition projects, capital programmes, and R&D\n• SAP PPM (Portfolio & Project Management) – Programme, resource planning, and milestone tracking\n\nHuman Resources & Workforce\n\n• SAP HCM (Human Capital Management) – personnel records, payroll, absence management\n• SAP SuccessFactors – Talent acquisition, performance management, and workforce planning\n\nQuality & Compliance\n\n• SAP QM (Quality Management) – Inspection lots, quality control, supplier qualification\n• SAP GRC (Governance, Risk & Compliance) – Access control, audit management, segregation of duties, regulatory compliance\n\nAnalytics & Reporting\n\n• SAP BW/4HANA – operational reporting and data warehousing\n• SAP Analytics Cloud (SAC) – Dashboards, KPIs, and mission readiness reporting\n\nTechnology & Integration\n\n• SAP S/4HANA – Core ERP platform (on-premise or private cloud for classified environments)\n• SAP BTP (Business Technology Platform) – Integration, automation, and app development\n• SAP PI/PO / Integration Suite – Middleware integration\n• SAP Fiori – Role-based UX for field and operational users\n\nEssential Requirements\n\n• Proven experience in delivering SAP solutions in highly regulated environments\n• Deep functional expertise in at least three of the above SAP modules\n• Understanding of procurement frameworks\n• Strong stakeholder management and communication skills at senior/executive level\n• SAP certification in one or more relevant modules (desirable)\n\nDesirable Requirements\n\n• Knowledge of ITIL, PRINCE2, or Agile delivery methodologies\n• Experience with SAP RISE or private cloud deployment\n• Background in logistics, engineering, or programme management\n\nWhat We Offer\n\n• Opportunity to work on high-impact programmes\n• Professional development and SAP certification support\n• [Pension / benefits / flexible working as applicable]\n\nAbout Accenture\nAccenture is a business reinvention and technology company. We help organizations reinvent how they operate, grow and create value, combining deep industry and functional expertise with technology, data and AI. Our more than 800,000 Reinventors work with more than 9,000 clients around the world to turn reinvention into reality. Our ambition is to be the reinvention partner of choice for our clients and to lead in the safe, widespread adoption of AI. At Accenture, you’ll grow, learn and make a difference, working alongside talented people and with leading technologies to solve some of our clients’ most complex challenges.\nVisit us at www.accenture.com\n\nEqual Employment Opportunity Statement\n\nWe believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, sexual orientation, gender identity or expression, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
-  },
-  {
-   "id": "accenture:R00363427",
-   "source": "accenture",
-   "company": "Accenture",
-   "via": "",
-   "title": "SAP Solutions Consultant",
-   "field": "ERP & Business Apps",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, Sowwah Square - Al Sila Tower"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-29",
-   "summary": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Abu-Dhabi-Sowwah-Square---Al-Sila-Tower/SAP-Solutions-Consultant_R00363427",
-   "first_seen": "2026-11-29T09:44:36Z",
-   "description": "Role Overview\n\nWe are seeking an experienced SAP Consultant to lead and support the design, implementation, and optimisation of SAP solutions. The successful candidate will bring deep functional and/or technical expertise across SAP modules relevant to operations, including logistics, asset management, procurement, finance, and human resources. You will work closely with client stakeholders, programme managers, and technical teams to deliver mission-critical SAP solutions.\n\nKey Responsibilities\n\n• Lead end-to-end SAP implementation and support projects\n• Gather and translate complex business requirements into SAP functional and technical specifications\n• Configure, test, and deploy SAP modules in line with SAP standards and regulatory frameworks\n• Provide subject matter expertise across relevant SAP modules (listed below)\n• Liaise with stakeholders to manage expectations and drive solution adoption\n• Conduct workshops, training sessions, and user acceptance testing (UAT)\n• Ensure data integrity, security compliance, and audit readiness across all SAP environments\n• Contribute to solution architecture design and continuous improvement initiatives\n• Manage and mentor junior consultants and client-side SAP teams\n\nSAP Modules – Required Knowledge\n\nFinance & Controlling\n\n• SAP FI (Financial Accounting) – General ledger, accounts payable/receivable, asset accounting for assets\n• SAP CO (Controlling) – Cost centre accounting, internal orders, project cost tracking\n• SAP FM (Funds Management) – Budget management, commitment accounting aligned to regulatory spending controls\n• SAP GM (Grants Management) – Funding from agencies\n• SAP PSM (Public Sector Management) –Budget execution and compliance\n\nLogistics & Supply Chain\n\n• SAP MM (Materials Management) – Procurement, inventory management, catalogue management\n• SAP WM / EWM (Warehouse / Extended Warehouse Management) – Depot management, spare parts logistics\n• SAP IM (Inventory Management) – Stock control including serialised and batch-managed items\n• SAP SD (Sales & Distribution) – Inter-agency sales, cross-charging, equipment loans and returns\n• SAP TM (Transportation Management) – Movement of equipment, vehicles, and materiel\n• SAP GTS (Global Trade Services) – Export controls, dual-use goods compliance, ITAR/EAR adherence\n\nPlant Maintenance & Asset Management\n\n• SAP PM (Plant Maintenance) – Equipment maintenance scheduling, corrective and preventive maintenance\n• SAP EAM (Enterprise Asset Management) – Full lifecycle management of assets\n• SAP CS (Customer Service) – Equipment repair and return management\n\nProject & Programme Management\n\n• SAP PS (Project System) – Management of acquisition projects, capital programmes, and R&D\n• SAP PPM (Portfolio & Project Management) – Programme, resource planning, and milestone tracking\n\nHuman Resources & Workforce\n\n• SAP HCM (Human Capital Management) – personnel records, payroll, absence management\n• SAP SuccessFactors – Talent acquisition, performance management, and workforce planning\n\nQuality & Compliance\n\n• SAP QM (Quality Management) – Inspection lots, quality control, supplier qualification\n• SAP GRC (Governance, Risk & Compliance) – Access control, audit management, segregation of duties, regulatory compliance\n\nAnalytics & Reporting\n\n• SAP BW/4HANA – operational reporting and data warehousing\n• SAP Analytics Cloud (SAC) – Dashboards, KPIs, and mission readiness reporting\n\nTechnology & Integration\n\n• SAP S/4HANA – Core ERP platform (on-premise or private cloud for classified environments)\n• SAP BTP (Business Technology Platform) – Integration, automation, and app development\n• SAP PI/PO / Integration Suite – Middleware integration\n• SAP Fiori – Role-based UX for field and operational users\n\nEssential Requirements\n\n• Proven experience in delivering SAP solutions in highly regulated environments\n• Deep functional expertise in at least three of the above SAP modules\n• Understanding of procurement frameworks\n• Strong stakeholder management and communication skills at senior/executive level\n• SAP certification in one or more relevant modules (desirable)\n\nDesirable Requirements\n\n• Knowledge of ITIL, PRINCE2, or Agile delivery methodologies\n• Experience with SAP RISE or private cloud deployment\n• Background in logistics, engineering, or programme management\n\nWhat We Offer\n\n• Opportunity to work on high-impact programmes\n• Professional development and SAP certification support\n• [Pension / benefits / flexible working as applicable]\n\nAbout Accenture\nAccenture is a business reinvention and technology company. We help organizations reinvent how they operate, grow and create value, combining deep industry and functional expertise with technology, data and AI. Our more than 800,000 Reinventors work with more than 9,000 clients around the world to turn reinvention into reality. Our ambition is to be the reinvention partner of choice for our clients and to lead in the safe, widespread adoption of AI. At Accenture, you’ll grow, learn and make a difference, working alongside talented people and with leading technologies to solve some of our clients’ most complex challenges.\nVisit us at www.accenture.com\n\nEqual Employment Opportunity Statement\n\nWe believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, sexual orientation, gender identity or expression, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
-  },
-  {
-   "id": "astratech:8694256",
-   "source": "astratech",
-   "company": "Astra Tech",
-   "via": "",
-   "title": "Senior Data Engineer",
-   "field": "Data & AI",
+   "title": "Senior Program Manager, Digital Strategy",
+   "field": "Product & Project",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "countries": [
@@ -379,13 +333,59 @@
    "locations": [
     "Abu Dhabi, United Arab Emirates"
    ],
-   "workplace_type": "",
-   "category": "Quantix Engineering",
-   "posted_date": "2026-11-10",
-   "summary": "",
-   "url": "https://careers.astratech.ae/jobs/8694256-senior-data-engineer",
-   "first_seen": "2026-11-28T21:28:45Z",
-   "description": "About the Role\n\nWe are looking for a Senior Data Engineer to join our growing data team and take ownership of our financial data warehouse, real-time data platform and data governance initiatives.\n\nYou will work across DWH architecture, real-time streaming, data quality and financial data modelling, supporting critical risk, transaction and business intelligence use cases.\n\nResponsibilities\n\n•\nDesign and develop the Financial Data Warehouse, covering ODS, DWD, DWS and ADS layers.\n\n•\nBuild scalable data models across users, transactions, repayments and risk domains.\n\n•\nDesign and develop real-time data pipelines using Kafka and Flink.\n\n•\nSupport real-time risk features, transaction monitoring and operational dashboards.\n\n•\nEnsure consistency between batch and real-time data through unified architectures.\n\n•\nEstablish a Single Source of Truth (SSOT) for key business KPIs.\n\n•\nBuild data governance, metadata and data quality frameworks.\n\n•\nImplement automated monitoring and quality checks across batch and streaming pipelines.\n\nRequirements\n\n•\n5+ years of experience in Data Engineering / Big Data development.\n\n•\nStrong hands-on experience with Hive, Spark and Flink.\n\n•\nStrong understanding of DWH architecture and ODS / DWD / DWS / ADS layering.\n\n•\nProduction experience with Kafka, Flink or similar streaming technologies.\n\n•\nExperience with state management, exactly-once processing and late-arriving data.\n\n•\nStrong experience in ETL, data modelling and optimisation.\n\n•\nExperience building data governance and data quality frameworks.\n\n•\nMandatory: Strong experience within banking, fintech, payments, lending, credit or financial risk.\n\n•\nGood understanding of loan origination, repayments, delinquency and risk data."
+   "workplace_type": "External",
+   "category": "Other",
+   "posted_date": "2026-11-23",
+   "summary": "We are looking for a Senior Program Manager, Digital Strategy to act as the enterprise orchestrator, converting digital strategy into impactful outcomes across multiple entities. Lead the design and delivery of complex, cross-entity digital programmes, synthesising executive vision into actionable roadmaps. Ideal for experienced professionals with a strong background in digital strategy and programme management.",
+   "url": "https://jobs.adnoc.ae/us/en/job/33955",
+   "first_seen": "2026-11-29T21:31:34Z",
+   "description": "JOB PURPOSE:\n\nActs as ADNOC’s enterprise orchestrator and value guardian, entrusted to convert the Group’s digital strategy into measurable, high-impact outcomes across multiple entities. Mandated to architect, govern, and accelerate the delivery of complex, cross-entity digital programs, this role synthesizes executive vision into actionable program roadmaps, robust governance frameworks, and sustained value realization. As the principal execution advisor to the Manager/VP, Group Digital Strategy & Transformation, the Senior Program Manager steers investment choices, adjudicates trade-offs, and de-risks execution commanding enterprise influence through program boards, investment councils, and design authorities.\n\nInstitutionalizes program excellence by embedding standardized stage gates, OKRs, benefits ledgers, lean portfolio management, secure-by-design, and policy/control-as-code guardrails compressing time-to-value, elevating predictability, and safeguarding license-to-operate. Accountable for P&L-relevant benefits realization, schedule and cost predictability, risk posture, and adoption outcomes, the Senior Program Manager directly strengthens ADNOC’s competitiveness, resilience, and digital leadership by ensuring every digital program is traceably linked to strategic value and enterprise transformation.\n\nKEY ACCOUNTABILITIES:\n\nJob Specific:\n\nBusiness Strategy:\n\n· Translate, architect, and operationalize ADNOC’s enterprise digital strategy into robust, actionable program roadmaps defining and validating clear value hypotheses, establishing rigorous and measurable KPIs/OKRs, and mapping complex cross-entity dependencies to guarantee seamless alignment with the Group’s enterprise blueprint, regulatory imperatives, and transformation priorities.\n\n· Advise, influence, and secure pivotal decisions at program boards and steering committees on program scope, funding allocation, sequencing, and risk appetite delivering decision-grade options underpinned by quantified benefits, cost-benefit analyses, and risk profiles to empower informed, value-driven executive choices and strategic trade-offs.\n\n· Integrate, synchronize, and optimize multi-domain portfolios including Data, Cybersecurity, Cloud & Advanced Computing, Connectivity & Industrial Communications, and Applications eliminating duplication, rationalizing investments, and maximizing enterprise-wide reuse, interoperability, and synergies to accelerate value realization, drive operational excellence, and amplify ADNOC’s strategic impact.\n\n· Develop and operationalize comprehensive digital strategy and transformation roadmaps that support the Group’s long-term vision, corporate priorities, business goals, and sustainability objectives.\n\n· Analyze market dynamics, emerging technology trends, and internal digital capabilities to shape strategic direction, prioritize opportunities, and inform investment decisions.\n\n· Lead the design and implementation of enterprise-scale digital programs, integrating cross-functional portfolios and coordinating dependencies across Group entities and business functions.\n\n· Advise and influence executive stakeholders by presenting decision-grade business cases, risk assessments, investment options, and value-realization plans.\n\n· Institutionalize best practices in strategy execution, including OKR management, benefits tracking, lean portfolio management, stage-gate governance, and continuous value assurance.\n\n· Oversee performance measurement, executive reporting, benefits realization, and continuous improvement across the portfolio of digital initiatives.\n\n· Evaluate emerging technologies, including artificial intelligence, automation, cloud, advanced analytics, and the Internet of Things, and lead relevant assessments, experiments, and proof-of-concepts.\n\n· Define target operating models, priority digital capabilities, governance arrangements, and organizational changes required to enable effective strategy execution and sustainable adoption.\n\n· Mentor and guide cross-functional teams in digital strategy, value management, portfolio governance, and program delivery, strengthening enterprise capability and execution discipline.\n\n· Monitor the external technology landscape and assess its strategic relevance to ensure that digital investments remain aligned with the organization’s objectives, risk appetite, and enterprise architecture.\n\nGeneric:\n\nSupervision\n\n· Plan, supervise and coordinate all activities in the assigned area to meet functional objectives.\n\n· Train and develop the assigned staff on relevant skills to enable them to become proficient on the job and deliver the respective section objectives.\n\nBudgets\n\n· Provide input for preparation of the Function/Division/Department/Section budgets, assist in the implementation of the approved Budget, and work plans to deliver objectives.\n\n· Investigate and highlight any significant variances to support effective performance and cost control.\n\nPolicies, Systems, Processes & Procedures\n\n· Implement approved Function/Division/Department/Section policies, processes, systems, standards and procedures in order to support execution of the work programs in line with Company and International standards.\n\nPerformance Management\n\n· Contribute to the achievement of the approved Performance Objectives for the Function/Division/Department/ Section in line with the Company Performance framework.\n\nInnovation and Continuous Improvement\n\n· Design and implement new tools and techniques to improve the quality and efficiency of operational processes.\n\n· Identify improvements in internal processes against best practices in pursuit of greater efficiency in line with best industry standards in order to define intelligent solutions for issues confronting the function.\n\nHealth, Safety, Environment (HSE) and Sustainability\n\n· Comply with relevant HSE policies, procedures, controls, applicable legislation, and sustainability guidelines in line with international standards, best practices and ADNOC Code of Practices.\n\nReports\n\n· Provide inputs to prepare Function/Division/Department/Section MIS and progress reports for Company Management.\n\nCOMMUNICATION & WORKING RELATIONSHIP:\n\nInternal:\n\n•\nVP, Group Digital Strategy & Transformation; Group Digital Executive leadership.\n\n•\nEnterprise & Domain Architecture, Cybersecurity (CISO/Assurance), Data Office, Cloud & Advanced Computing, Connectivity & Industrial Comms, Applications Delivery.\n\n•\nPMO/Portfolio Office, Finance, Procurement, Legal & Compliance, HSE/Operations, Risk & Internal Audit.\n\n•\nGroup Company CIOs/Business Directors and product/platform owners\n\nExternal:\n\n•\nStrategic advisors/consultancies; hyperscalers and OEMs; systems integrators and delivery partners.\n\n•\nExternal auditors/assessors; standards bodies and regulator interfaces (as required).\n\nQUALIFICATIONS, EXPERIENCE, KNOWLEDGE & SKILLS:\n\nMinimum Qualification\n\n•\nBachelor’s degree in Business, Engineering, Computer Science, Information Systems, or a related field.\n\n•\nMaster’s degree or MBA preferred.\n\nMinimum Experience & Knowledge & Skills\n\n•\nMinimum 15 years of total professional experience, including at least 8 years focused on digital strategy, transformation, or program management within large, complex organizations.\n\n•\nProven track record in designing and delivering enterprise-scale digital initiatives with measurable business outcomes; strong expertise in digital governance, OKRs, portfolio management, business-case development, benefits realization, and stakeholder engagement.\n\n•\nStrong analytical, executive communication, and decision-framing skills, supported by knowledge of emerging digital technologies, enterprise architecture, cyber and privacy guardrails, and enterprise-level IT/OT technology landscapes. Experience in the energy, oil and gas, or another asset-intensive industry is preferred.\n\nProfessional Certifications\n\n•\nRelevant certifications such as PgMP, MoP, PMP, PRINCE2, SAFe LPM/RTE, ITIL 4, Prosci Change Management, or TOGAF are advantageous."
+  },
+  {
+   "id": "maf:22575",
+   "source": "maf",
+   "company": "Majid Al Futtaim",
+   "via": "",
+   "title": "Manager IDAM",
+   "field": "Cybersecurity",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Dubai"
+   ],
+   "workplace_type": "Regular",
+   "category": "Digital & Technology",
+   "posted_date": "2026-09-01",
+   "summary": "Seeking an experienced leader to drive the development and implementation of Identity and Access Management (IAM) strategies, ensuring alignment with business objectives and security best practices. Oversee IAM operations, manage identity lifecycle, and lead incident response. Ideal for candidates with extensive IAM experience and strong leadership skills.",
+   "url": "https://careers.majidalfuttaim.com/global/en/job/22575",
+   "first_seen": "2026-11-29T21:31:34Z",
+   "description": "JOB TITLE\nIdentity and Access Management Manager | MAF Global Solutions | Global Solutions UAE\n\nROLE SUMMARY\nThe Identity and Access Management Manager is responsible for developing and maintaining the organization's Identity Access Management (IAM) and Privilege Access Management (PAM) strategy, roadmap, and implementation plan, aligning it with business objectives and security best practices. This includes defining the future state of identity and access management and planning for its evolution.\n\nROLE PROFILE\n\n• IAM & PAM Strategy: Develop, implement, and enforce secure IAM/PAM policies, procedures, and controls aligned with least privilege and business requirements.\n• Identity Lifecycle Management: Manage end-to-end user and privileged identity lifecycle, including onboarding, provisioning, access changes, certifications, and offboarding.\n• Access Governance & Authentication: Implement and manage RBAC/ABAC, MFA, SSO, federation, access reviews, and strong authentication/authorization mechanisms.\n• Privileged Access Management: Oversee credential vaulting and rotation, privileged session monitoring/recording, JIT access, and break-glass/emergency access procedures.\n• IAM Operations & Security: Monitor IAM/PAM environments, investigate anomalies and incidents, remediate vulnerabilities, and lead identity-related incident response activities.\n• Technology & Automation: Design and operate enterprise IAM/IGA/PAM solutions such as SailPoint, CyberArk, and Delinea, with automation using workflows, PowerShell, or Python.\n• Compliance, Risk & Reporting: Ensure alignment with NIST, ISO 27001, CIS Controls, GDPR, SOC 2, and audit requirements; establish KPIs, metrics, logging, and reporting.\n• Leadership & Continuous Improvement: Lead IAM initiatives, vendors/MSPs, training, and stakeholder collaboration while continuously improving IAM capabilities, security, automation, and SLA performance.\n\nREQUIREMENTS\n\n• Leadership & Communication: Excellent leadership, interpersonal, teamwork, and communication skills, with the ability to explain technical concepts to non-technical stakeholders.\n• Analytical & Problem-Solving: Strong analytical, problem-solving, organizational, and time-management capabilities.\n• Proactive & Collaborative: Self-motivated, proactive, action-oriented, deadline-driven, and effective in collaborative team environments.\n• Professional Experience: 8+ years of experience working with multiple IAM solutions in large organizations, including 5+ years of hands-on global IDAM platform management.\n• Technical Delivery Experience: Proven experience managing IAM deployments, changes, and environments across Dev, Pre-Prod, Prod, SIT, and UAT, including testing and release processes.\n• Education & Certifications: Bachelor’s/Master’s degree in Computer Science, Engineering, Technology, or equivalent; preferred certifications include CIAM, CISM, CISSP, and ITIL.\n\nWHAT WE OFFER\n\n• At Majid Al Futtaim, we’re on a mission to create great moments, to spread happiness, to build, experiences that stay in our memories for a lifetime. We’re proud to say that over the past 27 years, we have built a reputation as a regional market leader in what we do. Join us!\n• Work in a friendly environment, where everyone shares positive vibes and excited about our future.\n• Work with over 45,000 diverse and talented colleagues, all guided by our Leadership Model."
+  },
+  {
+   "id": "adnoc:17941",
+   "source": "adnoc",
+   "company": "ADNOC",
+   "via": "",
+   "title": "Graduate Trainee - Technology (UAE Nationals)",
+   "field": "Other IT",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "External",
+   "category": "Graduate Trainee Program",
+   "posted_date": "2023-09-06",
+   "summary": "We are recruiting a Graduate Trainee - Technology to support the ADNOC Group’s technology initiatives. This role offers hands-on experience and training for UAE Nationals, focusing on developing technical skills and gaining exposure to the organisation’s culture. Ideal for recent graduates in technology-related fields seeking to build a career within the UAE energy sector.",
+   "url": "https://jobs.adnoc.ae/us/en/job/17941",
+   "first_seen": "2026-11-29T21:31:34Z",
+   "description": "Technology Graduates\n\nThe ADNOC Group recognizes the importance of having a skilled and engaged workforce in order to maintain and improve the levels of service that ADNOC Group provides globally. In order to achieve its progressive agenda, ADNOC Group provides rigorous training and development at all levels within the organisation especially for UAE National Fresh Graduates.\n\nThe ADNOC Fresh Graduate Program is a key initiative focused on developing the knowledge of its Trainees who may then become a permanent part of the ADNOC Group at the end of the program.\n\nObjectives\n\n• To Provide Fresh Graduates with the opportunity to develop their skills and expertise while working for the ADNOC Group as Trainees;\n• To select top-tier candidates for the ADNOC Group future talent pool through competency assessments and performance reviews during the Trainee’s program;\n• To facilitate the transition from Trainee to Employee and to expose Trainees to the culture of the ADNOC Group before potentially being offered permanent employment as a direct hire employee;\n• To provide valuable real-life work experience and on-the-job training within the ADNOC Group even for those that are not able to join permanently.\n\nMajors Include:\n\n• Computer, Software or Network Engineering\n• Computer Science\n• Database Management\n• Information Technology\n• Cyber Security\n• Automation in Data Science\n• Machine Learning\n• Management Information Systems\n• Web Development\n• and other technology related disciplines\n\nEligibility Criteria\n\nTo be eligible for consideration for the ADNOC Group Fresh Graduates Program, candidates are required to meet all of the following criteria in addition to any job specific criteria deemed necessary by ADNOC:\n\n• This program is reserved for UAE Nationals;\n• Medical fitness in accordance with the work environment of the role;\n• Government clearances including certificate of good conduct from Ministry of Interior;\n• Completion of all entry Assessments and interviews, including but not limited to, personality and ability assessments; and\n• Successful completion of National Service, unless exempted by UAE law.\n\nPlease note that Trainees who successfully complete the program are not necessarily guaranteed a permanent contract with ADNOC Group.\n\nIf you meet the eligibility criteria and would like to register in the program, Click Apply.\n\nWhat is next:\n\nRecruitment Team will review all the applications against the job requirements & will update the applicants.\n\nFor more information about AGFGP, click here."
   },
   {
    "id": "amazon:10615925",
@@ -593,29 +593,6 @@
    "url": "https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/3380",
    "first_seen": "2026-11-27T10:25:53Z",
    "description": "JOB SUMMARY / INTRODUCTION\n\nBuild the quantitative research, portfolio analytics and investment-technology capability that enables the CIO Office to assess each investment in the context of the total portfolio. The role works across investment teams, Risk, Operations, Data and Technology to convert investment questions into reproducible analysis, reliable tools and decision-ready evidence covering portfolio construction, risk, liquidity, allocation and implementation. It combines quantitative investment thinking with practical engineering and operates under the direction of the CIO and senior portfolio-construction colleagues.\n\nKEY RESPONSIBILITIES\n\n• Develop portfolio analytics covering allocation, risk contribution, drawdown, liquidity, concentration, factor exposure, scenario analysis, stress testing and decision attribution across public and private assets, cash and overlays.\n• Run reproducible quantitative studies for market, macro, cross-asset, manager and portfolio signals; identify bias, data leakage, overfitting and unstable parameters, and clearly communicate model limitations and uncertainty.\n• Support reference portfolios, strategic and tactical risk budgets, funded allocation, sensitivity analysis and constrained optimisation using appropriate methods such as covariance shrinkage, denoising, hierarchical risk parity, graph-based construction and Monte Carlo analysis.\n• Build and maintain controlled Python and SQL workflows, point-in-time datasets, exposure mappings, reconciliation controls and portfolio diagnostics that tie outputs to source, position, transaction and reporting data.\n• Develop maintainable analytics using version control, testing, containers, CI/CD, logging, production monitoring and reusable documentation; diagnose data, model and production issues through to verified remediation.\n• Prepare analysis and materials for the CIO and relevant investment-governance forums, clearly separating evidence, model output, judgement and uncertainty.\n• Partner with Investment, Risk, Compliance, Operations, Data and Technology teams while respecting independent challenge, approval authorities, security requirements and change controls.\n• Apply controlled AI-enabled research workflows that accelerate investigation while retaining evidence capture, independent review, data controls and human approval gates.\n• Establish and maintain an inventory of CIO Office analytics, data sources, models and controls, identifying gaps, dependencies and priorities for remediation or development.\n• Develop reconciled portfolio exposure, risk and liquidity analytics, together with allocation, scenario and sensitivity-analysis toolkits, to support consistent and evidence-based total-portfolio decisions.\n• Define and embed common quantitative-research standards and productionise priority workflows through robust testing, validation, documentation, monitoring and change control.\n• Implement decision-monitoring, attribution and knowledge-management practices that assess outcomes against the original investment rationale, improve transparency and reduce key-person dependency.\n\nREQUIREMENTS / QUALIFICATIONS\n\n• 5+ years of experience in quantitative research, portfolio construction, systematic investment, investment analytics or financial engineering, including practical ownership from hypothesis and data design through testing, implementation and monitoring.\n• Demonstrated experience building or improving portfolio, risk, signal-research or decision-support tools in a live environment and resolving data, model or production issues through to verified remediation.\n• A bachelor’s degree in a numerate discipline, or equivalent demonstrable professional depth, is required.\n• Strong portfolio-construction and quantitative-research capability, including covariance estimation, risk budgeting, optimisation, forecasting, statistical testing, Monte Carlo analysis, backtest design and stationarity or drift monitoring.\n• Strong Python capability using NumPy, pandas, SciPy or equivalent, together with SQL, APIs, point-in-time data and reconciliation. Working-to-strong knowledge of Git, testing, Docker, cloud services, CI/CD, logging and observability.\n• Working knowledge of multi-asset portfolios, futures, equities, fixed income, FX and alternative/private asset concepts, with applied understanding of controlled AI-enabled research workflows.\n• Fluent business English and the ability to explain complex analysis clearly to portfolio managers, control functions and investment stakeholders.\n• Portfolio-first, intellectually honest, control-minded, collaborative and accountable, with a practical approach to delivery and a willingness to disclose limitations and change conclusions when evidence changes.\n• Role boundary: The position provides analysis, tools and recommendations. Investment approvals remain with authorised decision-makers, and independent Risk and Compliance challenge remains separate. AI tools may not autonomously execute trades, amend approved portfolio parameters or replace required human approval.\n\nPreferred / Beneficial\n\n• Master’s degree in Quantitative Finance, Financial Engineering, Applied Mathematics, Statistics, Computer Science, Economics or a related discipline is preferred.\n• CFA, FRM, CQF or relevant postgraduate research is advantageous."
-  },
-  {
-   "id": "accenture:14602235",
-   "source": "accenture",
-   "company": "Accenture",
-   "via": "",
-   "title": "AI & Machine Learning Consultant",
-   "field": "Data & AI",
-   "country_code": "SA",
-   "country": "Saudi Arabia",
-   "countries": [
-    "Saudi Arabia"
-   ],
-   "locations": [
-    "Riyadh"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-26",
-   "summary": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Riyadh/AI---Machine-Learning-Consultant_14602235",
-   "first_seen": "2026-11-27T10:25:53Z",
-   "description": "Role Overview\n\nAs an AI & Machine Learning Consultant, you will design, develop, and implement Artificial Intelligence (AI) and Machine Learning (ML) solutions that help organizations solve business challenges through advanced analytics, automation, and Generative AI technologies. You will leverage cloud-based AI services, modern engineering practices, and scalable data platforms to deliver innovative, production-ready solutions while supporting the full AI lifecycle from data preparation through model deployment and optimization.\n\nKey Responsibilities\n\n• Design and develop Artificial Intelligence (AI) and Machine Learning (ML) solutions using cloud-native AI platforms and services.\n• Build and maintain scalable data pipelines to support data ingestion, feature engineering, model training, deployment, and production operations.\n• Implement DevOps and MLOps practices to automate model development, deployment, monitoring, and lifecycle management.\n• Develop, customize, and deploy Deep Learning, Generative AI, and Large Language Model (LLM) solutions to address business and technical requirements.\n• Assess business needs, data availability, and infrastructure constraints to recommend and implement AI solutions that deliver measurable outcomes.\n• Support AI workloads across cloud environments, edge computing platforms, and High-Performance Computing (HPC) infrastructures.\n• Conduct research and experimentation on emerging AI technologies, algorithms, models, and simulation techniques to solve complex business problems.\n• Work with large-scale structured and unstructured datasets, applying data cleansing, preprocessing, and feature engineering techniques to improve model performance.\n• Implement and maintain efficient data, model, and knowledge storage solutions to support scalable AI applications and retrieval capabilities.\n• Collaborate with data engineers, architects, and business stakeholders to design, develop, and deploy enterprise-grade AI solutions.\n• Evaluate model performance and communicate the quality, effectiveness, and business value of AI solutions to stakeholders.\n• Ensure AI solutions comply with enterprise security, governance, and Responsible AI standards.\n\n•\n4-7 years of experience in Artificial Intelligence, Machine Learning, Data Science, Data Engineering, Analytics, or related technical fields.\n\n• Hands-on experience designing and deploying AI/ML solutions in enterprise or consulting environments.\n• Strong programming skills in Python and experience with machine learning frameworks such as TensorFlow, PyTorch, Scikit-learn, or equivalent technologies.\n• Experience with Deep Learning, Generative AI, Large Language Models (LLMs), and advanced analytics solutions.\n• Knowledge of cloud platforms such as Microsoft Azure, AWS, or Google Cloud Platform and their AI/ML services.\n• Experience building data pipelines and implementing MLOps practices for model deployment and operationalization.\n• Strong understanding of data preprocessing, model evaluation, optimization, and performance tuning techniques.\n\nPreferred Qualifications\n\n• Experience developing and deploying Generative AI, LLM-based applications, and intelligent automation solutions.\n• Knowledge of Retrieval-Augmented Generation (RAG), vector databases, embeddings, and AI orchestration frameworks.\n• Experience with containerization technologies such as Docker and orchestration platforms such as Kubernetes.\n• Familiarity with edge AI deployments, distributed computing environments, and High-Performance Computing (HPC) architectures.\n• Experience implementing AI observability, model monitoring, and production support capabilities.\n• Strong analytical, problem-solving, and stakeholder management skills.\n• Relevant certifications in Artificial Intelligence, Machine Learning, Data Science, Cloud Platforms, or related technologies are preferred.\n\nAbout Accenture\nAccenture is a leading global professional services company that helps the world’s leading businesses, governments and other organizations build their digital core, optimize their operations, accelerate revenue growth and enhance citizen services—creating tangible value at speed and scale. We are a talent- and innovation-led company with approximately 791,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ecosystem relationships. We combine our strength in technology and leadership in cloud, data and AI with unmatched industry experience, functional expertise and global delivery capability. Our broad range of services, solutions and assets across Strategy & Consulting, Technology, Operations, Industry X and Song, together with our culture of shared success and commitment to creating 360° value, enable us to help our clients reinvent and build trusted, lasting relationships. We measure our success by the 360° value we create for our clients, each other, our shareholders, partners and communities.\nVisit us at www.accenture.com\n\nEqual Employment Opportunity Statement\n\nWe believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, sexual orientation, gender identity or expression, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
   },
   {
    "id": "ifs:744000149573960",
@@ -940,29 +917,6 @@
    "description": "Job Purpose\n\nProvide specialized technical expertise in Oil Spill and Hazardous & Noxious Substances (HNS) Response, supporting the digital transformation of the business in line with industry standards.\n\nThe role develops and analyses scientific, technological and operational data and ensures that Geographic Information Systems (GIS), Remote Sensing and relevant modelling applications are maintained and updated to enable effective data interpretation and management decision-making. The position contributes to continuous improvement and excellence in Oil Spill and HNS preparedness and response.\n\nKey Accountabilities\n\nDigital Transformation & Technical Support\n\n• Develop digital transformation programs and provide technical consultation, advice and support to the department.\n• Support and train teams in adopting digital transformation practices.\n• Lead digital applications and initiatives by understanding business requirements, operational challenges and emerging technology trends. [Specialist...l 2023.pdf | PDF]\n\nPredictive Modelling & Analytics\n\n• Lead Oil Spill and HNS predictive analytics, including deterministic and stochastic modelling studies.\n• Prepare impact, response-time, threat-zone and resource-analysis reports.\n• Assess the accuracy of existing modelling solutions and develop strategies to improve results.\n• Present complex analytical and modelling findings clearly, supported by data and actionable recommendations.\n\nGIS & Remote Sensing\n\n• Lead advanced digital image-processing activities, including atmospheric correction, georeferencing and accuracy assessment.\n• Transform GIS information into practical, user-friendly visual tools.\n• Develop, implement and maintain emergency GIS response plans, including Environmental Sensitivity Index (ESI) mapping.\n• Research and benchmark GIS and Remote Sensing applications against industry standards and leading practices.\n• Lead the collection, analysis and verification of GIS and Remote Sensing data and recommend solutions for identified data gaps. [Specialist...l 2023.pdf | PDF]\n\nData & Operational Management\n\n• Support the identification of solutions to operational challenges and advise on corrective actions for process deviations.\n• Maintain data quality through regular review, variance analysis and corrective recommendations.\n• Recommend improvements to Data Management Systems and services in line with technological developments.\n• Ensure the safety, security and confidentiality of stored data.\n• Coordinate with stakeholders to ensure complete and appropriate data, information and systems are available.\n\nEmergency Response\n\n• Remain available on-call according to the duty roster to support emergency response.\n• Perform the assigned Finance and Administration role within the Incident Command System (ICS) when required.\n• Support the Incident Manager to maintain alignment with corporate requirements and incident objectives.\n• Act as the department's OSR & HNS GIS subject-matter expert during emergencies, providing technical advice to stakeholders and government authorities.\n\nQualifications, Experience, Knowledge & Skills\n\n• Bachelor’s Degree in Remote Sensing, GIS, Hydrology or equivalent experience in relevant field.\n• 8 years of experience in Digital Transformation, Remote Sensing, GIS, Predictive Modelling Discipline in Oil & Gas industry with good exposure to Emergency Response, Crisis Management, HSE and Information Management Technology and sound knowledge in Operations, Planning & Administration.\n• Professional Certifications\n•OPRC OSR Level 3 or IMO level 3\n•Digital Transformation Practitioner\n•ICS 100, 200 & 300\n•ASPRS Certification\n•Project Management Professional (PMP) certificate is preferred"
   },
   {
-   "id": "adnoc:33970",
-   "source": "adnoc",
-   "company": "ADNOC",
-   "via": "",
-   "title": "Specialist, Digital Transformation (OS&HNS)",
-   "field": "Other IT",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "External",
-   "category": "Other",
-   "posted_date": "2026-11-25",
-   "summary": "Take on the role of Specialist, Digital Transformation (OS&HNS) to provide technical expertise in Oil Spill and Hazardous & Noxious Substances Response. Lead digital transformation initiatives, predictive modelling, and GIS activities, supporting business continuity and emergency preparedness. Ideal for experienced professionals in digital transformation and remote sensing within the oil & gas sector.",
-   "url": "https://jobs.adnoc.ae/us/en/job/33970",
-   "first_seen": "2026-11-25T10:47:10Z",
-   "description": "Job Purpose\n\nProvide specialized technical expertise in Oil Spill and Hazardous & Noxious Substances (HNS) Response, supporting the digital transformation of the business in line with industry standards.\n\nThe role develops and analyses scientific, technological and operational data and ensures that Geographic Information Systems (GIS), Remote Sensing and relevant modelling applications are maintained and updated to enable effective data interpretation and management decision-making. The position contributes to continuous improvement and excellence in Oil Spill and HNS preparedness and response.\n\nKey Accountabilities\n\nDigital Transformation & Technical Support\n\n• Develop digital transformation programs and provide technical consultation, advice and support to the department.\n• Support and train teams in adopting digital transformation practices.\n• Lead digital applications and initiatives by understanding business requirements, operational challenges and emerging technology trends. [Specialist...l 2023.pdf | PDF]\n\nPredictive Modelling & Analytics\n\n• Lead Oil Spill and HNS predictive analytics, including deterministic and stochastic modelling studies.\n• Prepare impact, response-time, threat-zone and resource-analysis reports.\n• Assess the accuracy of existing modelling solutions and develop strategies to improve results.\n• Present complex analytical and modelling findings clearly, supported by data and actionable recommendations.\n\nGIS & Remote Sensing\n\n• Lead advanced digital image-processing activities, including atmospheric correction, georeferencing and accuracy assessment.\n• Transform GIS information into practical, user-friendly visual tools.\n• Develop, implement and maintain emergency GIS response plans, including Environmental Sensitivity Index (ESI) mapping.\n• Research and benchmark GIS and Remote Sensing applications against industry standards and leading practices.\n• Lead the collection, analysis and verification of GIS and Remote Sensing data and recommend solutions for identified data gaps. [Specialist...l 2023.pdf | PDF]\n\nData & Operational Management\n\n• Support the identification of solutions to operational challenges and advise on corrective actions for process deviations.\n• Maintain data quality through regular review, variance analysis and corrective recommendations.\n• Recommend improvements to Data Management Systems and services in line with technological developments.\n• Ensure the safety, security and confidentiality of stored data.\n• Coordinate with stakeholders to ensure complete and appropriate data, information and systems are available.\n\nEmergency Response\n\n• Remain available on-call according to the duty roster to support emergency response.\n• Perform the assigned Finance and Administration role within the Incident Command System (ICS) when required.\n• Support the Incident Manager to maintain alignment with corporate requirements and incident objectives.\n• Act as the department's OSR & HNS GIS subject-matter expert during emergencies, providing technical advice to stakeholders and government authorities.\n\nQualifications, Experience, Knowledge & Skills\n\n• Bachelor’s Degree in Remote Sensing, GIS, Hydrology or equivalent experience in relevant field.\n• 8 years of experience in Digital Transformation, Remote Sensing, GIS, Predictive Modelling Discipline in Oil & Gas industry with good exposure to Emergency Response, Crisis Management, HSE and Information Management Technology and sound knowledge in Operations, Planning & Administration.\n• Professional Certifications\n•OPRC OSR Level 3 or IMO level 3\n•Digital Transformation Practitioner\n•ICS 100, 200 & 300\n•ASPRS Certification\n•Project Management Professional (PMP) certificate is preferred"
-  },
-  {
    "id": "salt:716332",
    "source": "salt",
    "company": "SALT (recruiter)",
@@ -1168,29 +1122,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nAbout POWERTECH\n\nPOWERTECH is a center of excellence for propulsion technologies, specializing in the design, engineering, and manufacturing of combustion engines, expendable turbojet engines, and turbofan engines for a wide range of aerospace, defence, and autonomous applications, including fixed- and rotary-wing UAVs and other advanced platforms.\n\nPurpose\n\nThe System Architect and Integration defines and maintains the global system architecture of the turbofan and ensure technical coherence across all subsystems.\n\nRESPONSIBILITIES\n\r\n\n• Define and support the functional architecture and system breakdown structure to ensure performance compliance of the product (engine, propulsion sub-system)\n\n• Define MBSE methodologies and tools suite to be deployed in Turbofan team\n\n• Allocate and manage system-level requirements.\n\n• Lead trade-offs between performance, cost, weight, and durability.\n\n• Manage and Maintain interface control documents (ICDs, FICDs).\n\n• Ensure architectural consistency throughout development phases and in interface with Product Management line, Module Manager, Certification and Safety engineers, Integration & Test teams\n\nBASIC QUALIFICATIONS\n\r\n\n• • Minimum 8 years of experience within turbofan propulsion, aerospace, or other complex engineered systems\n\n• • Solid understanding of turbofan architectures and test plan-validation, engine performance (including engine build-up and dressing, AGB, ECU, modules FAN/LPC/HPC/HPT/LPT/TRF/OGV…, sub-systems and their integration constraints)\n\n• • Strong knowledge System engineering, MBSE (SysML, V-Cycle…), functional declination, methodologies and standards\n\n• Knowledge of certification scheme (CS-E) and safety principles (FHA, PSSA…)\n\n• • Exposure to customer, OEMs, authorities and complex environment\n\nPREFERRED QUALIFICATIONS\n\r\n\n• • Sense of detail with a macro vision\n\n• • Ability to anticipate impacts (life-cycle cost, planning, safety, performance) and arbitrate\n\n• • Ability to analyze and structure complex information into actionable product decision under pressure with a sense of urgency\n\n• • Ability to work in a multicultural environment, across engineering, manufacturing, supply chain and commercial teams\n\n• • High communication skills, synthesis mindset, team player\n\n•\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
   },
   {
-   "id": "eand:10786",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Director/AI & Emerging Technology Assurance",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-23",
-   "summary": "Lead the assurance activities within the Risk & Assurance department, focusing on digital applications, infrastructure, services such as AI, Data, IoT, Cloud, Blockchain, Fintech, SaaS, Web & Mobile Applications, Cybersecurity and Emerging Technologies. This role is pivotal in safeguarding the interests of e& group and its verticals by ensuring corporate strategies, values and business goals are met through comprehensive assurance over digital applications, infrastructure, and services. The incumbent will drive the development and execution of the annual assurance plan, collaborate with key stakeholders, and provide expert guidance on digital transformation, cloud strategy and emerging technologies. By identifying and mitigating risks, and fostering a culture of continuous improvement, the job role will enhance the organization’s AI & emerging technologies assurance.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10786",
-   "first_seen": "2026-11-24T01:26:36Z",
-   "description": "Lead the assurance activities within the Risk & Assurance department, focusing on digital applications, infrastructure, services such as AI, Data, IoT, Cloud, Blockchain, Fintech, SaaS, Web & Mobile Applications, Cybersecurity and Emerging Technologies. This role is pivotal in safeguarding the interests of e& group and its verticals by ensuring corporate strategies, values and business goals are met through comprehensive assurance over digital applications, infrastructure, and services. The incumbent will drive the development and execution of the annual assurance plan, collaborate with key stakeholders, and provide expert guidance on digital transformation, cloud strategy and emerging technologies. By identifying and mitigating risks, and fostering a culture of continuous improvement, the job role will enhance the organization’s AI & emerging technologies assurance.\n\nResponsibilities\nKey Responsibilities :\n\n• Lead the development of an annual risk-based audit plan and leverage subject matter expertise across respective domains including digital applications, infrastructure and services such as AI, Data, IoT, Cloud, Blockchain, Fintech, SaaS, Web & Mobile Applications, Cybersecurity, Customer Experience, DevOps, and Emerging Technologies ensuring comprehensive coverage to protect e& group and its verticals and adherence to applicable regulations and business standards.\n• Assist the VP/Digital, AI & Emerging Technology Assurance to establish and maintain a robust assurance framework across respective domains, encompassing strategy, risk management, annual plan, performance management, reporting, training and development to enhance operational efficiency, streamline processes, and optimize resources.\n• Lead the planning and execution of comprehensive assurance activities across digital applications, infrastructure & services, and emerging technologies including risk-based internal audits, integrated cross-functional assignments and compliance audits.\n• Champion the integration of automated assurance processes, staying abreast of emerging risks, industry best practices, and technological advancements to continually refine audit methodologies.\n• Leveraging advanced technologies, such as AI and data analytics, to improve the efficiency and effectiveness of execution and reporting while ensuring compliance with regulatory and industry standards applicable to the e& group, verticals and subsidiaries.\n• Lead and oversee internal audit reports across digital applications, infrastructure & services, and emerging technologies ensuring findings and recommendations are objective, actionable and aligned with stakeholders, thereby adding value to processes while supporting executive management in making informed decisions to mitigate risks.\n• Encourage innovative thinking and agile response to emerging challenges, driving process improvements and efficient practices within the audit framework.\n• Establish results-driven goals for the assurance resources and integrate a robust performance monitoring and feedback mechanism demonstrating resilience and adaptability in overcoming challenges to deliver high-quality results that align with e&’s strategic objectives, while ensuring ongoing, constructive feedback fosters continuous development and enhances the overall performance of pool resources.\n• Continuously monitor and evaluate emerging risks and challenges in digital environments, including Digital Transformation, Cloud Strategy and Emerging Technology, ensuring that the assurance program remains adaptable and resilient to changes in the environment\n\nQualifications\nQualifications & Experience :\n\n• Bachelors Degree in IT / Telecom Engineering or related field; Professional Certification such as CISA.\n• 12+ years of audit experience in technology, digital services or related field, with at least 6+ years in leadership role, managing audit teams and projects\n\nWe thank all applicants for their interest, however only those shortlisted for an interview will be contacted. If you have not heard from us within two weeks of your application, please consider your application as unsuccessful.\n\nAt e& diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@eand.com"
-  },
-  {
    "id": "amazon:10611315",
    "source": "amazon",
    "company": "Amazon",
@@ -1371,29 +1302,6 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-System-Engineer-I-Abu/733667722/",
    "first_seen": "2026-11-23T10:09:44Z",
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nThe System Engineer I is responsible for the administration, maintenance, monitoring, and technical support of the organization’s IT infrastructure, including Windows Server systems, networking, virtualization, storage solutions, and hybrid environments. The role focuses on ensuring system availability, reliability, performance, and security through regular maintenance, troubleshooting, and system upgrades. Additionally, the engineer supports backup and disaster recovery operations, infrastructure projects, and compliance with IT policies and best practices.\n\nRESPONSIBILITIES\n\r\n\n• Install, configure, maintain, and troubleshoot Microsoft Windows Server systems.\n\n• Administer Active Directory, Group Policy, DNS, DHCP, user accounts, and access permissions.\n\n• Support Microsoft Exchange Server, Microsoft 365, and related email services.\n\n• Manage and monitor virtualization environments, including VMware and Hyper-V.\n\n• Support networking services and protocols, including TCP/IP, DNS, DHCP, VPN, and VLAN.\n\n• Maintain storage systems, including SAN/NAS, file servers, and backup solutions.\n\n• Monitor system performance, perform backups, and support disaster recovery procedures.\n\n• Perform system upgrades, security patching, and software deployment using SCCM, WSUS, or equivalent tools.\n\n• Support on-premises and hybrid environments, including Microsoft Azure and Entra ID.\n\n• Assist in data center operations, including server hardware, racks, and network infrastructure.\n\n• Troubleshoot technical issues and coordinate with vendors when required.\n\n• Maintain technical documentation and ensure compliance with IT security policies and procedures.\n\n• Support other employees of the IT section in fulfilling their roles and provide technical assistance.\n\n• Ensure compliance with all safety, housekeeping, and environmental directives.\n\n• Perform other duties as directed by the Manager, IT and Digitalization.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor’s degree in Computer Science, Computer Engineering, Information Technology, or a related field.\n\n• Minimum of 3–5 years of experience in Windows Server administration, IT infrastructure, networking, virtualization, and system support.\n\n• Strong knowledge of Windows Server administration, Active Directory, and Group Policy.\n\n• Good understanding of networking protocols: TCP/IP, DNS, DHCP, VPN, and VLAN.\n\n• Experience with Microsoft Exchange Server and Microsoft 365.\n\n• Working knowledge of virtualization technologies (VMware, Hyper-V).\n\n• Familiarity with storage systems (SAN, NAS) and backup solutions.\n\n• Knowledge of SCCM, WSUS, system monitoring, and troubleshooting tools.\n\n• Basic understanding of data center operations and server hardware.\n\n• Familiarity with disaster recovery and hybrid infrastructure environments.\n\n• Basic knowledge of Microsoft Azure, Entra ID, and PowerShell.\n\n• MCSE (Microsoft Certified Systems Engineer).\n\n• Additional certifications such as VMware, Azure, or CCNA are a plus.\n\n• Strong problem-solving and analytical skills.\n\n• Ability to work effectively in a team and manage priorities.\n\n• Good communication and technical documentation skills.\n\n• Commitment to safety, housekeeping, and environmental directives.\n\nPREFERRED QUALIFICATIONS\n\r\n\nClick to add description here. To maintain a consistent format and candidate experience, text formatting is strictly prohibited. When pasting content, always use Remove Formatting before inserting the text"
-  },
-  {
-   "id": "altayer:4681",
-   "source": "altayer",
-   "company": "Al Tayer Group",
-   "via": "",
-   "title": "QA Engineer",
-   "field": "QA & Testing",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "On-site",
-   "category": "",
-   "posted_date": "2026-11-23",
-   "summary": "",
-   "url": "https://hchx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4681",
-   "first_seen": "2026-11-23T10:09:44Z",
-   "description": "•\nQA Engineer is responsible for overseeing the testing of software features as part of a collaborative team (Inhouse and Outsource team)\n\n•\nThis role is responsible for Quality review of an Omnichannel E-Commerce Website and Mobile Application; includes creating test plans and strategy, test cases in partnership with developers, business analysts and project managers which are used to shape and verify code and check conformance to system requirements\n\n•\nThe role relies upon Test automation and Manual testing tools wherein the person is to assist in defining QA coding standards and frameworks, for identifying emerging technologies and evaluating their applicability to business goals\n\nResponsibilities\nFunctional Roles and Responsibilities\n\n•\nResponsible to develop Innovative testing strategies and streamlined processes with development activities to reduce testing redundancy\n\n•\nDesign and Plan Test cases for new projects based on business requirements\n\n•\nBreak a requirement to a set of Positive and Negative scenarios\n\n•\nApply the test cases and integration test in an automated manner\n\n•\nDesigning, Programming & Executing Automated test suites for an E-commerce Website - All Major FrontEnd Functionalities across different browsers\n\n•\nSuccessfully handles a diverse range of projects from conception through implementation\n\n•\nCollaborate and establish periodic requirement reviews by stakeholders to ensure requirements were well defined that lead to delivery of flawless applications in production\n\n•\nProvides suitable solutions for issues/errors based on the understanding of the system and client business processes\n\nQualifications\nEducation/Certification and Continued Education\n\n• Bachelor's degree in computer science/ software engineering\n\nYears of Experience\n\n• 3 + years of Software QA Automation experience on both web and mobile platforms – API automation, app automation, Web automation\n\nKnowledge and Skills\n\n•\nIn-depth understanding of Java, Python, SQL and XML\n\n•\nHands on experience on architecting and implementing automation frameworks from scratch with the latest technology incorporating BDD such Cucumber, PhantomJS, Katalon (Selenium), Test NG, Junit, REST assured, etc.\n\n•\nKnowledge of Continuous Integration principles and best-practices- Jenkins, GitHub. etc.\n\n•\nWorking experience with Ecommerce platforms, Order Management System, Search and third-party Ecommerce applications\n\n•\nExposure and understanding to modern web standards and technology\n\n•\nAbility to work with multiple cross-functional teams, including business and technical stakeholder\n\n•\nComfort and experience working in an Agile SCRUM and test-driven environment\n\n•\nConsults on estimations, impact assessment and risk assessment of development changes\n\n•\nExposure to bug tracking and task management software such as JIRA and QMETRY, etc.\n\n•\nKnowledge on JMeter scripting for Performance/Load testing will be an advantage.\n\n•\nManaged the end to end development and launch of a full scale project from inception to delivery, demonstrating end to end ownership and delivery capabilities.\n\n•\nPossess strong understanding of eCommerce operations, including digital commerce platforms, sales funnel optimization, and online customer experience.\n\n•\nAdditional expertise in Salesforce CRM and omnichannel strategies is available to deliver integrated solutions across sales, marketing, and customer service channels."
   },
   {
    "id": "salt:716117",
@@ -1990,121 +1898,6 @@
    "description": "Job Purpose:\n\nTo complete the data entry of Customer details on to the CAS system from the application form & other documents provided. Assist in office work in SLU.\n\nKey Accountabilities:\n\nCore responsibilities\n\n•\nComplete the data entry of Customer details on the CAS system from the application form and other documents provided\n\n•\nEnsure timely and accurate Productivity reports are maintained and forwarded on timely basis to reporting Manager.\n\n•\nAssist manager in office work and daily documents & requirements.\n\nPolicies, Systems, Processes, & Procedures\n\n•\nEnsures to comply with audit requirements, internal and external reporting obligations in line with the policy guidelines, to ensure high standards of uniformity and consistency across FAB.\n\nSelf- Management Responsibilities\n\n•\nDefines performance goals at the start of the year in discussion with the reporting manager and ensures that the goals are achieved during the course of the year.\n\n•\nIdentifies training and development requirements for self and agrees on them with the reporting manager to ensure that the required trainings are arranged and attended.\n\nPeople\n\n•\nMaintain professionalism and effective communication with colleagues within the Unit and all other Departments\n\nAdhere to your individual duties and responsibilities at all times.\n\nJob Context:\n\nSpecific Accountability\n\n•\nTAT of data entry is maintained with zero error\n\n•\nAdherence to policies, processes, and procedures of FAB\n\n•\nFollow and adhere to Credit SOP\n\nMinimum Qualification\n\n•\nBachelor’s degree in Banking, or any related discipline.\n\n•\nQuick data entry skills"
   },
   {
-   "id": "eand:11134",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Sr. Manager/Mega Projects & Specialized Sales – Physical AI & Edge",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Own and deliver the Physical AI revenue target across all verticals in the UAE. Working with account managers, sell drones, robotics and vision AI as outcome-based services – the machine, sensors, trained use case, fleet orchestration and analytics – and attach Etisalat 5G, edge compute and connectivity.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11134",
-   "first_seen": "2026-11-17T21:58:42Z",
-   "description": "Own and deliver the Physical AI revenue target across all verticals in the UAE. Working with account managers, sell drones, robotics and vision AI as outcome-based services – the machine, sensors, trained use case, fleet orchestration and analytics – and attach Etisalat 5G, edge compute and connectivity.\n\nResponsibilities\n•\nOwn the annual Physical AI revenue and gross-profit target and build a qualified pipeline to deliver it.\n\n•\nWork with account managers across industries to uncover use cases with operations leaders (inspection, surveillance, emergency response, logistics, HSE, hazardous and offshore operations).\n\n•\nSell outcomes, not hardware: turn use cases into use-case or outcome subscriptions and affordable packages for smaller sites.\n\n•\nRun demonstrations and pilots with clear success criteria and convert them into scaled, contracted rollouts.\n\n•\nAttach Etisalat 5G, private networks, edge compute, vision AI and connectivity to every Physical AI deal.\n\n•\nWork with drone and robotics OEMs, integrators and regulators (e.g. aviation and security authorities) to secure approvals and partner support.\n\n•\nAvoid over-promising on delivery: align scope and timelines with delivery and operations before commitment.\n\n•\nMaintain accurate forecasts in CRM and take part in the weekly portfolio opportunity review.\n\nQualifications\n• Bachelor's degree in Engineering, Computer Science, IT or Business.\n• 10+ years of B2B technology sales, including 3+ years selling drones, robotics, autonomous systems, vision AI or edge solutions to government or industry in the UAE/GCC, with a proven record of moving pilots to scaled contracts.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
-  },
-  {
-   "id": "eand:11367",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Expert Engineer Mobile Regional Projects (Nafis)",
-   "field": "Other IT",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Etisalat x NAFIS\nWe are seeking an Expert Engineer to lead Mobile Regional Projects, ensuring successful installation, testing, and integration of Mobile Access Networks across the UAE.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11367",
-   "first_seen": "2026-11-17T21:58:42Z",
-   "description": "The Expert Engineer will play a vital role in guiding and executing Mobile Access Network projects, adhering to contractual specifications. They will provide professional support to subordinates, ensuring efficient and effective project delivery.\n\nResponsibilities\n• Implements and reviews KPIs on project progress and compliance to project schedule.\n• Carries out the resolution of complex issues/ concerns that adversely impact project quality and schedule\n• Generates surveys and analyses for site readiness to accommodate equipment delivery and installation\n• Guides & performs all activities related to hardware installation and software loading as well as verification of features and functions\n• Interfaces with vendors, regions and consultants on Mobile Access Network issues as required.\n• Assists in the performance review of contractors and suppliers in terms of project specifications and schedule\n• Keeps abreast of new technologies, systems and developments in the Mobile Access Network area\n• Identifies training needs of subordinates to ensure enhancement of skills\n• Provides professional guidance and support to subordinates in carrying out the assigned functions\n\nQualifications\n• UAE National with Family Book\n• Bachelor’s Degree in Engineering/ Telecommunications/ Electrical Engineering or equivalent\n• Strong knowledge of Mobile Access Network technologies and protocols.\n• Excellent leadership and communication skills for guiding teams.\n• Ability to work independently and manage multiple projects.\n• Proficiency in project management tools and techniques.\n• Analytical skills for problem-solving and decision-making.\n• Valid driving license for regional travel.\n•\nWillingness to undergo training and development opportunities."
-  },
-  {
-   "id": "eand:11618",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Sr. Manager /Mega Projects & Specialized Sales – AI Compute",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Own and deliver the AI Compute revenue target across all verticals in the UAE. Working with account managers, find, shape and close opportunities for GPU-as-a-Service, Tokens-as-a-Service and the Sovereign AI Stack, positioning e& as the in-country home for AI compute with data, prompts and model weights staying in the UAE.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11618",
-   "first_seen": "2026-11-17T21:58:42Z",
-   "description": "Own and deliver the AI Compute revenue target across all verticals in the UAE. Working with account managers, find, shape and close opportunities for GPU-as-a-Service, Tokens-as-a-Service and the Sovereign AI Stack, positioning e& as the in-country home for AI compute with data, prompts and model weights staying in the UAE.\n\nResponsibilities\n•\nOwn the annual AI Compute revenue and gross-profit target and build a qualified pipeline to deliver it.\n\n•\nWork with account managers across industries to identify AI compute opportunities in their accounts and lead them from discovery to contract.\n\n•\nQualify demand correctly: tokens for customers who want a ready model, GPUaaS for those training or fine-tuning, and a dedicated Sovereign AI Stack for entities that cannot use shared infrastructure.\n\n•\nSize opportunities with solution architects using the sizing calculator (models, users, tokens → GPUs) and lead the commercial proposal with bid management.\n\n•\nAttach e& connectivity, colocation, security and agentic platforms to every compute deal to maximise core pull-through and margin mix.\n\n•\nBuild joint pursuits with technology partners (GPU vendors, model providers, system integrators) and manage deal registration.\n\n•\nFeed committed customer demand and pipeline signals into capacity planning and procurement in time for delivery.\n\n•\nMaintain accurate forecasts and opportunity hygiene in CRM and take part in the weekly portfolio opportunity review.\n\nQualifications\n• Bachelor's degree in Engineering, Computer Science, IT or Business.\n• 10+ years of B2B technology sales, including 3+ years selling GPU, HPC, AI infrastructure or AI cloud services, with a proven record of meeting or exceeding quota on multi-million-dirham deals in the UAE/GCC.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
-  },
-  {
-   "id": "eand:11620",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Sr. Manager/Mega Projects & Specialized Sales – Sovereign Cloud  (Etisalat Cloud, Oracle Alloy & Private Cloud)",
-   "field": "ERP & Business Apps",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Own and deliver the Sovereign Cloud revenue target across all verticals in the UAE. Working with account managers, sell e& sovereign and private cloud and Oracle Alloy to organizations that need data residency and sector compliance by design, together with managed landing zones, migration, managed security and backup / disaster recovery.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11620",
-   "first_seen": "2026-11-17T21:58:42Z",
-   "description": "Own and deliver the Sovereign Cloud revenue target across all verticals in the UAE. Working with account managers, sell e& sovereign and private cloud and Oracle Alloy to organizations that need data residency and sector compliance by design, together with managed landing zones, migration, managed security and backup / disaster recovery.\n\nResponsibilities\n•\nOwn the annual Sovereign Cloud revenue and gross-profit target and build a qualified pipeline to deliver it.\n\n•\nWork with account managers across industries to run workload discovery and build migration business cases.\n\n•\nPosition Etisalat cloud and Oracle Alloy against hyperscaler local regions on sovereignty, compliance, total cost and the full e& chain under one contract.\n\n•\nLead joint pursuits with Oracle and other partners, including account mapping and deal registration.\n\n•\nAttach managed services, SOC/NOC, backup-as-a-service, DR and multi-region options to every cloud deal.\n\n•\nExpand cloud accounts into AI workloads, agentic platforms and AI compute with the other specialist domains.\n\n•\nTranslate UAE data protection and sector regulation into clear customer value and compliant solution designs with solution architects.\n\n•\nMaintain accurate forecasts in CRM and take part in the weekly portfolio opportunity review.\n\nQualifications\n• Bachelor's degree in Engineering, Computer Science, IT or Business.\n• 10+ years of B2B technology sales, including 5+ years selling private, hybrid or Oracle cloud (OCI / Alloy) to regulated customers in the UAE/GCC, with a proven record of meeting or exceeding quota.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
-  },
-  {
-   "id": "eand:11621",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Sr. Manager/Mega Projects & Specialized Sales – IoT",
-   "field": "Other IT",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Own and deliver the IoT revenue target across Enterprise verticals in the UAE. Working with account managers, grow recurring connected-solutions revenue – IoT connectivity and managed solutions, vision AI rate-card offers, connected safety programmes such as Hassantuk, and utility solutions – built on the Etisalat network and AI platforms.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11621",
-   "first_seen": "2026-11-17T21:58:42Z",
-   "description": "Own and deliver the IoT revenue target across Enterprise verticals in the UAE. Working with account managers, grow recurring connected-solutions revenue – IoT connectivity and managed solutions, vision AI rate-card offers, connected safety programmes such as Hassantuk, and utility solutions – built on the Etisalat network and AI platforms.\n\nResponsibilities\n•\nOwn the annual IoT revenue and gross-profit target with a focus on recurring revenue and installed-base growth.\n\n•\nWork with account managers across Private Enterprise industries to identify and shape multi-site IoT deployments (devices, connectivity, platform, integration, services).\n\n•\nSell Hassantuk, vision AI (per edge node, 16/32/64 cameras) and managed IoT across all three channels.\n\n•\nStructure offers as subscriptions and rate cards rather than one-off projects, and expand installed accounts into vision AI and AI analytics.\n\n•\nCoordinate device, platform and integration partners and the delivery team to agree scope, rollout plans and service levels.\n\n•\nSupport the new IoT delivery model by feeding customer requirements back to product owners.\n\n•\nRespond to tenders and RFPs with bid management and solution architects.\n\n•\nMaintain accurate forecasts in CRM and take part in the weekly portfolio opportunity review.\n\nQualifications\n• Bachelor's degree in Engineering (Telecom, Electronics), Computer Science, IT or Business.\n•\n10+ years of B2B technology sales, including 3+ years selling IoT / M2M or connected solutions at scale, ideally with an operator, with a proven record of meeting quota in the UAE/GCC.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
-  },
-  {
    "id": "syscolabs:R271194",
    "source": "syscolabs",
    "company": "Sysco LABS",
@@ -2149,52 +1942,6 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-Gas-Turbines-Abu/733657022/",
    "first_seen": "2026-11-17T21:58:42Z",
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nAbout ADASI"
-  },
-  {
-   "id": "eand:11635",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Specialist/Security Solutions Project Delivery & Assurance - VSAT Missions Projects & Deployments",
-   "field": "Cybersecurity",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Travel to overseas missions and ensure Service delivery fulfilment by deploying, commissioning and testing of VVIP & Enterprise VSAT remote sites as per relevant service orders.\nInterface with the VVIP mission team & manage the communication and relationship with VVIP customers by performing preventive maintenance, offering relevant support to improve system performance and providing customer feedback through continuous improvement processes.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11635",
-   "first_seen": "2026-11-17T10:00:11Z",
-   "description": "Travel to overseas missions and ensure Service delivery fulfilment by deploying, commissioning and testing of VVIP & Enterprise VSAT remote sites as per relevant service orders.\nInterface with the VVIP mission team & manage the communication and relationship with VVIP customers by performing preventive maintenance, offering relevant support to improve system performance and providing customer feedback through continuous improvement processes.\n\nResponsibilities\n• Responsible for the Remote VSAT sites deployment, commissioning & testing of VVIP missions and Enterprise\ncustomers\n• Execution of site surveys for potential and existing VSAT sites and providing the relevant reports for analysis to the\nrelevant team\n• Perform withdrawal, inspection and test of VSAT equipment from the ETISALAT store\n• Perform the packing, arrangement of the VSAT hardware shipment & handover to the customer at the final destination\nin coordination with the relevant team\n• Perform Acceptance Tests upon completion of new installations and/or migration in the presence of the customer\nrepresentative\n• Perform both preventive and corrective maintenance of remote VSAT sites based on the maintenance schedule and as\nper customer request\n• Perform analysis of system performance and diagnosis of component or system faults at the remote VSAT sites\n• Support and plan the Operational requirements for the existing and expected future VSAT Missions\n• Assist in supervising the installation/maintenance work related to the VSAT structures, equipment and systems at the\nremote site\n• Responsible for overseas mission support occurring multiple times during the year\n• Interface with the VVIP Customer mission team and manage the communication and relationship with the VVIP\nCustomer\n• Ensure availability of VSAT services at the site and strive to improve efficiency of the overall system by performing\nappropriate analysis during operation\n• Troubleshoot faults and customer complaints and undertake full responsibility for the equipment and systems assigned\nfor and VSAT Remote sites\n\nQualifications\n• Bachelors in Engineering/Telecommunications/ Electrical Engineering or equivalent.\n• 3-4 years of experience in commissioning Satellite systems.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
-  },
-  {
-   "id": "eand:11640",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Specialist/Security Solutions Project Delivery & Assurance - Mission Command Center",
-   "field": "Cybersecurity",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-17",
-   "summary": "Monitor VVIP & Enterprise VSAT services at the 24x7 Mission Command Center and ensuring the reliability and availability of these services as per the standard operating procedure. \nInterface with the customer to log complaints, requests and provide L1 troubleshooting & support before escalating the concerns to the relevant team.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11640",
-   "first_seen": "2026-11-17T10:00:11Z",
-   "description": "Monitor VVIP & Enterprise VSAT services at the 24x7 Mission Command Center and ensuring the reliability and availability of these services as per the standard operating procedure.\nInterface with the customer to log complaints, requests and provide L1 troubleshooting & support before escalating the concerns to the relevant team.\n\nResponsibilities\n•\nMonitor all VSAT sites and services and reporting of any abnormality in the service/network in a timely manner as per operating procedure\n\n•\nMaintain all logs and fault registers related to VSAT services\n\n•\nPrepare routine reports (utilization reports, fault reports etc.) for management in a timely manner\n\n•\nInterface with the customer and mission field support team\n\n•\nTroubleshoot service anomalies and outages and escalate problems as needed based on escalation matrix\n\n•\nMaintain Customer relationship by validating requirements and providing responses to queries and requests\n\n•\nKeep abreast with each Mission requirement setup and manage any technical issue that might arise during commissioning or operation\n\n•\nMonitor Satellite Interference in the designated customer capacity and report any anomalies in a timely manner\n\n•\nPerform Shift Operation duty as assigned to ensure reliability and availability of various VSAT services for both VVIP & Enterprise customers\n\n•\nAssist with the missions both locally and internationally as and when required\n\n•\nMake arrangements for remote equipment delivery in coordination with the customer, maintaining delivery notes and gate passes, monitoring & maintaining a database for the movement of VVIP equipment between various remote locations\n\n•\nPerforms other related duties as required and assigned\n\nQualifications\n•\nBachelors in Engineering/Telecommunications/ Electrical Engineering or equivalent.\n\n•\n3-4 years of relevant experience.\n\nWe thank all applicants for their interest, however, only those shortlisted for an interview will be contacted. If you have not heard from us within 2-3 weeks of your application, please consider your application as unsuccessful.\n\nAt Etisalat, diversity is our strength and we are committed to creating an inclusive environment for all. We welcome and encourage all people to apply, regardless of gender, background, age and abilities. If you are a person of determination and require an adjustment or accommodation to the selection process, please send your request to DiversityEquity&Inclusion@etisalat.ae"
   },
   {
    "id": "fortinet:24879",
@@ -2563,29 +2310,6 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Systems-Engineer-Hydraulic-Systems-Abu/733629022/",
    "first_seen": "2026-11-13T20:43:34Z",
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nADASI is the regional leader in autonomous systems and services, dedicated to offering holistic solutions – from the development and production of unmanned systems to joint mission analysis and equipment acquisition. We manufacture, operate, and maintain next-generation autonomous capabilities for air, land, and sea, operating in demanding environments. Headquartered in the UAE, we are committed to advancing the region’s technological edge in defense innovation."
-  },
-  {
-   "id": "edge:733644622",
-   "source": "edge",
-   "company": "EDGE · HALCON",
-   "via": "",
-   "title": "Senior Engineer Software",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "HALCON",
-   "posted_date": "2026-11-12",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-Software-Abu/733644622/",
-   "first_seen": "2026-11-12T21:16:09Z",
-   "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nHALCON is seeking an experienced Senior Software Engineer to join our Defence and Aerospace engineering team on a 24-month fixed-term contract. This role is responsible for the specification, architecture, development, integration, and verification of advanced embedded software systems supporting mission-critical military platforms. The successful candidate will work closely with System Technical Leads and multidisciplinary engineering teams to deliver high-performance, safety-critical software solutions for next-generation defence systems.\n\nThe successful candidate will work closely with System Technical Leads, software engineers, FPGA engineers, and integration teams to deliver high-performance, safety-critical software solutions. The role requires deep expertise in embedded software development, software architecture, military standards, and vision-based systems operating on Xilinx-based platforms.\n\nIf you are passionate about solving complex engineering challenges and developing cutting-edge defence technologies, this opportunity offers the chance to make a significant impact on next-generation military systems.\n\nThis position is offered as a 24-month fixed-term contract, with the potential for extension based on project requirements and business needs."
   },
   {
    "id": "g42:3464",
@@ -3090,29 +2814,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nAt FADA we are looking for an experienced Configuration and Data Management (CADM) Specialist to lead and enforce CADM processes across complex, multi-stakeholder space and defense programs. This is a high-impact role where you will ensure consistency, compliance, and traceability of configuration items and program data across the full system lifecycle.\n\nThe ideal candidate will have strong experience in aerospace, defense, or space systems, and be confident managing the technical baseline, ensuring configuration control, and working closely with internal teams, suppliers, and partners to meet both technical and contractual data requirements.\n\nRESPONSIBILITIES\n\r\n\nConfiguration Management"
   },
   {
-   "id": "g42:3470",
-   "source": "g42",
-   "company": "G42 · Inception42",
-   "via": "",
-   "title": "Product Director - Private Investments AI",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "Information Technology Operations",
-   "posted_date": "2026-10-23",
-   "summary": "Become part of our team as Product Director - Private Investments AI, leading the strategy and delivery of AI-powered investment and credit solutions. Drive adoption, mentor product managers, and collaborate with cross-functional teams. Ideal for experienced product leaders with deep FinTech expertise and a strong background in financial technology.",
-   "url": "https://careers.g42.ai/global/en/job/3470",
-   "first_seen": "2026-11-08T18:36:43Z",
-   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Product Director with deep FinTech expertise to lead Alpha, Inception42's investment and credit AI product. You will own strategy, roadmap, and outcomes for institutional investors, lenders, and financial analysts.\n\nTranslate emerging AI capabilities into investment research, due diligence, underwriting support, and portfolio monitoring workflows. Turn fragmented information into reviewable analysis, with clear evidence and user control. Success means accurate work, sustained adoption, and measurable customer value.\n\nYou will lead cross-functional teams spanning Design, Engineering, Science, domain experts, and Growth. You will make difficult trade-offs, stay close to customers and product details, and mentor product managers.\n\nResponsibilities:\n\r\n\nProduct strategy and discovery\n\n• Define Alpha’s vision, target markets, differentiation and roadmap, aligning customer needs with emerging AI capabilities.\n\n• Engage investment analysts, portfolio managers, credit teams and senior decision-makers to understand workflows, buying criteria and adoption barriers.\n\n• Assess competitors and alternatives; validate demand through research, AI-assisted prototypes and pilots. Prioritise by customer value, commercial potential, feasibility and risk, coordinating shared capabilities with Catalyst.\n\nInvestment and credit workflows\n\n• Own requirements for opportunity screening, company and sector research, due diligence, valuation support and investment committee materials.\n\n• Develop workflows for financial statement analysis, cash-flow and debt-service assessment, downside scenarios, credit memos, covenant review and portfolio monitoring.\n\n• Define AI behaviour and acceptance criteria, enabling analyst review, collaboration, versioning and approval, with Excel, Word and PowerPoint outputs.\n\n• Prioritise integrations with filings, transcripts, market and credit data, internal research and deal rooms; guide licensing, access rights and build-versus-partner decisions.\n\nAI development, quality and governance\n\n• Partner with Science and Engineering on models, retrieval-augmented generation, prompts, context, memory, tools and agent orchestration.\n\n• Ensure accurate extraction and reconciliation across documents and tables, accounting for entities, periods, currencies, units, metric definitions, freshness and conflicting evidence.\n\n• Make outputs traceable to sources, separating reported facts, calculations, assumptions and AI interpretations, with reliable calculation tools and reviewable inputs.\n\n• Own evaluation frameworks, test sets, analyst reviews and release thresholds for numerical accuracy, citations, completeness, financial reasoning and task success; monitor regressions and feedback.\n\n• Define safeguards for fabricated outputs, missing evidence, tool failures and long-running actions, with intervention, recovery and approval paths.\n\n• Embed AI disclosure, permissions, audit trails and sovereign data residency. Partner with Security, Legal, Risk and Compliance on confidentiality, material non-public information and information barriers.\n\n• Agree approved uses and validation evidence with customer governance teams; assess English and Arabic content for language quality, numerical fidelity and localisation.\n\nDelivery and commercial outcomes\n\n• Lead discovery, launch and iteration across Design, Engineering, Science, domain experts and Growth, balancing scope, readiness, quality, reliability, latency and cost.\n\n• Own the business case and product performance; support pricing, packaging, positioning and enterprise sales, accounting for data, inference, review and support costs.\n\n• Convert pilots into sustained adoption through repeatable onboarding, workflow templates and training.\n\n• Track task success, time to validated analysis, errors, corrections and abandonment alongside adoption, conversion, retention, expansion and unit economics.\n\nLeadership\n\n• Align technical, financial and commercial stakeholders on priorities and trade-offs; communicate effectively with customers and leadership.\n\n• Mentor product managers, support hiring and strengthen discovery, evaluation and product reviews while remaining hands-on with experiments, feedback and production performance.\n\nQualifications:\n\r\n\nWhat We’re Looking For\n\n• 10+ years in product management or closely related roles, with substantial ownership of complex products at senior or principal level and a record of launching and scaling financial technology.\n\n• Knowledge of institutional investment or credit workflows, with working fluency across both.\n\n• Experience building products for analysts, investment teams, lenders, or risk professionals.\n\n• Strong understanding of financial statements, valuation, leverage, and credit risk.\n\n• Ability to interrogate financial models and challenge analytical assumptions.\n\n• Experience delivering enterprise software with measurable adoption and commercial impact, including direct customer discovery and engagement with senior financial stakeholders.\n\n• Experience taking AI-powered products, such as agents, copilots, or intelligent workflows, from concept to production and measurable adoption.\n\n• Practical fluency in large language models, retrieval-augmented generation, context, memory, tool use, and evaluations. Ability to reason with technical teams about quality, latency, reliability, and cost.\n\n• Hands-on use of AI tools to prototype workflows, test model behaviour, and accelerate research, analysis, or delivery.\n\n• Strong analytical and commercial skills, including hands-on use of Excel, SQL, or comparable tools to investigate data, test hypotheses, and measure outcomes.\n\n• Clear written and verbal communication, leadership across functions, and sound judgement in ambiguous environments where accuracy and customer trust are critical.\n\n• A bachelor's degree in finance, economics, computer science, engineering, business, or a related field, or equivalent practical experience.\n\n• Sound product judgement and financial rigour: test assumptions against customer evidence, check the numbers, and change direction when warranted.\n\n• Hands-on ownership and collaborative leadership: experiment to resolve uncertainty, welcome challenge, and stay accountable for outcomes beyond launch.\n\nNice to Have\n\n• Prior investment banking, asset management, private equity, private credit, corporate lending, or credit research experience alongside product leadership.\n\n• Experience with financial data providers, document intelligence, financial modelling tools, or enterprise integrations and data-access controls.\n\n• Experience with financial institutions, sovereign deployment, and regulated enterprise procurement. Arabic language ability and bilingual product experience are advantages.\n\n• CFA, FRM, or another relevant finance qualification; or similar practical depth in investment or credit analysis.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
-  },
-  {
    "id": "g42:3472",
    "source": "g42",
    "company": "G42 · Inception42",
@@ -3134,6 +2835,29 @@
    "url": "https://careers.g42.ai/global/en/job/3472",
    "first_seen": "2026-11-08T18:36:43Z",
    "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Principal Product Designer to lead design work and manage a design pod across our AI-native portfolio: personal AI agents, executive intelligence, agentic workflows, governance platforms, and domain-specific solutions.\n\nThis is a role for an inventor. Your central job is to translate abstract vision — an executive ambition, a policy goal, a model capability that appeared six months ago — into concrete, innovative products that people trust and use every day. Your work will define how people should delegate real work to autonomous systems, and stay in control of the outcomes achieved by AI that are inherently non-deterministic.\n\nYou will own design from discovery through delivery, set the craft bar and the design systems across multiple products, and redefine the product design best practices at Inception42. You will work at the boundary of design, product, and applied AI — shaping not only the interface, but how the AI behaves with it.\n\nResponsibilities:\n\r\n\nVision and strategy\n\n• Define the design vision, experience principles and quality standards across Inception42’s AI product portfolio.\n\n• Translate business ambitions, government requirements and emerging AI capabilities into practical product concepts and shipped experiences.\n\n• Partner with Product, Engineering and Science to shape near- and long-term roadmaps, strengthen design thinking and improve delivery processes.\n\nEnd-to-end AI product design\n\n• Lead discovery, user research, journey mapping, interaction design, prototyping, usability testing and production, owning design from strategy through launch.\n\n• Manage multiple projects in a fast-moving environment, balancing ambiguity, stakeholder input, functional requirements and timelines.\n\n• Design intuitive agents, copilots, multi-agent systems, dashboards, conversational interfaces and workflows, including memory, citations and long-running actions.\n\n• Design for uncertainty and failure, including incorrect or fabricated outputs, incomplete information, refusals, streaming, latency, tool errors and unpredictable behaviour.\n\n• Make AI capabilities and limitations clear, helping users judge reliability, delegate work confidently and retain control over outcomes.\n\n• Collaborate on prompts, system behaviour, tone of voice, output structure, content standards and guardrails so AI behaviour supports the intended experience.\n\n• Define good output from the user’s perspective and contribute to evaluation rubrics, test sets and human review loops.\n\n• Ground decisions in user and market research, behavioural data, telemetry and stakeholder feedback.\n\n• Define and measure adoption, task success, time-to-value, correction and abandonment rates, and users’ ability to judge when to trust AI.\n\nDesign systems and quality\n\n• Establish and govern reusable design systems across web, mobile, conversational, voice and workflow experiences.\n\n• Use Figma, prototyping tools and AI tools to explore ideas quickly; use working prototypes to test concepts and align stakeholders.\n\n• Maintain clear design specifications and uphold consistent standards for interaction, visual design, content and usability through delivery.\n\n• Support English and Arabic experiences, including right-to-left layouts, bilingual typography and cultural context.\n\n• Embed responsible and sovereign AI requirements, including AI disclosure, privacy, data residency, auditability and human oversight.\n\nLeadership and influence\n\n• Lead a design pod while remaining hands-on with the most complex design challenges.\n\n• Recruit, mentor and develop permanent and contract designers, strengthening craft, critique and product thinking.\n\n• Present design concepts and decisions clearly to Product, Engineering, Science, leadership, government stakeholders, enterprise customers and partners.\n\n• Translate high-level feedback into actionable improvements and explain complex ideas effectively to executives, engineers and domain experts.\n\nQualifications:\n\r\n\n• 10+ years of product design experience, with experience managing teams for major design initiatives.\n• An online portfolio demonstrating end-to-end product ownership, interaction design, visual craft, and measurable outcomes. Case studies should show your process and your decisions, not only final screens.\n• Experience with best practices for user interface design, information architecture, and interaction design.\n• Experience with life-cycle design projects, from design strategy through to execution.\n• Experience designing complex enterprise, SaaS, workflow, operational, or data-rich products.\n• Strong expertise in user research, information architecture, prototyping, usability testing, and design systems.\n• Expert proficiency in Figma and other design and prototyping tools.\n• Experience designing AI-powered products such as agents, copilots, conversational UIs, intelligent workflows.\n• Practical understanding of human–AI interaction, explainability, trust, confidence, user control, and HITL.\n• Familiarity with AI concepts such as prompts, context, RAG, citations, memory, evaluations\n• Experience using AI-assisted design, coding, research, or prototyping tools in your day-to-day work.\n• Strong leadership, stakeholder management, communication, and presentation skills,\n• Ability to work with ambiguity and to find clarity in a fast-pacing and changing environment\n• Bachelor’s or Master’s degree in Product Design, Interaction Design, Human–Computer Interaction, or related fields\n\nPreferred qualifications\n\n• Experience with AI governance, workflow builders, decision-intelligence products, or enterprise AI platforms.\n• Experience designing bilingual Arabic and English products; Arabic language ability is a plus but not required\n• Familiarity with frontend technologies or design-to-code workflows, and the ability to prototype in code.\n• Solid grasp of conversational and voice design fundamentals.\n• Experience working directly with senior executives, government stakeholders, and enterprise customers.\n• Experience in regulated domains such as healthcare, energy, financial services, or the public sector.\n• Experience building or scaling a design function from a small base.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+  },
+  {
+   "id": "g42:3470",
+   "source": "g42",
+   "company": "G42 · Inception42",
+   "via": "",
+   "title": "Product Director - Private Investments AI",
+   "field": "Data & AI",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Information Technology Operations",
+   "posted_date": "2026-10-23",
+   "summary": "Become part of our team as Product Director - Private Investments AI, leading the strategy and delivery of AI-powered investment and credit solutions. Drive adoption, mentor product managers, and collaborate with cross-functional teams. Ideal for experienced product leaders with deep FinTech expertise and a strong background in financial technology.",
+   "url": "https://careers.g42.ai/global/en/job/3470",
+   "first_seen": "2026-11-08T18:36:43Z",
+   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Product Director with deep FinTech expertise to lead Alpha, Inception42's investment and credit AI product. You will own strategy, roadmap, and outcomes for institutional investors, lenders, and financial analysts.\n\nTranslate emerging AI capabilities into investment research, due diligence, underwriting support, and portfolio monitoring workflows. Turn fragmented information into reviewable analysis, with clear evidence and user control. Success means accurate work, sustained adoption, and measurable customer value.\n\nYou will lead cross-functional teams spanning Design, Engineering, Science, domain experts, and Growth. You will make difficult trade-offs, stay close to customers and product details, and mentor product managers.\n\nResponsibilities:\n\r\n\nProduct strategy and discovery\n\n• Define Alpha’s vision, target markets, differentiation and roadmap, aligning customer needs with emerging AI capabilities.\n\n• Engage investment analysts, portfolio managers, credit teams and senior decision-makers to understand workflows, buying criteria and adoption barriers.\n\n• Assess competitors and alternatives; validate demand through research, AI-assisted prototypes and pilots. Prioritise by customer value, commercial potential, feasibility and risk, coordinating shared capabilities with Catalyst.\n\nInvestment and credit workflows\n\n• Own requirements for opportunity screening, company and sector research, due diligence, valuation support and investment committee materials.\n\n• Develop workflows for financial statement analysis, cash-flow and debt-service assessment, downside scenarios, credit memos, covenant review and portfolio monitoring.\n\n• Define AI behaviour and acceptance criteria, enabling analyst review, collaboration, versioning and approval, with Excel, Word and PowerPoint outputs.\n\n• Prioritise integrations with filings, transcripts, market and credit data, internal research and deal rooms; guide licensing, access rights and build-versus-partner decisions.\n\nAI development, quality and governance\n\n• Partner with Science and Engineering on models, retrieval-augmented generation, prompts, context, memory, tools and agent orchestration.\n\n• Ensure accurate extraction and reconciliation across documents and tables, accounting for entities, periods, currencies, units, metric definitions, freshness and conflicting evidence.\n\n• Make outputs traceable to sources, separating reported facts, calculations, assumptions and AI interpretations, with reliable calculation tools and reviewable inputs.\n\n• Own evaluation frameworks, test sets, analyst reviews and release thresholds for numerical accuracy, citations, completeness, financial reasoning and task success; monitor regressions and feedback.\n\n• Define safeguards for fabricated outputs, missing evidence, tool failures and long-running actions, with intervention, recovery and approval paths.\n\n• Embed AI disclosure, permissions, audit trails and sovereign data residency. Partner with Security, Legal, Risk and Compliance on confidentiality, material non-public information and information barriers.\n\n• Agree approved uses and validation evidence with customer governance teams; assess English and Arabic content for language quality, numerical fidelity and localisation.\n\nDelivery and commercial outcomes\n\n• Lead discovery, launch and iteration across Design, Engineering, Science, domain experts and Growth, balancing scope, readiness, quality, reliability, latency and cost.\n\n• Own the business case and product performance; support pricing, packaging, positioning and enterprise sales, accounting for data, inference, review and support costs.\n\n• Convert pilots into sustained adoption through repeatable onboarding, workflow templates and training.\n\n• Track task success, time to validated analysis, errors, corrections and abandonment alongside adoption, conversion, retention, expansion and unit economics.\n\nLeadership\n\n• Align technical, financial and commercial stakeholders on priorities and trade-offs; communicate effectively with customers and leadership.\n\n• Mentor product managers, support hiring and strengthen discovery, evaluation and product reviews while remaining hands-on with experiments, feedback and production performance.\n\nQualifications:\n\r\n\nWhat We’re Looking For\n\n• 10+ years in product management or closely related roles, with substantial ownership of complex products at senior or principal level and a record of launching and scaling financial technology.\n\n• Knowledge of institutional investment or credit workflows, with working fluency across both.\n\n• Experience building products for analysts, investment teams, lenders, or risk professionals.\n\n• Strong understanding of financial statements, valuation, leverage, and credit risk.\n\n• Ability to interrogate financial models and challenge analytical assumptions.\n\n• Experience delivering enterprise software with measurable adoption and commercial impact, including direct customer discovery and engagement with senior financial stakeholders.\n\n• Experience taking AI-powered products, such as agents, copilots, or intelligent workflows, from concept to production and measurable adoption.\n\n• Practical fluency in large language models, retrieval-augmented generation, context, memory, tool use, and evaluations. Ability to reason with technical teams about quality, latency, reliability, and cost.\n\n• Hands-on use of AI tools to prototype workflows, test model behaviour, and accelerate research, analysis, or delivery.\n\n• Strong analytical and commercial skills, including hands-on use of Excel, SQL, or comparable tools to investigate data, test hypotheses, and measure outcomes.\n\n• Clear written and verbal communication, leadership across functions, and sound judgement in ambiguous environments where accuracy and customer trust are critical.\n\n• A bachelor's degree in finance, economics, computer science, engineering, business, or a related field, or equivalent practical experience.\n\n• Sound product judgement and financial rigour: test assumptions against customer evidence, check the numbers, and change direction when warranted.\n\n• Hands-on ownership and collaborative leadership: experiment to resolve uncertainty, welcome challenge, and stay accountable for outcomes beyond launch.\n\nNice to Have\n\n• Prior investment banking, asset management, private equity, private credit, corporate lending, or credit research experience alongside product leadership.\n\n• Experience with financial data providers, document intelligence, financial modelling tools, or enterprise integrations and data-access controls.\n\n• Experience with financial institutions, sovereign deployment, and regulated enterprise procurement. Arabic language ability and bilingual product experience are advantages.\n\n• CFA, FRM, or another relevant finance qualification; or similar practical depth in investment or credit analysis.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
    "id": "g42:3414",
@@ -3410,29 +3134,6 @@
    "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Senior-Software-Engineer_R274043",
    "first_seen": "2026-11-05T20:54:22Z",
    "description": "JOB DESCRIPTION\n\nSenior Software Engineer\n\nAbout Sysco LABS:\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry.\n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion.\n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations.\n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer.\n\nRole Overview\n\nIndependently delivers well-engineered, secure code while guiding junior engineers on best practices and taking ownership of medium-complexity problems. This role combines strong hands-on engineering - architecture, coding, testing, cloud/DevOps - with mentorship, design judgment, and the responsible use and oversight of AI-assisted development tools.\n\nDevelops expertise in the Pricefx ecosystem, understand platform capabilities and best practices, and contributes to the design and delivery of scalable, maintainable pricing solutions on Pricefx platform.\n\nSome flexibility in daily schedule may be expected, on an as-needed basis, to allow for reasonable working-hour overlap with global colleagues, supporting collaboration across regions including North America and Europe.\n\nKey Responsibilities\n\nTechnical Delivery & Architecture\n\n• Apply OOP/SOLID principles, design patterns, and data structures & algorithms confidently, and guide juniors on the same - with a focus on code maintainability and readability. Actively contribute to design discussions and code reviews, helping prioritize vulnerability and quality fixes.\n• Apply secure programming practices and leverage approved frameworks/libraries to build efficient, secure software. Use AI coding assistants confidently for generation, debugging, and refactoring, and guide juniors on responsible usage, output validation, and AI's limitations.\n• Interpret functional, non-functional, and business requirements across development, testing, and operations; build strong understanding of the team's business domain and enterprise architecture patterns to explain solution trade-offs clearly.\n• Design and implement features that integrate approved AI services, understanding cost, latency, and model trade-offs; stay open to learning new languages, frameworks, and tools as team needs evolve.\n• Develop and maintain solutions on the Pricefx SaaS platform using the Pricefx application framework, configuring and extending platform capabilities to meet business requirements.\n• Complete Pricefx training and successfully obtain the Pricefx Configuration Engineer certification, building expertise in the Pricefx application framework and platform capabilities.\n\nDelivery, Quality & Operations\n\n• Manage version control and branching practices, and operate proficiently within the team's project methodology (Scrum, Kanban etc.); support release management planning and scheduling.\n• Drive code quality - implementing best practices, guiding peers, and participating in reviews - while writing effective unit/integration tests and delivering solutions with minimal production defects. Hold AI-generated code and tests to the same review rigor as human-written work.\n• Perform root cause analysis independently, resolving issues from straightforward through medium complexity, using approved monitoring tools (e.g., DataDog, CloudWatch).\n• Contribute comfortably to DevOps and cloud tasks, remediate vulnerabilities using approved security tooling, and integrate cloud services with an understanding of cost, security, and performance trade-offs.\n\nPeople & Stakeholder Management\n\n• Communicate clearly and constructively, verbally and in writing, maintaining transparent two-way communication within the team; actively participate in ceremonies and planning, including accurate task estimation.\n• Support task planning and mentor junior members - identify teammates who need extra support and communicate with team leadership.\n• Grow awareness of the business impact of technical decisions; document and share knowledge, recommend learning resources for less experienced engineers, and stay current on industry and AI trends.\n• Proactively evaluate new technologies, tools, and AI-driven improvement ideas that could benefit the team, discussing outcomes collaboratively.\n• Participate in technical interviews as needed, assessing candidates' coding and problem-solving skills to help maintain a high engineering bar.\n\nRequirements\n\nTechnical Skills\n\n• Strong command of OOP/SOLID principles, design patterns, and data structures & algorithms, with practical secure programming knowledge.\n• Confident use of design patterns/reference architectures with clear articulation of trade-offs.\n• Comfortable with at least one cloud platform (AWS/GCP/Azure), DevOps/CI-CD fundamentals, and IaC.\n• Judgment-driven use of AI coding assistants, including validating output and guiding others on safe usage.\n• Exposure to Groovy programming language and scripting concepts is considered an added advantage.\n\nLeadership & Soft Skills\n\n• Strong verbal and written communication, both upward and downward within the team.\n• Demonstrated mentorship of junior engineers.\n• Autonomous problem-solving within an assigned domain, without requiring close supervision.\n• Reliable task estimation and self-management within a defined project methodology.\n\nExperience & Education\n\n• Bachelor's degree in Computer Science, Engineering, or related field.\n• 2+ years of professional software engineering experience.\n\nBenefits: \n\n• Performance-based annual bonus \n• Performance rewards and recognition \n• Agile Benefits - special allowances for Health, Wellness & Academic purposes  Entertainment allowance \n• Team engagement allowance \n• Comprehensive Health & Life Insurance Cover - extendable to parents and in-laws \n• Hybrid work arrangement   \n\nSysco LABS is an Equal Opportunity Employer."
-  },
-  {
-   "id": "eand:11383",
-   "source": "eand",
-   "company": "e& (Etisalat)",
-   "via": "",
-   "title": "Sr. Engineer Mobile Customer Support and Special Events (Nafis))",
-   "field": "IT Support",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-05",
-   "summary": "Etisalat x NAFIS\nThe Sr. Engineer Mobile Customer Support and Special Events role is a critical position within the e& UAE/Tech/D&FO/Mobile Network Development department. You will coordinate special events, manage customer complaints, and ensure timely site integration, all while collaborating with various teams to resolve mobile coverage issues.",
-   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11383",
-   "first_seen": "2026-11-05T08:52:07Z",
-   "description": "As the Sr. Engineer, you will be at the forefront of customer support and event management. Your role is to ensure a seamless experience for our customers, especially during special events, by promptly addressing any complaints and ensuring optimal mobile coverage. You will act as a liaison between customers and internal teams, facilitating effective communication and problem-solving.\n\nResponsibilities\n• Coordinates all activities related to the installation and commissioning of Mobile sites for Special events.\n• Interfaces closely with Customer Experience Team on Special Events and customer complaints.\n• Closely follow up the development of Mobile sites related to customer complaints.\n• Document, log and close customer complaints related to Mobile coverage.\n• Support in the provisioning of SR’s and customer approval documentation.\n• Provides various reports related to Customer Complaints for Management review.\n• Facilitate issue resolution between customers and engineering teams that impact on mobile customer experience related to mobile coverage complaints.\n• Keeps abreast of new technologies, systems and developments in the Mobile customer experience field.\n\nQualifications\n• Bachelor's degree in Engineering, Telecommunications/ Electrical Engineering or equivalent\n• Strong project management skills with the ability to handle multiple tasks simultaneously.\n• Excellent communication and interpersonal skills, with a customer-centric approach\n• Analytical mindset with the ability to interpret data and make informed decisions.\n• Flexibility to work extended hours during special events and emergencies.\n• Strong problem-solving skills and the ability to think critically under pressure.\n• Willingness to continuously learn and adapt to new technologies and industry trends"
   },
   {
    "id": "syscolabs:R272517",
@@ -4308,29 +4009,6 @@
    "url": "https://careers.astratech.ae/jobs/7891227-scrum-master",
    "first_seen": "2026-10-28T19:15:22Z",
    "description": "Role Summary\n\nWe are looking for an experienced Scrum Master with a strong background in consumer technology and communication platforms to drive agile delivery across our cross-functional product and engineering teams. In this role, you will act as a servant leader and agile coach, ensuring teams deliver high-quality software on time, within scope, and with a focus on continuous improvement. The ideal candidate will bring a deep understanding of agile frameworks, experience scaling complex digital products within a fast-paced startup or scale-up consumer platform environment, and familiarity navigating regulatory and compliance processes in financial software delivery. Additionally, you should possess prior exposure to API-driven architectures and technical delivery, alongside hands-on proficiency with tools like Jira, Confluence, Miro, Azure DevOps, or similar.\n\nResponsibilities\n\n•\nLead and facilitate all Scrum ceremonies — daily stand-ups, sprint planning, backlog refinement, sprint reviews, and retrospectives.\n\n•\nPartner with Product Owners and Engineering Managers to ensure clear prioritization and alignment of sprint goals.\n\n•\nRemove blockers, manage dependencies, and drive continuous improvement in delivery processes.\n\n•\nEnsure adherence to agile principles and best practices across teams.\n\n•\nFoster a culture of transparency, accountability, and collaboration.\n\n•\nTrack and analyze sprint metrics (velocity, burn-downs, cycle time) to help teams improve efficiency and predictability.\n\n•\nGuide teams in adopting agile tools (e.g., Jira, Confluence) and techniques that best fit fintech product cycles.\n\n•\nCollaborate closely with compliance, security, and data teams to ensure agile delivery.\n\n•\nSupport multiple squads working on communications, AI, platform, customer service and experience\n\n•\nCoach and mentor team members and stakeholders in agile mindset and practices.\nRequirements\n\n•\nBachelor’s degree in Computer Science, Engineering, Business, or related field (Master’s preferred).\n\n•\nCertified Scrum Master (CSM, PSM I/II) or equivalent agile certification.\n\n•\n4+ years of experience as a Scrum Master in agile software development environments.\n\n•\nProven experience working in consumer platforms\n\n•\nStrong understanding of agile frameworks (Scrum, Kanban, SAFe) and DevOps practices.\n\n•\nExceptional facilitation, communication, and stakeholder management skills.\n\n•\nComfortable working with distributed or cross-functional teams.\n\n•\nData-driven mindset with experience using delivery metrics to drive improvement."
-  },
-  {
-   "id": "nyuad:assistant-director--it-experience-and-service-delivery---it-operations-and-service-management",
-   "source": "nyuad",
-   "company": "NYU Abu Dhabi",
-   "via": "",
-   "title": "Assistant Director, IT Experience and Service Delivery - IT Operations and Service Management",
-   "field": "Systems & Infrastructure",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "",
-   "summary": "",
-   "url": "https://nyuad.nyu.edu/en/about/careers/administration-staff/2026/10/assistant-director--it-experience-and-service-delivery---it-operations-and-service-management.html",
-   "first_seen": "2026-10-28T19:15:22Z",
-   "description": "Position Summary\nApplications are welcome from all qualified candidates. In line with UAE regulations, Emirati candidates are encouraged to apply.\n\nNew York University Abu Dhabi (NYUAD) seeks to appoint a Assistant Director, IT Experience and Service Delivery reporting to the Director, IT Operations and Service Management.\n\nThe Assistant Director, IT Experience and Service Delivery leads the delivery and continual improvement of NYU Abu Dhabi’s primary end-user facing technology service capability. The role is responsible for ensuring faculty, students, staff, researchers, residents, visitors, guests, and campus partners receive consistent, responsive, professional, and user-centered technology support across academic, research, residential, administrative, instructional, meeting-room, public-computing, and event environments.\n\nThe portfolio encompasses Client Services, including the IT Experience Center and on-site support across workspaces, instructional, meeting-room and special spaces; endpoint and end-user technology service delivery; Event Services; Community Services; Residential technology support; and VIP and high-touch support. The role brings these capabilities together within an integrated service-delivery model with clear ownership, standards, escalation paths, performance measures, and accountability for the quality of the end-user technology experience and journey.\n\nThe Assistant Director leads a blended IT Experience & Service Delivery organization consisting of NYUAD service leads together with managed services providers and external support providers. The role maintains institutional accountability for service quality regardless of delivery model, ensuring internal and external teams operate as a coordinated organization against common service expectations, processes, performance measures, and values.\n\nWorking within the strategy, governance, and operational frameworks established by the Director, IT Operations and Service Management, the Assistant Director translates service objectives into effective operating models, workforce plans, processes, standards, and continual-improvement initiatives. The role works closely with NYUAD IT teams, NYU global partners, vendors, and service providers to provide a cohesive technology experience across NYUAD.\n\nKey Responsibilities:\n\nLead IT Experience & Service Delivery and the end-user technology experience\n\n•\nLead the full portfolio of end-user facing technology services across NYU Abu Dhabi, establishing an integrated operating model model spanning Client Services, the IT Experience Center, academic technology and learning-space support, endpoint and end-user technology service delivery, Event Services, Community Services, residential technology support, and VIP and high-touch support\n\n•\nTranslate the strategic direction and service expectations established by the Director, IT Operations and Service Management into operational plans, service standards, staffing models, performance expectations, and continual-improvement priorities\n\n•\nProvide leadership, direction, coaching, and performance oversight for NYUAD service leads and staff across the IT Experience & Service Delivery portfolio, while ensuring managed-services personnel operate as an integrated extension of the NYUAD IT Experience & Service Delivery organization. Maintain clear institutional ownership and accountability for service outcomes regardless of whether services are delivered by NYUAD employees, contractors, or managed-services partners\n\n•\nEnsure services provide a consistent, responsive, and professional experience across user communities, engagement channels and physical environments while appropriately responding to the distinct needs of faculty, students, researchers, administrative staff, residents, visitors, guests, and institutional leadership. Maintain accountability for the quality of the end-user journey, including communication, follow-up, escalation, and hand-offs where technical resolution depends on other resolver groups\n\n•\nFacilitate user onboarding interviews, targeted end-user training and office hours, as required, to promote technology adoption, strengthen user capability, and address emerging community needs\n\n•\nRepresent IT Experience & Service Delivery in cross-functional IT planning and contribute operational expertise and user insight to departmental discussions regarding service strategy, operational priorities, technology adoption, service improvement and the overall technology experience\n\nLead Client Services, the IT Experience Center and learning-space support\n\n• Lead Client Services and the IT Experience Center as NYUAD's primary on-campus, end-user facing Tier 1 capability, together with on-site and end-user technology support across workspaces, instructional rooms, meeting rooms, special spaces, and shared campus environments. Ensure effective intake, triage, resolution, escalation, communication, request fulfillment, classroom readiness, and first-line AV support\n• Develop and maintain a tiered and integrated support model that emphasizes resolution at the earliest appropriate level, equips frontline teams with the knowledge, tools, and authority required to resolve a broad range of issues, works in close partnership with the Global IT Service Desk and provides clear and accountable escalation to service owners and specialist teams when needed\n• Establish and maintain operating procedures, staffing and scheduling models, knowledge-management practices, service standards, quality measures, and performance expectations that support consistent and effective service delivery across walk-up, appointment-based, phone, email, portal, classroom, and other agreed user-facing support channels and campus environments\n• Monitor service demand, response and resolution performance, first-contact and first-visit resolution, escalation trends, user satisfaction, walk-in wait times, appointment availability, room readiness, recurring issues, and other relevant service indicators. Use these insights to improve operational effectiveness, service quality, and the overall technology experience\n• Advance guided self-service, knowledge-centered support, automation, remote-support capabilities, practical digital-enablement sessions, and other modern service-delivery approaches that improve accessibility, build user capability, increase resolution efficiency, and reduce avoidable support demand\n\nOversee endpoint and end-user technology service delivery\n\n• Provide functional leadership for the end user facing delivery of endpoint and end-user computing services, including university-managed desktops, laptops, mobile devices, peripherals, software delivery, device provisioning, equipment lending, and associated end-user technologies\n• Oversee the operational service lifecycle of end-user devices from provisioning and deployment through configuration, support, refresh coordination, asset management, and secure retirement, ensuring clear ownership and effective hand-offs with the teams responsible for underlying platform and engineering services\n• Direct NYUAD staff, service leads, and managed-services personnel responsible for endpoint and user technology services, establishing clear standards, responsibilities, performance expectations, documentation requirements, and escalation practices\n• Work closely with Infrastructure Services and Information Security, Technology Governance, and relevant engineering teams to ensure endpoint environments are standardized, securely managed, supportable, current, and appropriately responsive to academic, research, administrative, and specialized requirements\n• Promote modern management practices including automated provisioning, endpoint-management platforms, proactive monitoring and remediation, remote support, software automation, and accurate asset and configuration information\n• Ensure new or changed end-user technologies transition effectively into service with appropriate documentation, knowledge, support processes, training, tools, and escalation pathways\n\nDrive service performance, continual improvement, and operational maturity\n\n• Work closely with the Service Management function to implement ITSM standards, processes, performance measures, service reporting, and continual-improvement practices across the IT Experience & Service Delivery portfolio\n• Establish and review a balanced set of SLAs, KPIs, service-quality measures, end-user experience indicators, and performance expectations across Client Services, the IT Experience Center, learning spaces, Event Services, Community Services, asset and equipment support, NYUAD teams and managed-services providers\n• Analyze operational data, user feedback, recurring incidents, escalation patterns, support demand, vendor performance, and service trends to identify opportunities for process improvement, automation, knowledge development, workforce optimization, and service redesign\n• Promote participation in IT service surveys across the community and work with service owners to incorporate survey findings into service-improvement priorities and actions\n• Participate actively in incident, request, problem, change, knowledge, major incident, service transition, and continual-improvement processes, ensuring the IT Experience & Service Delivery perspective and end-user impact are appropriately represented\n• Ensure managed-services providers meet contractual and operational expectations and work with service leads, vendors, and the Director, IT Operations and Service Management to address performance gaps, capacity concerns, or systemic delivery issues\n• Ensure IT Experience & Service Delivery teams are operationally ready to support new technologies and services prior to transition into production, including appropriate knowledge, documentation, support procedures, training, tools, workforce capacity, and escalation paths\n• Promote a culture of accountability, service excellence, collaboration, continuous learning, and data-informed decision-making across the IT Experience & Service Delivery organization\n\nLead Event Services and VIP/High-Touch Support\n\n• Lead the delivery of AV and technology support for academic, institutional, leadership, and selected commercial events, including conferences, ceremonies, executive engagements, visiting dignitaries, strategic guests, and other high-visibility activities requiring coordinated technology services\n• Establish repeatable event-technology service models based on the scale, complexity, visibility, and risk of individual events, including appropriate requirements capture, planning, staffing, technical rehearsals, readiness checks, onsite support, contingency handling, escalation, and post-event review\n• Direct the work of NYUAD staff, technical leads, managed-services personnel, contractors, and external technology providers supporting events, ensuring responsibilities and accountability are clearly established\n• Partner with event organizers, Events, Public Affairs, Communications, Facilities, Campus Services, academic and administrative units, Infrastructure Services, AV Infrastructure, and other relevant stakeholders to understand requirements and ensure technology services are appropriately planned and delivered\n• Develop standards, procedures, service offerings, and support tiers that reduce dependence on ad hoc or individual-dependent practices while retaining the flexibility required for specialized, high-profile or institutionally critical activities\n• Use event feedback and operational experience to continuously improve readiness, service quality, resource utilization, and the overall event technology experience\n\nLead Community Services and residential technology support\n\n• Lead Community Services across NYUAD, including user-facing IT communications, support guidance, basic digital enablement, tool adoption, community engagement, and feedback capture, while retaining clear and effective technology support for the University's residential community\n• Establish defined community-facing and residential technology service models with clear service boundaries, ownership, support channels, escalation pathways, performance expectations, communications service guides, and adoption support\n• Provide operational direction and performance oversight for NYUAD and managed-services personnel delivering community-facing and residential technology support, ensuring consistent service standards and effective coordination with other IT teams\n• Partner closely with Infrastructure Services, Student Affairs, Residential Education, Campus Services, Facilities, Information Security, academic units, and other relevant stakeholders to resolve cross-functional issues, strengthen service communication and adoption, and improve the community technology experience\n• Use service data, recurring issue analysis, self-service usage, user feedback, and engagement with faculty, students, researchers, staff, and residents to identify service gaps, improve support processes and guidance, and inform future technology and service improvements\n• Ensure Community Services and residential technology support are integrated into the broader IT Experience & Service Delivery and IT Operations model rather than operating as a separate or ad hoc support functions"
   },
   {
    "id": "michaelpage:jn-062026-7031664",
