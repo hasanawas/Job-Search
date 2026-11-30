@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T21:31:34Z",
+ "updated_at": "2026-11-30T10:55:33Z",
  "fields": [
   "Cybersecurity",
   "Data & AI",
@@ -21,9 +21,9 @@
    "id": "eand",
    "company": "e& (Etisalat)",
    "careers_page": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 1,
    "listed": 5,
    "in_location": 5,
@@ -34,9 +34,9 @@
    "id": "fortinet",
    "company": "Fortinet",
    "careers_page": "https://www.fortinet.com/corporate/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 15,
    "listed": 1079,
    "in_location": 26,
@@ -47,9 +47,9 @@
    "id": "g42",
    "company": "G42",
    "careers_page": "https://careers.g42.ai/global/en/home",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 32,
    "listed": 40,
    "in_location": 33,
@@ -60,12 +60,12 @@
    "id": "ifs",
    "company": "IFS",
    "careers_page": "https://www.ifs.com/en/about/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 27,
    "listed": 255,
-   "in_location": 37,
+   "in_location": 36,
    "it": 27,
    "new": 0
   },
@@ -73,25 +73,25 @@
    "id": "accenture",
    "company": "Accenture",
    "careers_page": "https://www.accenture.com/ae-en/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
-   "it_jobs": 30,
-   "listed": 34,
-   "in_location": 34,
-   "it": 30,
-   "new": 0
+   "last_ok_at": "2026-11-30T10:55:33Z",
+   "it_jobs": 32,
+   "listed": 36,
+   "in_location": 36,
+   "it": 32,
+   "new": 2
   },
   {
    "id": "syscolabs",
    "company": "Sysco LABS",
    "careers_page": "https://syscolabs.lk/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 42,
-   "listed": 48,
-   "in_location": 48,
+   "listed": 47,
+   "in_location": 47,
    "it": 42,
    "new": 0
   },
@@ -99,22 +99,22 @@
    "id": "presight",
    "company": "Presight",
    "careers_page": "https://careers.presight.ai/",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 2,
    "listed": 3,
    "in_location": 3,
    "it": 2,
-   "new": 0
+   "new": 1
   },
   {
    "id": "khazna",
    "company": "Khazna Data Centers",
    "careers_page": "https://khaznadatacenters.com/careers/",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 0,
    "listed": 6,
    "in_location": 6,
@@ -125,12 +125,12 @@
    "id": "m42",
    "company": "M42",
    "careers_page": "https://careers.m42.ae/jobs",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 2,
-   "listed": 77,
-   "in_location": 77,
+   "listed": 75,
+   "in_location": 75,
    "it": 2,
    "new": 0
   },
@@ -138,35 +138,35 @@
    "id": "astratech",
    "company": "Astra Tech",
    "careers_page": "https://careers.astratech.ae/jobs",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
-   "it_jobs": 3,
-   "listed": 19,
-   "in_location": 17,
-   "it": 3,
-   "new": 0
+   "last_ok_at": "2026-11-30T10:55:33Z",
+   "it_jobs": 5,
+   "listed": 21,
+   "in_location": 19,
+   "it": 5,
+   "new": 2
   },
   {
    "id": "amazon",
    "company": "Amazon",
    "careers_page": "https://www.amazon.jobs/content/en/locations/united-arab-emirates",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
-   "it_jobs": 33,
-   "listed": 143,
-   "in_location": 143,
-   "it": 33,
-   "new": 0
+   "last_ok_at": "2026-11-30T10:55:33Z",
+   "it_jobs": 32,
+   "listed": 138,
+   "in_location": 138,
+   "it": 32,
+   "new": 1
   },
   {
    "id": "apple",
    "company": "Apple",
    "careers_page": "https://jobs.apple.com/en-ae/search?location=united-arab-emirates-ARE",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 0,
    "listed": 56,
    "in_location": 29,
@@ -177,12 +177,12 @@
    "id": "edge",
    "company": "EDGE",
    "careers_page": "https://careers.edgegroup.ae/go/View-All-Jobs/4166222/",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 46,
-   "listed": 179,
-   "in_location": 179,
+   "listed": 178,
+   "in_location": 178,
    "it": 46,
    "new": 0
   },
@@ -190,22 +190,22 @@
    "id": "adnoc",
    "company": "ADNOC",
    "careers_page": "https://jobs.adnoc.ae/us/en/search-results",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 4,
-   "listed": 68,
-   "in_location": 68,
+   "listed": 70,
+   "in_location": 70,
    "it": 4,
-   "new": 2
+   "new": 0
   },
   {
    "id": "michaelpage",
    "company": "Michael Page (recruiter)",
    "careers_page": "https://www.michaelpage.ae/jobs/technology/united-arab-emirates",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 16,
    "listed": 27,
    "in_location": 27,
@@ -216,25 +216,25 @@
    "id": "fab",
    "company": "First Abu Dhabi Bank (FAB)",
    "careers_page": "https://www.bankfab.com/en-ae/about-fab/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
-   "it_jobs": 8,
-   "listed": 73,
-   "in_location": 70,
-   "it": 8,
+   "last_ok_at": "2026-11-30T10:55:33Z",
+   "it_jobs": 6,
+   "listed": 62,
+   "in_location": 59,
+   "it": 6,
    "new": 0
   },
   {
    "id": "altayer",
    "company": "Al Tayer Group",
    "careers_page": "https://www.altayer.com/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 1,
-   "listed": 81,
-   "in_location": 81,
+   "listed": 70,
+   "in_location": 70,
    "it": 1,
    "new": 0
   },
@@ -242,25 +242,25 @@
    "id": "maf",
    "company": "Majid Al Futtaim",
    "careers_page": "https://careers.majidalfuttaim.com/global/en/home",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
-   "it_jobs": 18,
-   "listed": 250,
+   "last_ok_at": "2026-11-30T10:55:33Z",
+   "it_jobs": 19,
+   "listed": 249,
    "in_location": 160,
-   "it": 18,
-   "new": 1
+   "it": 19,
+   "new": 0
   },
   {
    "id": "nyuad",
    "company": "NYU Abu Dhabi",
    "careers_page": "https://nyuad.nyu.edu/en/about/careers.html",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 0,
-   "listed": 20,
-   "in_location": 20,
+   "listed": 19,
+   "in_location": 19,
    "it": 0,
    "new": 0
   },
@@ -268,9 +268,9 @@
    "id": "salt",
    "company": "SALT (recruiter)",
    "careers_page": "https://welovesalt.com/job-category/united-arab-emirates",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 13,
    "listed": 13,
    "in_location": 13,
@@ -281,9 +281,9 @@
    "id": "charterhouse",
    "company": "Charterhouse (recruiter)",
    "careers_page": "https://www.charterhouseme.ae/jobs/information-technology",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 1,
    "listed": 1,
    "in_location": 1,
@@ -294,9 +294,9 @@
    "id": "nvidia",
    "company": "NVIDIA",
    "careers_page": "https://jobs.nvidia.com/careers",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 2,
    "listed": 2,
    "in_location": 2,
@@ -307,17 +307,155 @@
    "id": "enec",
    "company": "ENEC",
    "careers_page": "https://careers.enec.ae/search/",
-   "checked_at": "2026-11-29T21:31:34Z",
+   "checked_at": "2026-11-30T10:55:33Z",
    "ok": true,
-   "last_ok_at": "2026-11-29T21:31:34Z",
+   "last_ok_at": "2026-11-30T10:55:33Z",
    "it_jobs": 5,
-   "listed": 53,
-   "in_location": 53,
+   "listed": 54,
+   "in_location": 54,
    "it": 5,
    "new": 0
   }
  ],
  "jobs": [
+  {
+   "id": "presight:3430",
+   "source": "presight",
+   "company": "Presight",
+   "via": "",
+   "title": "Senior Engineer - Full Stack",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "On-site",
+   "category": "",
+   "posted_date": "2026-11-30",
+   "summary": "",
+   "url": "https://iaambv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3430",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "Role: Senior Engineer - Full Stack\n\nLocation: Abu Dhabi\n\nAbout Presight\n\nPresight is an ADX-listed public company with Abu Dhabi based G42 as its majority shareholder and is the region’s leading big data analytics company powered by GenAI. It combines big data, analytics, and AI expertise to serve every sector, of every scale, to create business and positive societal impact. Presight excels at all-source data interpretation to support insight-driven decision-making that shapes policy and creates safer, healthier, happier, and more sustainable societies. Today, through its range of GenAI-driven products and solutions, Presight is bringing Applied AI to the private and public sector, enabling them to realize their AI strategy and ambitions faster.\n\nThe Opportunity:\n\nPresight is seeking a strongly customer-focused, self-driven and results-oriented Senior Full Stack Engineer.\n\nResponsibilities\nKey Responsibilities:\n\nAs a Full Stack Engineer, you will collaborate with the development team to design, build, and maintain robust, scalable software solutions, contributing to both front-end and back-end development.\n\nFunctional\n\n• Own scoped features end to end: from requirements and technical design through implementation, testing, release, and production follow-up.\n• Build responsive, accessible interfaces for annotation and data-review workflows.\n• Develop backend services, RESTful APIs, data models, and asynchronous workflows.\n• Collaborate with Product, Design, and Engineering to clarify requirements, address edge cases, and deliver complete user journeys.\n• Use AI development tools to accelerate implementation, testing, debugging, and documentation while remaining accountable for quality.\n• Write automated tests, participate in code reviews, and apply security, privacy, performance, and reliability practices.\n• Troubleshoot issues across the stack and improve features based on production behavior and user feedback.\n• Follow applicable company policies and engineering standards.\n• Comply with QHSE (Quality Health Safety and Environment), Business Continuity, Information Security, Privacy, Risk, Compliance Management and Governance of Organizations policies, procedures, plans and related risk assessments.\n\nQualifications\nRequirements:\n\n• Bachelor’s degree in information technology, Computer Science, Engineering or related field.\n• Strong computer science and basic algorithms knowledge.\n• 7+ years of professional software development experience, including delivering features across frontend and backend.\n• A full-stack ownership mindset, with the ability to move between application layers and follow work through to production.\n• Strong JavaScript and TypeScript skills, alongside HTML, CSS, and web fundamentals.\n• Experience with component-based frontend development, preferably React and Next.js, including state management, data fetching, and client/server rendering concepts.\n• Strong backend development experience with Java and Spring Boot, alongside working proficiency in Python for AI agent orchestration, LLM integrations, and supporting backend services.\n• Practical knowledge of OOP concepts, SOLID principles, and modular design.\n• Understanding of modular monoliths and microservices, including service boundaries and architectural trade-offs.\n• Working knowledge of relational databases, data modelling, RESTful APIs, authentication, and authorization.\n• Familiarity with message brokers, such as RabbitMQ or Kafka, and asynchronous processing concepts, including retries and idempotency.\n• Experience with automated testing, Git, code reviews, and debugging across the stack.\n• An AI-driven development mindset, with practical experience using coding assistants or agents and independently reviewing and validating their outputs.\n• Clear communication, collaborative problem-solving, and the ability to explain technical trade-offs, raise risks early, and work effectively with product, design, and engineering teams.\n\nIdeally, you’ll also need\n\n• Experience building data-intensive applications.\n• Experience integrating AI or LLM capabilities into applications.\n• Familiarity with UI component libraries and design systems.\n• Experience with CI/CD pipelines, Docker, cloud platforms, and application monitoring.\n\nJoin us at Presight, where we offer a culture of innovation, outstanding career growth opportunities, and competitive rewards. If you're eager to conquer new frontiers in AI and thrive in a dynamic environment, we welcome you to our community.\n\nWhat working at Presight offers:\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Accelerate your career through high-impact projects and access to resources for continuous growth and learning opportunities.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more."
+  },
+  {
+   "id": "amazon:10616111",
+   "source": "amazon",
+   "company": "Amazon",
+   "via": "",
+   "title": "BI Engineer, UAE National",
+   "field": "Data & AI",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Dubai, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Business Intelligence",
+   "posted_date": "2026-11-30",
+   "summary": "Support the Ultra-Fast Grocery team by publishing accurate and timely reports and dashboards for weekly business reviews. Streamline and automate reporting processes to improve efficiency and reduce manual",
+   "url": "https://www.amazon.jobs/en/jobs/10616111/bi-engineer-uae-national",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "Support the Ultra-Fast Grocery team by publishing accurate and timely reports and dashboards for weekly business reviews. Streamline and automate reporting processes to improve efficiency and reduce manual effort. Partner with Business Analysts, BI Engineers, and Program Managers to understand data requirements and support clean, well-documented data pipelines, while maintaining strong operational discipline and clear ownership.\n\nKey job responsibilities\n\nAssist with publishing reports/dashboards for the Ultra fast grocery team\n\nStreamline reporting mechanisms & focus on automating models\n\nSupport stakeholders-partner with Business Analysts, BI Engineers, and PMs to understand data needs; deliver clean, documented, raw data pipelines; maintain clear boundaries around pipeline ownership and scope.\n\nMaintain operational excellence- ensure reports are published on time for weekly reviews\n\nBasic qualifications\n- Knowledge of database systems and SQL\n\n- Experience diving into data to discover hidden patterns and of conducting error/deviation analysis\n\n- Experience in identifying, leading, and executing opportunities to improve, automate, standardize or simplify finance or business tools and processes\n\n- Experience with end-to-end ownership of major project deliverables\n\nPreferred qualifications\n- Experience using SQL\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+  },
+  {
+   "id": "accenture:R00363432",
+   "source": "accenture",
+   "company": "Accenture",
+   "via": "",
+   "title": "SAP Solutions Analyst",
+   "field": "ERP & Business Apps",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Sowwah Square - Al Sila Tower"
+   ],
+   "workplace_type": "",
+   "category": "",
+   "posted_date": "2026-11-29",
+   "summary": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Abu-Dhabi-Sowwah-Square---Al-Sila-Tower/SAP-Solutions-Analyst_R00363432",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "Role Overview\n\nWe are seeking an experienced SAP Consultant to lead and support the design, implementation, and optimisation of SAP solutions. The successful candidate will bring deep functional and/or technical expertise across SAP modules relevant to operations, including logistics, asset management, procurement, finance, and human resources. You will work closely with client stakeholders, programme managers, and technical teams to deliver mission-critical SAP solutions.\n\nKey Responsibilities\n\n• Lead end-to-end SAP implementation and support projects\n• Gather and translate complex business requirements into SAP functional and technical specifications\n• Configure, test, and deploy SAP modules in line with SAP standards and regulatory frameworks\n• Provide subject matter expertise across relevant SAP modules (listed below)\n• Liaise with stakeholders to manage expectations and drive solution adoption\n• Conduct workshops, training sessions, and user acceptance testing (UAT)\n• Ensure data integrity, security compliance, and audit readiness across all SAP environments\n• Contribute to solution architecture design and continuous improvement initiatives\n• Manage and mentor junior consultants and client-side SAP teams\n\nSAP Modules – Required Knowledge\n\nFinance & Controlling\n\n• SAP FI (Financial Accounting) – General ledger, accounts payable/receivable, asset accounting for assets\n• SAP CO (Controlling) – Cost centre accounting, internal orders, project cost tracking\n• SAP FM (Funds Management) – Budget management, commitment accounting aligned to regulatory spending controls\n• SAP GM (Grants Management) – Funding from agencies\n• SAP PSM (Public Sector Management) –Budget execution and compliance\n\nLogistics & Supply Chain\n\n• SAP MM (Materials Management) – Procurement, inventory management, catalogue management\n• SAP WM / EWM (Warehouse / Extended Warehouse Management) – Depot management, spare parts logistics\n• SAP IM (Inventory Management) – Stock control including serialised and batch-managed items\n• SAP SD (Sales & Distribution) – Inter-agency sales, cross-charging, equipment loans and returns\n• SAP TM (Transportation Management) – Movement of equipment, vehicles, and materiel\n• SAP GTS (Global Trade Services) – Export controls, dual-use goods compliance, ITAR/EAR adherence\n\nPlant Maintenance & Asset Management\n\n• SAP PM (Plant Maintenance) – Equipment maintenance scheduling, corrective and preventive maintenance\n• SAP EAM (Enterprise Asset Management) – Full lifecycle management of assets\n• SAP CS (Customer Service) – Equipment repair and return management\n\nProject & Programme Management\n\n• SAP PS (Project System) – Management of acquisition projects, capital programmes, and R&D\n• SAP PPM (Portfolio & Project Management) – Programme, resource planning, and milestone tracking\n\nHuman Resources & Workforce\n\n• SAP HCM (Human Capital Management) – personnel records, payroll, absence management\n• SAP SuccessFactors – Talent acquisition, performance management, and workforce planning\n\nQuality & Compliance\n\n• SAP QM (Quality Management) – Inspection lots, quality control, supplier qualification\n• SAP GRC (Governance, Risk & Compliance) – Access control, audit management, segregation of duties, regulatory compliance\n\nAnalytics & Reporting\n\n• SAP BW/4HANA – operational reporting and data warehousing\n• SAP Analytics Cloud (SAC) – Dashboards, KPIs, and mission readiness reporting\n\nTechnology & Integration\n\n• SAP S/4HANA – Core ERP platform (on-premise or private cloud for classified environments)\n• SAP BTP (Business Technology Platform) – Integration, automation, and app development\n• SAP PI/PO / Integration Suite – Middleware integration\n• SAP Fiori – Role-based UX for field and operational users\n\nEssential Requirements\n\n• Proven experience in delivering SAP solutions in highly regulated environments\n• Deep functional expertise in at least three of the above SAP modules\n• Understanding of procurement frameworks\n• Strong stakeholder management and communication skills at senior/executive level\n• SAP certification in one or more relevant modules (desirable)\n\nDesirable Requirements\n\n• Knowledge of ITIL, PRINCE2, or Agile delivery methodologies\n• Experience with SAP RISE or private cloud deployment\n• Background in logistics, engineering, or programme management\n\nWhat We Offer\n\n• Opportunity to work on high-impact programmes\n• Professional development and SAP certification support\n• [Pension / benefits / flexible working as applicable]\n\nAbout Accenture\nAccenture is a business reinvention and technology company. We help organizations reinvent how they operate, grow and create value, combining deep industry and functional expertise with technology, data and AI. Our more than 800,000 Reinventors work with more than 9,000 clients around the world to turn reinvention into reality. Our ambition is to be the reinvention partner of choice for our clients and to lead in the safe, widespread adoption of AI. At Accenture, you’ll grow, learn and make a difference, working alongside talented people and with leading technologies to solve some of our clients’ most complex challenges.\nVisit us at www.accenture.com\n\nEqual Employment Opportunity Statement\n\nWe believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, sexual orientation, gender identity or expression, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
+  },
+  {
+   "id": "accenture:R00363427",
+   "source": "accenture",
+   "company": "Accenture",
+   "via": "",
+   "title": "SAP Solutions Consultant",
+   "field": "ERP & Business Apps",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Sowwah Square - Al Sila Tower"
+   ],
+   "workplace_type": "",
+   "category": "",
+   "posted_date": "2026-11-29",
+   "summary": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Abu-Dhabi-Sowwah-Square---Al-Sila-Tower/SAP-Solutions-Consultant_R00363427",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "Role Overview\n\nWe are seeking an experienced SAP Consultant to lead and support the design, implementation, and optimisation of SAP solutions. The successful candidate will bring deep functional and/or technical expertise across SAP modules relevant to operations, including logistics, asset management, procurement, finance, and human resources. You will work closely with client stakeholders, programme managers, and technical teams to deliver mission-critical SAP solutions.\n\nKey Responsibilities\n\n• Lead end-to-end SAP implementation and support projects\n• Gather and translate complex business requirements into SAP functional and technical specifications\n• Configure, test, and deploy SAP modules in line with SAP standards and regulatory frameworks\n• Provide subject matter expertise across relevant SAP modules (listed below)\n• Liaise with stakeholders to manage expectations and drive solution adoption\n• Conduct workshops, training sessions, and user acceptance testing (UAT)\n• Ensure data integrity, security compliance, and audit readiness across all SAP environments\n• Contribute to solution architecture design and continuous improvement initiatives\n• Manage and mentor junior consultants and client-side SAP teams\n\nSAP Modules – Required Knowledge\n\nFinance & Controlling\n\n• SAP FI (Financial Accounting) – General ledger, accounts payable/receivable, asset accounting for assets\n• SAP CO (Controlling) – Cost centre accounting, internal orders, project cost tracking\n• SAP FM (Funds Management) – Budget management, commitment accounting aligned to regulatory spending controls\n• SAP GM (Grants Management) – Funding from agencies\n• SAP PSM (Public Sector Management) –Budget execution and compliance\n\nLogistics & Supply Chain\n\n• SAP MM (Materials Management) – Procurement, inventory management, catalogue management\n• SAP WM / EWM (Warehouse / Extended Warehouse Management) – Depot management, spare parts logistics\n• SAP IM (Inventory Management) – Stock control including serialised and batch-managed items\n• SAP SD (Sales & Distribution) – Inter-agency sales, cross-charging, equipment loans and returns\n• SAP TM (Transportation Management) – Movement of equipment, vehicles, and materiel\n• SAP GTS (Global Trade Services) – Export controls, dual-use goods compliance, ITAR/EAR adherence\n\nPlant Maintenance & Asset Management\n\n• SAP PM (Plant Maintenance) – Equipment maintenance scheduling, corrective and preventive maintenance\n• SAP EAM (Enterprise Asset Management) – Full lifecycle management of assets\n• SAP CS (Customer Service) – Equipment repair and return management\n\nProject & Programme Management\n\n• SAP PS (Project System) – Management of acquisition projects, capital programmes, and R&D\n• SAP PPM (Portfolio & Project Management) – Programme, resource planning, and milestone tracking\n\nHuman Resources & Workforce\n\n• SAP HCM (Human Capital Management) – personnel records, payroll, absence management\n• SAP SuccessFactors – Talent acquisition, performance management, and workforce planning\n\nQuality & Compliance\n\n• SAP QM (Quality Management) – Inspection lots, quality control, supplier qualification\n• SAP GRC (Governance, Risk & Compliance) – Access control, audit management, segregation of duties, regulatory compliance\n\nAnalytics & Reporting\n\n• SAP BW/4HANA – operational reporting and data warehousing\n• SAP Analytics Cloud (SAC) – Dashboards, KPIs, and mission readiness reporting\n\nTechnology & Integration\n\n• SAP S/4HANA – Core ERP platform (on-premise or private cloud for classified environments)\n• SAP BTP (Business Technology Platform) – Integration, automation, and app development\n• SAP PI/PO / Integration Suite – Middleware integration\n• SAP Fiori – Role-based UX for field and operational users\n\nEssential Requirements\n\n• Proven experience in delivering SAP solutions in highly regulated environments\n• Deep functional expertise in at least three of the above SAP modules\n• Understanding of procurement frameworks\n• Strong stakeholder management and communication skills at senior/executive level\n• SAP certification in one or more relevant modules (desirable)\n\nDesirable Requirements\n\n• Knowledge of ITIL, PRINCE2, or Agile delivery methodologies\n• Experience with SAP RISE or private cloud deployment\n• Background in logistics, engineering, or programme management\n\nWhat We Offer\n\n• Opportunity to work on high-impact programmes\n• Professional development and SAP certification support\n• [Pension / benefits / flexible working as applicable]\n\nAbout Accenture\nAccenture is a business reinvention and technology company. We help organizations reinvent how they operate, grow and create value, combining deep industry and functional expertise with technology, data and AI. Our more than 800,000 Reinventors work with more than 9,000 clients around the world to turn reinvention into reality. Our ambition is to be the reinvention partner of choice for our clients and to lead in the safe, widespread adoption of AI. At Accenture, you’ll grow, learn and make a difference, working alongside talented people and with leading technologies to solve some of our clients’ most complex challenges.\nVisit us at www.accenture.com\n\nEqual Employment Opportunity Statement\n\nWe believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, sexual orientation, gender identity or expression, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
+  },
+  {
+   "id": "astratech:8694256",
+   "source": "astratech",
+   "company": "Astra Tech",
+   "via": "",
+   "title": "Senior Data Engineer",
+   "field": "Data & AI",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Quantix Engineering",
+   "posted_date": "2026-11-10",
+   "summary": "",
+   "url": "https://careers.astratech.ae/jobs/8694256-senior-data-engineer",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "About the Role\n\nWe are looking for a Senior Data Engineer to join our growing data team and take ownership of our financial data warehouse, real-time data platform and data governance initiatives.\n\nYou will work across DWH architecture, real-time streaming, data quality and financial data modelling, supporting critical risk, transaction and business intelligence use cases.\n\nResponsibilities\n\n•\nDesign and develop the Financial Data Warehouse, covering ODS, DWD, DWS and ADS layers.\n\n•\nBuild scalable data models across users, transactions, repayments and risk domains.\n\n•\nDesign and develop real-time data pipelines using Kafka and Flink.\n\n•\nSupport real-time risk features, transaction monitoring and operational dashboards.\n\n•\nEnsure consistency between batch and real-time data through unified architectures.\n\n•\nEstablish a Single Source of Truth (SSOT) for key business KPIs.\n\n•\nBuild data governance, metadata and data quality frameworks.\n\n•\nImplement automated monitoring and quality checks across batch and streaming pipelines.\n\nRequirements\n\n•\n5+ years of experience in Data Engineering / Big Data development.\n\n•\nStrong hands-on experience with Hive, Spark and Flink.\n\n•\nStrong understanding of DWH architecture and ODS / DWD / DWS / ADS layering.\n\n•\nProduction experience with Kafka, Flink or similar streaming technologies.\n\n•\nExperience with state management, exactly-once processing and late-arriving data.\n\n•\nStrong experience in ETL, data modelling and optimisation.\n\n•\nExperience building data governance and data quality frameworks.\n\n•\nMandatory: Strong experience within banking, fintech, payments, lending, credit or financial risk.\n\n•\nGood understanding of loan origination, repayments, delinquency and risk data."
+  },
+  {
+   "id": "astratech:7736651",
+   "source": "astratech",
+   "company": "Astra Tech",
+   "via": "",
+   "title": "Software Architect (Payments)",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Payment Core",
+   "posted_date": "2026-05-14",
+   "summary": "",
+   "url": "https://careers.astratech.ae/jobs/7736651-software-architect-payments",
+   "first_seen": "2026-11-30T10:55:33Z",
+   "description": "Software Architect (Payments)\n\nLocation: Abu Dhabi\n\nABOUT US\n\nA leading UAE-based consumer technology company, building the digital infrastructure of everyday life with a focus on AI-powered fintech, communication, and digital services.\n\nGuided by our philosophy, the Blueprint of Simplicity, we design technology around real human behavior, connecting people, enabling financial access, and making everyday experiences effortless.\n\nOur flagship platform, botim, is the region’s most trusted fintech communication platform, combining secure VoIP with action-based AI and everyday money tools. Through botim money, we provide financial services that serve both individuals and SMEs, making payments, transfers, and credit simpler and more accessible. Today, the platform serves 150M+ users worldwide.\n\nOur lending finance engine, Quantix, powers fast, regulated credit across the ecosystem, including innovative products such as CashNow for instant access.\n\nFrom calls to credit, from daily services to big ambitions, we are rethinking how the region stays connected and financially included.\n\nABOUT THE ROLE\n\nWe are at a critical juncture — building and scaling next-generation payment systems across merchant acquiring and core payment processing, powering real-time transaction flows at production scale. This is a high-impact, cross-platform role where you will own backend architecture, make authoritative technical decisions across multiple squads, and directly shape the technical direction of our payments platform.\n\nYou will serve as the technical architectural bridge between the Chief Architect and engineering execution — translating product intent into scalable, production-ready payment systems, guiding a pod of engineers through what good looks like, and setting the standard that every squad builds to. You will be the person teams come to when a decision needs to be made, a trade-off needs to be owned, or a design needs to be challenged. You know the payment ecosystem inside out — from how a transaction moves across card schemes, through switching layers, into clearing and settlement, to how regulatory and compliance constraints shape every design decision. Our platform is built on a Java microservices stack operating at the intersection of real-time transaction processing, card scheme integration, and regulated financial infrastructure — and this role sits at the centre of all of it.\n\nWHAT YOU'LL DO\n\nPlatform Architecture & Ownership\n\nArchitect and evolve systems spanning Merchant Management, POS, and eCommerce acceptance. You own the platform architecture across acquiring and adjacent payment services — not scoped to a single squad or vertical. Design for high throughput, low latency, and production-first reliability across auth, clearing, settlement, and reconciliation flows.\n\nTechnical Direction Across Squads\n\nYou will own Technical architectural direction and design decisions across multiple engineering squads simultaneously. You are the person who holds the full-system technical view when individual squads optimise locally. Lead and mentor a pod of engineers — owning design quality and delivery accountability.\n\nProduct & Business Alignment\n\nWork directly with Product Owners to translate product intent and regulatory requirements into technically sound, scalable, and auditable system designs. You bridge the gap between what is being asked and what should be built — and you communicate that clearly in both directions.\n\nProtocol, Integration & Hands-on Engineering\n\nDefine the integration architecture across card schemes, payment processor, and internal switching layers — setting the technical standards for payment integration including ISO 8583 message design, inter-service communication patterns using Dubbo or a comparable RPC framework, and how the acquiring service mesh connects and fails safely. Stay hands-on — contribute to critical Java microservice components, lead code and architecture reviews, and resolve complex production issues. At this level, you code because it makes your architecture better, not because no one else can.\n\nAPI & Event-Driven Architecture\n\nDesign REST/JSON APIs with strong emphasis on idempotency, fault tolerance, and exactly-once semantics. Drive event-driven flows using RabbitMQ for transaction lifecycle events, downstream processing, and asynchronous workflows. Design Redis-backed patterns for distributed caching, idempotency key management, rate limiting, and real-time state. Design systems that are operable and diagnosable — not just functional.\n\nAI-Augmented Engineering\n\nWe use Claude Code as our default AI coding assistant and expect this role to use it generously — for architecture reviews, code and test generation, runbook creation, log triage, and elimination of manual engineering toil. Automate aggressively: If a task is repetitive, it is a candidate for AI automation and you will lead it for the team.\n\nWHAT WE'RE LOOKING FOR\n\n— 12 to 15 years of backend or platform engineering experience — with a material portion spent building, owning, and operating production card payment systems at a licensed Fintech, payment processor, acquirer, or financial institution. Experience must span architecture, delivery, and production ownership — not advisory proximity to payments.\n\n— Expert-level Java and Spring Boot proficiency — microservices design, Application framework, transactional integrity, service decomposition, and production API development. You are expected to review code and jump to write one where required, not just approve designs. Testing literacy is assumed; the bar here is designing systems that are testable by default.\n\n— Deep, production-proven command of ISO 8583 and payment messaging — Deep knowledge of full transaction lifecycle — authorisation, clearing and settlement — with enough protocol fluency to make authoritative architecture decisions on message design, switching topology, and host connectivity. Prior experience with jPOS or an equivalent switching framework is expected; what matters at this level is the judgment to define how these systems connect, fail, and recover at acquiring scale — not just operate them. Ability to reason clearly about synchronous vs. asynchronous processing trade-offs in high-volume acquiring environments.\n\n— Demonstrated experience integrating with payment gateways and processors — REST and ISO-based integration, hosted payment pages, tokenisation, EMV 3DS 2.x authentication, and back-office reconciliation. Prior work with MPGS, Cybersource or leading gateway integration is a strong asset — particularly where you owned the integration and drove implementation.\n\n— Experience working with RabbitMQ or Kafka message broker — designing reliable transactional event flows, exchange/queue topology, dead-letter queue strategies, and message acknowledgement patterns in a high-volume payment environment.\n\n— Worked with Dubbo or a comparable RPC framework (gRPC) for synchronous inter-service communication — with the judgment to decide when RPC is the right pattern over async messaging, and how to design for failure isolation across service boundaries.\n\n— Architect Leader — leads a pod of engineers by example, setting the standard through what you produce: solution design documents, Architecture Decision Records (ADRs), and integration specifications the team learns from. Equally comfortable running a design review with engineers and presenting architecture trade-offs to Product, Risk, and Compliance stakeholders.\n\nCORE TECHNOLOGY STACK\n\nRequired: Java / Spring Boot · ISO 8583 · jPOS · MPGS / Cybersource / Payment gateway · RabbitMQ / Kafka · Redis · gRPC Framework · REST APIs · Microservices · GitLab / GitHub · MySQL / MongoDB / Elastic Search\n\nStrong Asset: Azure / AWS · 3DS (EMV 3DS 2.x) · EMV · Tokenisation · Visa / Mastercard Scheme Integration · CI/CD · TOGAF"
+  },
   {
    "id": "adnoc:33955",
    "source": "adnoc",
@@ -340,6 +478,29 @@
    "url": "https://jobs.adnoc.ae/us/en/job/33955",
    "first_seen": "2026-11-29T21:31:34Z",
    "description": "JOB PURPOSE:\n\nActs as ADNOC’s enterprise orchestrator and value guardian, entrusted to convert the Group’s digital strategy into measurable, high-impact outcomes across multiple entities. Mandated to architect, govern, and accelerate the delivery of complex, cross-entity digital programs, this role synthesizes executive vision into actionable program roadmaps, robust governance frameworks, and sustained value realization. As the principal execution advisor to the Manager/VP, Group Digital Strategy & Transformation, the Senior Program Manager steers investment choices, adjudicates trade-offs, and de-risks execution commanding enterprise influence through program boards, investment councils, and design authorities.\n\nInstitutionalizes program excellence by embedding standardized stage gates, OKRs, benefits ledgers, lean portfolio management, secure-by-design, and policy/control-as-code guardrails compressing time-to-value, elevating predictability, and safeguarding license-to-operate. Accountable for P&L-relevant benefits realization, schedule and cost predictability, risk posture, and adoption outcomes, the Senior Program Manager directly strengthens ADNOC’s competitiveness, resilience, and digital leadership by ensuring every digital program is traceably linked to strategic value and enterprise transformation.\n\nKEY ACCOUNTABILITIES:\n\nJob Specific:\n\nBusiness Strategy:\n\n· Translate, architect, and operationalize ADNOC’s enterprise digital strategy into robust, actionable program roadmaps defining and validating clear value hypotheses, establishing rigorous and measurable KPIs/OKRs, and mapping complex cross-entity dependencies to guarantee seamless alignment with the Group’s enterprise blueprint, regulatory imperatives, and transformation priorities.\n\n· Advise, influence, and secure pivotal decisions at program boards and steering committees on program scope, funding allocation, sequencing, and risk appetite delivering decision-grade options underpinned by quantified benefits, cost-benefit analyses, and risk profiles to empower informed, value-driven executive choices and strategic trade-offs.\n\n· Integrate, synchronize, and optimize multi-domain portfolios including Data, Cybersecurity, Cloud & Advanced Computing, Connectivity & Industrial Communications, and Applications eliminating duplication, rationalizing investments, and maximizing enterprise-wide reuse, interoperability, and synergies to accelerate value realization, drive operational excellence, and amplify ADNOC’s strategic impact.\n\n· Develop and operationalize comprehensive digital strategy and transformation roadmaps that support the Group’s long-term vision, corporate priorities, business goals, and sustainability objectives.\n\n· Analyze market dynamics, emerging technology trends, and internal digital capabilities to shape strategic direction, prioritize opportunities, and inform investment decisions.\n\n· Lead the design and implementation of enterprise-scale digital programs, integrating cross-functional portfolios and coordinating dependencies across Group entities and business functions.\n\n· Advise and influence executive stakeholders by presenting decision-grade business cases, risk assessments, investment options, and value-realization plans.\n\n· Institutionalize best practices in strategy execution, including OKR management, benefits tracking, lean portfolio management, stage-gate governance, and continuous value assurance.\n\n· Oversee performance measurement, executive reporting, benefits realization, and continuous improvement across the portfolio of digital initiatives.\n\n· Evaluate emerging technologies, including artificial intelligence, automation, cloud, advanced analytics, and the Internet of Things, and lead relevant assessments, experiments, and proof-of-concepts.\n\n· Define target operating models, priority digital capabilities, governance arrangements, and organizational changes required to enable effective strategy execution and sustainable adoption.\n\n· Mentor and guide cross-functional teams in digital strategy, value management, portfolio governance, and program delivery, strengthening enterprise capability and execution discipline.\n\n· Monitor the external technology landscape and assess its strategic relevance to ensure that digital investments remain aligned with the organization’s objectives, risk appetite, and enterprise architecture.\n\nGeneric:\n\nSupervision\n\n· Plan, supervise and coordinate all activities in the assigned area to meet functional objectives.\n\n· Train and develop the assigned staff on relevant skills to enable them to become proficient on the job and deliver the respective section objectives.\n\nBudgets\n\n· Provide input for preparation of the Function/Division/Department/Section budgets, assist in the implementation of the approved Budget, and work plans to deliver objectives.\n\n· Investigate and highlight any significant variances to support effective performance and cost control.\n\nPolicies, Systems, Processes & Procedures\n\n· Implement approved Function/Division/Department/Section policies, processes, systems, standards and procedures in order to support execution of the work programs in line with Company and International standards.\n\nPerformance Management\n\n· Contribute to the achievement of the approved Performance Objectives for the Function/Division/Department/ Section in line with the Company Performance framework.\n\nInnovation and Continuous Improvement\n\n· Design and implement new tools and techniques to improve the quality and efficiency of operational processes.\n\n· Identify improvements in internal processes against best practices in pursuit of greater efficiency in line with best industry standards in order to define intelligent solutions for issues confronting the function.\n\nHealth, Safety, Environment (HSE) and Sustainability\n\n· Comply with relevant HSE policies, procedures, controls, applicable legislation, and sustainability guidelines in line with international standards, best practices and ADNOC Code of Practices.\n\nReports\n\n· Provide inputs to prepare Function/Division/Department/Section MIS and progress reports for Company Management.\n\nCOMMUNICATION & WORKING RELATIONSHIP:\n\nInternal:\n\n•\nVP, Group Digital Strategy & Transformation; Group Digital Executive leadership.\n\n•\nEnterprise & Domain Architecture, Cybersecurity (CISO/Assurance), Data Office, Cloud & Advanced Computing, Connectivity & Industrial Comms, Applications Delivery.\n\n•\nPMO/Portfolio Office, Finance, Procurement, Legal & Compliance, HSE/Operations, Risk & Internal Audit.\n\n•\nGroup Company CIOs/Business Directors and product/platform owners\n\nExternal:\n\n•\nStrategic advisors/consultancies; hyperscalers and OEMs; systems integrators and delivery partners.\n\n•\nExternal auditors/assessors; standards bodies and regulator interfaces (as required).\n\nQUALIFICATIONS, EXPERIENCE, KNOWLEDGE & SKILLS:\n\nMinimum Qualification\n\n•\nBachelor’s degree in Business, Engineering, Computer Science, Information Systems, or a related field.\n\n•\nMaster’s degree or MBA preferred.\n\nMinimum Experience & Knowledge & Skills\n\n•\nMinimum 15 years of total professional experience, including at least 8 years focused on digital strategy, transformation, or program management within large, complex organizations.\n\n•\nProven track record in designing and delivering enterprise-scale digital initiatives with measurable business outcomes; strong expertise in digital governance, OKRs, portfolio management, business-case development, benefits realization, and stakeholder engagement.\n\n•\nStrong analytical, executive communication, and decision-framing skills, supported by knowledge of emerging digital technologies, enterprise architecture, cyber and privacy guardrails, and enterprise-level IT/OT technology landscapes. Experience in the energy, oil and gas, or another asset-intensive industry is preferred.\n\nProfessional Certifications\n\n•\nRelevant certifications such as PgMP, MoP, PMP, PRINCE2, SAFe LPM/RTE, ITIL 4, Prosci Change Management, or TOGAF are advantageous."
+  },
+  {
+   "id": "maf:22575",
+   "source": "maf",
+   "company": "Majid Al Futtaim",
+   "via": "",
+   "title": "Manager IDAM",
+   "field": "Cybersecurity",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Dubai"
+   ],
+   "workplace_type": "Regular",
+   "category": "Digital & Technology",
+   "posted_date": "2026-09-01",
+   "summary": "Seeking an experienced leader to drive the development and implementation of Identity and Access Management (IAM) strategies, ensuring alignment with business objectives and security best practices. Oversee IAM operations, manage identity lifecycle, and lead incident response. Ideal for candidates with extensive IAM experience and strong leadership skills.",
+   "url": "https://careers.majidalfuttaim.com/global/en/job/22575",
+   "first_seen": "2026-11-29T21:31:34Z",
+   "description": "JOB TITLE\nIdentity and Access Management Manager | MAF Global Solutions | Global Solutions UAE\n\nROLE SUMMARY\nThe Identity and Access Management Manager is responsible for developing and maintaining the organization's Identity Access Management (IAM) and Privilege Access Management (PAM) strategy, roadmap, and implementation plan, aligning it with business objectives and security best practices. This includes defining the future state of identity and access management and planning for its evolution.\n\nROLE PROFILE\n\n• IAM & PAM Strategy: Develop, implement, and enforce secure IAM/PAM policies, procedures, and controls aligned with least privilege and business requirements.\n• Identity Lifecycle Management: Manage end-to-end user and privileged identity lifecycle, including onboarding, provisioning, access changes, certifications, and offboarding.\n• Access Governance & Authentication: Implement and manage RBAC/ABAC, MFA, SSO, federation, access reviews, and strong authentication/authorization mechanisms.\n• Privileged Access Management: Oversee credential vaulting and rotation, privileged session monitoring/recording, JIT access, and break-glass/emergency access procedures.\n• IAM Operations & Security: Monitor IAM/PAM environments, investigate anomalies and incidents, remediate vulnerabilities, and lead identity-related incident response activities.\n• Technology & Automation: Design and operate enterprise IAM/IGA/PAM solutions such as SailPoint, CyberArk, and Delinea, with automation using workflows, PowerShell, or Python.\n• Compliance, Risk & Reporting: Ensure alignment with NIST, ISO 27001, CIS Controls, GDPR, SOC 2, and audit requirements; establish KPIs, metrics, logging, and reporting.\n• Leadership & Continuous Improvement: Lead IAM initiatives, vendors/MSPs, training, and stakeholder collaboration while continuously improving IAM capabilities, security, automation, and SLA performance.\n\nREQUIREMENTS\n\n• Leadership & Communication: Excellent leadership, interpersonal, teamwork, and communication skills, with the ability to explain technical concepts to non-technical stakeholders.\n• Analytical & Problem-Solving: Strong analytical, problem-solving, organizational, and time-management capabilities.\n• Proactive & Collaborative: Self-motivated, proactive, action-oriented, deadline-driven, and effective in collaborative team environments.\n• Professional Experience: 8+ years of experience working with multiple IAM solutions in large organizations, including 5+ years of hands-on global IDAM platform management.\n• Technical Delivery Experience: Proven experience managing IAM deployments, changes, and environments across Dev, Pre-Prod, Prod, SIT, and UAT, including testing and release processes.\n• Education & Certifications: Bachelor’s/Master’s degree in Computer Science, Engineering, Technology, or equivalent; preferred certifications include CIAM, CISM, CISSP, and ITIL.\n\nWHAT WE OFFER\n\n• At Majid Al Futtaim, we’re on a mission to create great moments, to spread happiness, to build, experiences that stay in our memories for a lifetime. We’re proud to say that over the past 27 years, we have built a reputation as a regional market leader in what we do. Join us!\n• Work in a friendly environment, where everyone shares positive vibes and excited about our future.\n• Work with over 45,000 diverse and talented colleagues, all guided by our Leadership Model."
   },
   {
    "id": "maf:22575",
@@ -1875,29 +2036,6 @@
    "description": "Job Description\nWe are looking for a highly motivated individual who is willing to adapt with the changing demands with technologies and tools to get the effective outcomes. In addition to typical devops this role demands the knowledge of microservices(go), customer focused problem solving and platform engineering\n\n• Design, implement, and maintain scalable cloud infrastructure solutions (Azure), monitoring systems and microservices.\n• Proven experience with AI tooling and the effective outcome based delivarables.\n• Identify opportunities for new or enhanced automations to drive organizational efficiencies; produce designs and plans to address those opportunities, and drive the maintenance and expansion of existing automations and related processes\n• Collaborate with development teams to optimize application performance, resource utilization, and system security\n• Evaluate and implement new technologies to enhance infrastructure and platform capabilities\n• Troubleshoot complex infrastructure and platform issues, participating in on-call rotations for critical system support\n• Engage with relevant stakeholders to align infrastructure and automation initiatives with organizational goals\n• Create documentation, presentations, and training materials; share knowledge, guide, and upskill colleagues\n\nQualifications\n• Degree in Computer Science, Software Engineering, Information Technology, or a related field, with a minimum of 2 years (Devops/Senior Devops Engineer) hands-on experience in a DevOps or platform engineering role\n• Proven track record of practical problem-solving in complex, production-grade environments\n• Strong scripting and automation skills across multiple languages (e.g., PowerShell, Bash, Go, Ansible), with the ability to design and deliver robust automation solutions\n• Deep expertise in container orchestration and associated tooling, including Kubernetes, Helm, and Terraform\n• Solid experience designing, implementing microservices and core principles\n• Advanced knowledge of Docker and containerization best practices\n• Hands-on experience leveraging modern AI tools to drive practical efficiency improvements across workflows.\n• Strong working knowledge of Linux, Unix, and Windows operating systems\n• Ability to independently prioritise competing demands, manage ambiguity, and deliver outcomes with minimal supervision\n• Excellent communication skills with the ability to engage technical and non-technical stakeholders effectively\n• Naturally curious and self-driven, with a continuous desire to learn, evaluate, and adopt emerging technologies and practices\n• Demonstrates initiative, ownership, and accountability; willing to take on challenges with a high level of enthusiasm and an innovative mindset\n\nAdditional Information\nWe embrace flexibility and hybrid work opportunities to support diverse needs and lifestyles, while also valuing inclusive workplace experiences. By fostering a sense of community, we drive innovation, strengthen connections, and nurture belonging. Our commitment ensures you can work in a way that suits you best, while also engaging with colleagues to share ideas and build meaningful relationships."
   },
   {
-   "id": "fab:2166",
-   "source": "fab",
-   "company": "First Abu Dhabi Bank (FAB)",
-   "via": "",
-   "title": "Officer, Data Entry (Emiratized Role)",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-18",
-   "summary": "FAB, the UAE's largest bank and one of the world's most secure financial institutions, is dedicated to creating value for its employees, customers, shareholders, and communities. Through innovation, agility, and differentiation, FAB is committed to fostering growth.",
-   "url": "https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2166",
-   "first_seen": "2026-11-18T09:38:16Z",
-   "description": "Job Purpose:\n\nTo complete the data entry of Customer details on to the CAS system from the application form & other documents provided. Assist in office work in SLU.\n\nKey Accountabilities:\n\nCore responsibilities\n\n•\nComplete the data entry of Customer details on the CAS system from the application form and other documents provided\n\n•\nEnsure timely and accurate Productivity reports are maintained and forwarded on timely basis to reporting Manager.\n\n•\nAssist manager in office work and daily documents & requirements.\n\nPolicies, Systems, Processes, & Procedures\n\n•\nEnsures to comply with audit requirements, internal and external reporting obligations in line with the policy guidelines, to ensure high standards of uniformity and consistency across FAB.\n\nSelf- Management Responsibilities\n\n•\nDefines performance goals at the start of the year in discussion with the reporting manager and ensures that the goals are achieved during the course of the year.\n\n•\nIdentifies training and development requirements for self and agrees on them with the reporting manager to ensure that the required trainings are arranged and attended.\n\nPeople\n\n•\nMaintain professionalism and effective communication with colleagues within the Unit and all other Departments\n\nAdhere to your individual duties and responsibilities at all times.\n\nJob Context:\n\nSpecific Accountability\n\n•\nTAT of data entry is maintained with zero error\n\n•\nAdherence to policies, processes, and procedures of FAB\n\n•\nFollow and adhere to Credit SOP\n\nMinimum Qualification\n\n•\nBachelor’s degree in Banking, or any related discipline.\n\n•\nQuick data entry skills"
-  },
-  {
    "id": "syscolabs:R271194",
    "source": "syscolabs",
    "company": "Sysco LABS",
@@ -2172,29 +2310,6 @@
    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24037",
    "first_seen": "2026-11-16T08:54:48Z",
    "description": "Systems Engineer - SASE\n\nLocation – UAE (Dubai)\n\nWe are looking for a Systems Engineer to work closely with a sales representative in a defined territory. The Systems Engineer's main mission will be to support the sales organization in all technical matters regarding pre-sales, sales calls, and post-sales.\n\nWith us you will\n\n• Lead all technical aspects of a sales cycle with the Enterprise customers, from the initial RFIs, through to RFPs & RFQs when required. This includes the project management and active participation in POCs in partnership with the relevant teams both internally and within the customer and/or commercial partner.\n• Have the ability to listen and to understand the technical requirements of the customer, reading between the lines to build a solution which outperforms the competitor offering.\n• Be the primary technical point of contact for the customer(s) and partners in close collaboration with your sales partner.\n• Continuously strive to improve knowledge around the Fortinet products and solutions, along with maintaining a deep understanding of the competitive landscape and Fortinet’s ability to provide long lasting protection against the ever-evolving threats.\n• Collaborate with Regional Sales Managers and Regional Systems Engineers ensuring customers understand how to deliver value to their customers and partners with FortiSASE\n• Establish yourself as a trusted advisor to prospects and customers working with the Field Sales and Engineering teams\n• Deliver outstanding service and problem resolution to Fortinet customers\n• Have a strong ability to position Fortinet solutions to the customer, whether this be remotely or in person. This requires strong communication skills and the ability to confidently present through whiteboarding, technical white papers, technical plans or customer discussions.\n• Manage your time effectively when working on multiple deals simultaneously, ensuring a positive customer experience is maintained.\n• Maintain accurate activity, contact, and account technical information of all customers and prospects in our CRM (Salesforce).\n\nApply if you\n\n• Have a high aptitude for security technology, specifically encryption, authentication, with further knowledge of network security, intrusion detection, anti-virus, routing, switching, LAN and WAN being desirable. The CISSP accreditation would also be beneficial.\n• Previous experience in network security. Knowledgeable in the following technologies SASE, VPN, Firewall, Anti-Virus, Anti-Spam, Intrusion Prevention, and Content Filtering.\n• Strong analytical, communication and presentation skills to evaluate complex problems to find a systematic approach to gain a quick resolution\n• Ability to work independently with little direction – travel will be required in territory\n• Are currently or have previously worked in a pre-sales engineer role, managing end to end technical aspects of deals, through to technical closure.\n• Can demonstrate your problem solving skills and how this has impacted key wins within your current organisation.\n• Understand and can demonstrate your ability to build and maintain customer relationships, including your ability to effectively communicate technically to a range of both external and internal stakeholders.\n• Have a strong understanding of RADIUS, PKI, IKE, Certificates, L2TP, IPSEC, FIREWALL, 802.1Q, MD5, SSH, SSL, SHA1, DES, 3DES\n\nWhat you can expect from us\n\n• Excellent training and development opportunities, providing you with all the tools you need to be successful.\n• An open working environment, sharing knowledge and information collaboratively and transparently, with respect to everyone’s thoughts and opinions.\n• The opportunity to be part of an innovative, collaborative and winning team.\n• A competitive salary and incentive compensation package, including stock awards, health and welfare benefits.\n\nFrom the start, the Fortinet vision has been to deliver broad, truly integrated, high-performance security across the IT infrastructure. Today, we secure the largest enterprises, service providers and government organizations around the world.\n\nFortinet empowers its customers with intelligent, seamless protection across the expanding attack surface and the power to take on ever-increasing performance requirements of the borderless network – today and into the future. We have proven to be a truly innovative technology driven network security company with over 619 registered Global Patents. This is over 3 times more than our closest most innovative competitor!"
-  },
-  {
-   "id": "fab:2800",
-   "source": "fab",
-   "company": "First Abu Dhabi Bank (FAB)",
-   "via": "",
-   "title": "AVP, Screening Optimization & Analytics",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-16",
-   "summary": "",
-   "url": "https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2800",
-   "first_seen": "2026-11-16T08:54:48Z",
-   "description": "JOB SUMMARY / INTRODUCTION\n\nTo support the Tuning, Calibration & Analytics function within Financial Crime Operations by performing tuning, calibration, optimization and analytics activities across the Group’s sanctions screening and AML monitoring platforms. The role deploys and maintains fit-for-purpose screening and monitoring configurations, carries out periodic tuning and calibration to improve the quality and effectiveness of alerts while reducing false positives, and produces analytics and management information for defined stakeholders, taking into account global regulatory requirements and the Bank’s policies.\n\nKEY RESPONSIBILITIES\n\nJob Specific Accountabilities\n\nPolicies, Systems, Process & Procedures\n\n• Follow all relevant departmental policies, processes, standard operating procedures, and instructions so that the work is carried out in a controlled and consistent manner.\n• Continuous Improvement\n• Support the Tuning, Calibration & Analytics function within Financial Crime Operations in identifying continuous improvement and sustainability opportunities across the related systems, processes and practices.\n• Support the implementation of the Group’s sanctions screening and AML monitoring systems roadmap as agreed with Financial Crime Operations management and keep the VP & Head of Tuning, Calibration & Analytics updated.\n• Work proactively with Group IT and other stakeholders on screening and monitoring system projects to draw up BRD/FSD documentation and ensure fit-for-purpose sanctions screening and AML monitoring systems are designed.\n• Deliver mandated sanctions screening and AML monitoring tuning and optimization projects, coordinating with relevant stakeholders to ensure smooth and proper delivery, and provide periodic status updates to the VP & Head of Tuning, Calibration & Analytics.\n• Deliver relevant user training to all the affected users to ensure smooth go live.\n• Ensure all relevant screening and monitoring system changes required in the existing platforms as per business requirements are well co-ordinated a change requests with Group IT, setting timelines, creating programme structures and installing/updating systems architecture where appropriate to support financial crime control capabilities for major changes.\n•\nEnsure fit-for-purpose algorithms, parameters, thresholds and rules are deployed for the Group as agreed with the VP & Head of Tuning, Calibration & Analytics and relevant stakeholders, and drive continuous tuning and calibration of screening and AML monitoring systems to improve the quality of alerts.\nEnsure sanctions screening systems effectively screen information against Bank-approved global lists and individual country lists for all FAB locations locally and internationally.\n\nTechnology\n\n• Assist in producing procedures and processes aligned to Group Policy for the Tuning, Calibration & Analytics function within Financial Crime Operations.\n• Assist in exercises such as the design and system architecture of sanctions screening and AML monitoring systems by consulting with relevant business users.\n•\nEnsure proper UAT sessions and exercises for sanctions screening and AML monitoring system implementations.\nManage periodic testing of screening and AML monitoring systems, including data testing, quality and completeness, underlying models, logic, thresholds and rules etc.\n\nData Analysis\n\n• Perform periodic testing of payment/customer screening and AML monitoring systems to identify, record, risk assess and close gaps found.\nCarry out ongoing tuning and calibration of payment/customer screening and AML monitoring systems to maintain consistency, appropriate efficiency and effectiveness.\n• In conjunction with the VP & Head of Tuning, Calibration & Analytics, provide support to all FAB’s local and international locations for country-specific configuration and the related performance of screening and monitoring systems, understanding and adequately addressing their requirements with regard to international sanctions and AML.\n• Advise and partner with related IT teams on system selections, minor or major systemic changes or upgrades, new system implementations, and any initiatives impacting the performance of the sanctions screening and AML monitoring systems.\nReporting\n• Collaborate with Financial Crime Operations SMEs to develop tuning, calibration and analytics MI dashboards.\n• Develop periodic reporting plan and maintain the schedule and workflow for multiple reports.\n• Populate management information dashboards by extracting relevant data from source systems including using logical queries and basic programming.\n• Collaborate with Financial Crime Operations colleagues to obtain information to populate dashboards.\n•\nSubmit MI dashboards to the VP & Head of Tuning, Calibration & Analytics for review.\n\nREQUIREMENTS / QUALIFICATIONS\n\n• Bachelor’s degree in Computer Science/Technology, Data Analytics or a related discipline.\n• At least 4 years of experience in data analysis, data management and sanctions screening and/or AML monitoring systems, including tuning, calibration and threshold management.\n• Strong knowledge of sanctions, AML monitoring concepts and financial crime control environments.\n• Strong knowledge and experience of screening and monitoring platforms (e.g. Fircosoft filter, Firco Utilities and backends, or equivalent screening/AML monitoring tools).\n•\nGood knowledge of SQL and Power BI.\n\nPreferred / Beneficial\n\n• ICA, CAMS or equivalent Financial Crime Compliance certification is an advantage.\n•\nScripting languages (Python, Bash, KSH, PowerShell) and exposure to machine learning or advanced analytics are a plus.\n\nSkills\n\n• Data analysis\n• Data management\n• Sanctions screening\n• AML monitoring systems\n• Tuning\n• Calibration\n• Threshold management\n• Sanctions\n• AML monitoring concepts\n• Financial crime control environments\n• Screening and monitoring platforms\n• Fircosoft filter\n• Firco Utilities and backends\n• SQL\n• Power BI\n• Python\n• Bash\n• KSH\n• PowerShell\n• Machine learning\n• Advanced analytics"
   },
   {
    "id": "accenture:13943706",
@@ -2814,29 +2929,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nAt FADA we are looking for an experienced Configuration and Data Management (CADM) Specialist to lead and enforce CADM processes across complex, multi-stakeholder space and defense programs. This is a high-impact role where you will ensure consistency, compliance, and traceability of configuration items and program data across the full system lifecycle.\n\nThe ideal candidate will have strong experience in aerospace, defense, or space systems, and be confident managing the technical baseline, ensuring configuration control, and working closely with internal teams, suppliers, and partners to meet both technical and contractual data requirements.\n\nRESPONSIBILITIES\n\r\n\nConfiguration Management"
   },
   {
-   "id": "g42:3472",
-   "source": "g42",
-   "company": "G42 · Inception42",
-   "via": "",
-   "title": "Principal Product Designer",
-   "field": "UI/UX Design",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "Information Technology Operations",
-   "posted_date": "2026-10-23",
-   "summary": "We are currently hiring a Principal Product Designer to lead the design of AI-native products, shaping intuitive interfaces and autonomous systems. Drive end-to-end product strategy and manage a design team, leveraging your expertise in user research and interaction design. Ideal for experienced professionals with a strong background in AI product design.",
-   "url": "https://careers.g42.ai/global/en/job/3472",
-   "first_seen": "2026-11-08T18:36:43Z",
-   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Principal Product Designer to lead design work and manage a design pod across our AI-native portfolio: personal AI agents, executive intelligence, agentic workflows, governance platforms, and domain-specific solutions.\n\nThis is a role for an inventor. Your central job is to translate abstract vision — an executive ambition, a policy goal, a model capability that appeared six months ago — into concrete, innovative products that people trust and use every day. Your work will define how people should delegate real work to autonomous systems, and stay in control of the outcomes achieved by AI that are inherently non-deterministic.\n\nYou will own design from discovery through delivery, set the craft bar and the design systems across multiple products, and redefine the product design best practices at Inception42. You will work at the boundary of design, product, and applied AI — shaping not only the interface, but how the AI behaves with it.\n\nResponsibilities:\n\r\n\nVision and strategy\n\n• Define the design vision, experience principles and quality standards across Inception42’s AI product portfolio.\n\n• Translate business ambitions, government requirements and emerging AI capabilities into practical product concepts and shipped experiences.\n\n• Partner with Product, Engineering and Science to shape near- and long-term roadmaps, strengthen design thinking and improve delivery processes.\n\nEnd-to-end AI product design\n\n• Lead discovery, user research, journey mapping, interaction design, prototyping, usability testing and production, owning design from strategy through launch.\n\n• Manage multiple projects in a fast-moving environment, balancing ambiguity, stakeholder input, functional requirements and timelines.\n\n• Design intuitive agents, copilots, multi-agent systems, dashboards, conversational interfaces and workflows, including memory, citations and long-running actions.\n\n• Design for uncertainty and failure, including incorrect or fabricated outputs, incomplete information, refusals, streaming, latency, tool errors and unpredictable behaviour.\n\n• Make AI capabilities and limitations clear, helping users judge reliability, delegate work confidently and retain control over outcomes.\n\n• Collaborate on prompts, system behaviour, tone of voice, output structure, content standards and guardrails so AI behaviour supports the intended experience.\n\n• Define good output from the user’s perspective and contribute to evaluation rubrics, test sets and human review loops.\n\n• Ground decisions in user and market research, behavioural data, telemetry and stakeholder feedback.\n\n• Define and measure adoption, task success, time-to-value, correction and abandonment rates, and users’ ability to judge when to trust AI.\n\nDesign systems and quality\n\n• Establish and govern reusable design systems across web, mobile, conversational, voice and workflow experiences.\n\n• Use Figma, prototyping tools and AI tools to explore ideas quickly; use working prototypes to test concepts and align stakeholders.\n\n• Maintain clear design specifications and uphold consistent standards for interaction, visual design, content and usability through delivery.\n\n• Support English and Arabic experiences, including right-to-left layouts, bilingual typography and cultural context.\n\n• Embed responsible and sovereign AI requirements, including AI disclosure, privacy, data residency, auditability and human oversight.\n\nLeadership and influence\n\n• Lead a design pod while remaining hands-on with the most complex design challenges.\n\n• Recruit, mentor and develop permanent and contract designers, strengthening craft, critique and product thinking.\n\n• Present design concepts and decisions clearly to Product, Engineering, Science, leadership, government stakeholders, enterprise customers and partners.\n\n• Translate high-level feedback into actionable improvements and explain complex ideas effectively to executives, engineers and domain experts.\n\nQualifications:\n\r\n\n• 10+ years of product design experience, with experience managing teams for major design initiatives.\n• An online portfolio demonstrating end-to-end product ownership, interaction design, visual craft, and measurable outcomes. Case studies should show your process and your decisions, not only final screens.\n• Experience with best practices for user interface design, information architecture, and interaction design.\n• Experience with life-cycle design projects, from design strategy through to execution.\n• Experience designing complex enterprise, SaaS, workflow, operational, or data-rich products.\n• Strong expertise in user research, information architecture, prototyping, usability testing, and design systems.\n• Expert proficiency in Figma and other design and prototyping tools.\n• Experience designing AI-powered products such as agents, copilots, conversational UIs, intelligent workflows.\n• Practical understanding of human–AI interaction, explainability, trust, confidence, user control, and HITL.\n• Familiarity with AI concepts such as prompts, context, RAG, citations, memory, evaluations\n• Experience using AI-assisted design, coding, research, or prototyping tools in your day-to-day work.\n• Strong leadership, stakeholder management, communication, and presentation skills,\n• Ability to work with ambiguity and to find clarity in a fast-pacing and changing environment\n• Bachelor’s or Master’s degree in Product Design, Interaction Design, Human–Computer Interaction, or related fields\n\nPreferred qualifications\n\n• Experience with AI governance, workflow builders, decision-intelligence products, or enterprise AI platforms.\n• Experience designing bilingual Arabic and English products; Arabic language ability is a plus but not required\n• Familiarity with frontend technologies or design-to-code workflows, and the ability to prototype in code.\n• Solid grasp of conversational and voice design fundamentals.\n• Experience working directly with senior executives, government stakeholders, and enterprise customers.\n• Experience in regulated domains such as healthcare, energy, financial services, or the public sector.\n• Experience building or scaling a design function from a small base.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
-  },
-  {
    "id": "g42:3470",
    "source": "g42",
    "company": "G42 · Inception42",
@@ -2858,6 +2950,29 @@
    "url": "https://careers.g42.ai/global/en/job/3470",
    "first_seen": "2026-11-08T18:36:43Z",
    "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Product Director with deep FinTech expertise to lead Alpha, Inception42's investment and credit AI product. You will own strategy, roadmap, and outcomes for institutional investors, lenders, and financial analysts.\n\nTranslate emerging AI capabilities into investment research, due diligence, underwriting support, and portfolio monitoring workflows. Turn fragmented information into reviewable analysis, with clear evidence and user control. Success means accurate work, sustained adoption, and measurable customer value.\n\nYou will lead cross-functional teams spanning Design, Engineering, Science, domain experts, and Growth. You will make difficult trade-offs, stay close to customers and product details, and mentor product managers.\n\nResponsibilities:\n\r\n\nProduct strategy and discovery\n\n• Define Alpha’s vision, target markets, differentiation and roadmap, aligning customer needs with emerging AI capabilities.\n\n• Engage investment analysts, portfolio managers, credit teams and senior decision-makers to understand workflows, buying criteria and adoption barriers.\n\n• Assess competitors and alternatives; validate demand through research, AI-assisted prototypes and pilots. Prioritise by customer value, commercial potential, feasibility and risk, coordinating shared capabilities with Catalyst.\n\nInvestment and credit workflows\n\n• Own requirements for opportunity screening, company and sector research, due diligence, valuation support and investment committee materials.\n\n• Develop workflows for financial statement analysis, cash-flow and debt-service assessment, downside scenarios, credit memos, covenant review and portfolio monitoring.\n\n• Define AI behaviour and acceptance criteria, enabling analyst review, collaboration, versioning and approval, with Excel, Word and PowerPoint outputs.\n\n• Prioritise integrations with filings, transcripts, market and credit data, internal research and deal rooms; guide licensing, access rights and build-versus-partner decisions.\n\nAI development, quality and governance\n\n• Partner with Science and Engineering on models, retrieval-augmented generation, prompts, context, memory, tools and agent orchestration.\n\n• Ensure accurate extraction and reconciliation across documents and tables, accounting for entities, periods, currencies, units, metric definitions, freshness and conflicting evidence.\n\n• Make outputs traceable to sources, separating reported facts, calculations, assumptions and AI interpretations, with reliable calculation tools and reviewable inputs.\n\n• Own evaluation frameworks, test sets, analyst reviews and release thresholds for numerical accuracy, citations, completeness, financial reasoning and task success; monitor regressions and feedback.\n\n• Define safeguards for fabricated outputs, missing evidence, tool failures and long-running actions, with intervention, recovery and approval paths.\n\n• Embed AI disclosure, permissions, audit trails and sovereign data residency. Partner with Security, Legal, Risk and Compliance on confidentiality, material non-public information and information barriers.\n\n• Agree approved uses and validation evidence with customer governance teams; assess English and Arabic content for language quality, numerical fidelity and localisation.\n\nDelivery and commercial outcomes\n\n• Lead discovery, launch and iteration across Design, Engineering, Science, domain experts and Growth, balancing scope, readiness, quality, reliability, latency and cost.\n\n• Own the business case and product performance; support pricing, packaging, positioning and enterprise sales, accounting for data, inference, review and support costs.\n\n• Convert pilots into sustained adoption through repeatable onboarding, workflow templates and training.\n\n• Track task success, time to validated analysis, errors, corrections and abandonment alongside adoption, conversion, retention, expansion and unit economics.\n\nLeadership\n\n• Align technical, financial and commercial stakeholders on priorities and trade-offs; communicate effectively with customers and leadership.\n\n• Mentor product managers, support hiring and strengthen discovery, evaluation and product reviews while remaining hands-on with experiments, feedback and production performance.\n\nQualifications:\n\r\n\nWhat We’re Looking For\n\n• 10+ years in product management or closely related roles, with substantial ownership of complex products at senior or principal level and a record of launching and scaling financial technology.\n\n• Knowledge of institutional investment or credit workflows, with working fluency across both.\n\n• Experience building products for analysts, investment teams, lenders, or risk professionals.\n\n• Strong understanding of financial statements, valuation, leverage, and credit risk.\n\n• Ability to interrogate financial models and challenge analytical assumptions.\n\n• Experience delivering enterprise software with measurable adoption and commercial impact, including direct customer discovery and engagement with senior financial stakeholders.\n\n• Experience taking AI-powered products, such as agents, copilots, or intelligent workflows, from concept to production and measurable adoption.\n\n• Practical fluency in large language models, retrieval-augmented generation, context, memory, tool use, and evaluations. Ability to reason with technical teams about quality, latency, reliability, and cost.\n\n• Hands-on use of AI tools to prototype workflows, test model behaviour, and accelerate research, analysis, or delivery.\n\n• Strong analytical and commercial skills, including hands-on use of Excel, SQL, or comparable tools to investigate data, test hypotheses, and measure outcomes.\n\n• Clear written and verbal communication, leadership across functions, and sound judgement in ambiguous environments where accuracy and customer trust are critical.\n\n• A bachelor's degree in finance, economics, computer science, engineering, business, or a related field, or equivalent practical experience.\n\n• Sound product judgement and financial rigour: test assumptions against customer evidence, check the numbers, and change direction when warranted.\n\n• Hands-on ownership and collaborative leadership: experiment to resolve uncertainty, welcome challenge, and stay accountable for outcomes beyond launch.\n\nNice to Have\n\n• Prior investment banking, asset management, private equity, private credit, corporate lending, or credit research experience alongside product leadership.\n\n• Experience with financial data providers, document intelligence, financial modelling tools, or enterprise integrations and data-access controls.\n\n• Experience with financial institutions, sovereign deployment, and regulated enterprise procurement. Arabic language ability and bilingual product experience are advantages.\n\n• CFA, FRM, or another relevant finance qualification; or similar practical depth in investment or credit analysis.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+  },
+  {
+   "id": "g42:3472",
+   "source": "g42",
+   "company": "G42 · Inception42",
+   "via": "",
+   "title": "Principal Product Designer",
+   "field": "UI/UX Design",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Information Technology Operations",
+   "posted_date": "2026-10-23",
+   "summary": "We are currently hiring a Principal Product Designer to lead the design of AI-native products, shaping intuitive interfaces and autonomous systems. Drive end-to-end product strategy and manage a design team, leveraging your expertise in user research and interaction design. Ideal for experienced professionals with a strong background in AI product design.",
+   "url": "https://careers.g42.ai/global/en/job/3472",
+   "first_seen": "2026-11-08T18:36:43Z",
+   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are looking for a hands-on Principal Product Designer to lead design work and manage a design pod across our AI-native portfolio: personal AI agents, executive intelligence, agentic workflows, governance platforms, and domain-specific solutions.\n\nThis is a role for an inventor. Your central job is to translate abstract vision — an executive ambition, a policy goal, a model capability that appeared six months ago — into concrete, innovative products that people trust and use every day. Your work will define how people should delegate real work to autonomous systems, and stay in control of the outcomes achieved by AI that are inherently non-deterministic.\n\nYou will own design from discovery through delivery, set the craft bar and the design systems across multiple products, and redefine the product design best practices at Inception42. You will work at the boundary of design, product, and applied AI — shaping not only the interface, but how the AI behaves with it.\n\nResponsibilities:\n\r\n\nVision and strategy\n\n• Define the design vision, experience principles and quality standards across Inception42’s AI product portfolio.\n\n• Translate business ambitions, government requirements and emerging AI capabilities into practical product concepts and shipped experiences.\n\n• Partner with Product, Engineering and Science to shape near- and long-term roadmaps, strengthen design thinking and improve delivery processes.\n\nEnd-to-end AI product design\n\n• Lead discovery, user research, journey mapping, interaction design, prototyping, usability testing and production, owning design from strategy through launch.\n\n• Manage multiple projects in a fast-moving environment, balancing ambiguity, stakeholder input, functional requirements and timelines.\n\n• Design intuitive agents, copilots, multi-agent systems, dashboards, conversational interfaces and workflows, including memory, citations and long-running actions.\n\n• Design for uncertainty and failure, including incorrect or fabricated outputs, incomplete information, refusals, streaming, latency, tool errors and unpredictable behaviour.\n\n• Make AI capabilities and limitations clear, helping users judge reliability, delegate work confidently and retain control over outcomes.\n\n• Collaborate on prompts, system behaviour, tone of voice, output structure, content standards and guardrails so AI behaviour supports the intended experience.\n\n• Define good output from the user’s perspective and contribute to evaluation rubrics, test sets and human review loops.\n\n• Ground decisions in user and market research, behavioural data, telemetry and stakeholder feedback.\n\n• Define and measure adoption, task success, time-to-value, correction and abandonment rates, and users’ ability to judge when to trust AI.\n\nDesign systems and quality\n\n• Establish and govern reusable design systems across web, mobile, conversational, voice and workflow experiences.\n\n• Use Figma, prototyping tools and AI tools to explore ideas quickly; use working prototypes to test concepts and align stakeholders.\n\n• Maintain clear design specifications and uphold consistent standards for interaction, visual design, content and usability through delivery.\n\n• Support English and Arabic experiences, including right-to-left layouts, bilingual typography and cultural context.\n\n• Embed responsible and sovereign AI requirements, including AI disclosure, privacy, data residency, auditability and human oversight.\n\nLeadership and influence\n\n• Lead a design pod while remaining hands-on with the most complex design challenges.\n\n• Recruit, mentor and develop permanent and contract designers, strengthening craft, critique and product thinking.\n\n• Present design concepts and decisions clearly to Product, Engineering, Science, leadership, government stakeholders, enterprise customers and partners.\n\n• Translate high-level feedback into actionable improvements and explain complex ideas effectively to executives, engineers and domain experts.\n\nQualifications:\n\r\n\n• 10+ years of product design experience, with experience managing teams for major design initiatives.\n• An online portfolio demonstrating end-to-end product ownership, interaction design, visual craft, and measurable outcomes. Case studies should show your process and your decisions, not only final screens.\n• Experience with best practices for user interface design, information architecture, and interaction design.\n• Experience with life-cycle design projects, from design strategy through to execution.\n• Experience designing complex enterprise, SaaS, workflow, operational, or data-rich products.\n• Strong expertise in user research, information architecture, prototyping, usability testing, and design systems.\n• Expert proficiency in Figma and other design and prototyping tools.\n• Experience designing AI-powered products such as agents, copilots, conversational UIs, intelligent workflows.\n• Practical understanding of human–AI interaction, explainability, trust, confidence, user control, and HITL.\n• Familiarity with AI concepts such as prompts, context, RAG, citations, memory, evaluations\n• Experience using AI-assisted design, coding, research, or prototyping tools in your day-to-day work.\n• Strong leadership, stakeholder management, communication, and presentation skills,\n• Ability to work with ambiguity and to find clarity in a fast-pacing and changing environment\n• Bachelor’s or Master’s degree in Product Design, Interaction Design, Human–Computer Interaction, or related fields\n\nPreferred qualifications\n\n• Experience with AI governance, workflow builders, decision-intelligence products, or enterprise AI platforms.\n• Experience designing bilingual Arabic and English products; Arabic language ability is a plus but not required\n• Familiarity with frontend technologies or design-to-code workflows, and the ability to prototype in code.\n• Solid grasp of conversational and voice design fundamentals.\n• Experience working directly with senior executives, government stakeholders, and enterprise customers.\n• Experience in regulated domains such as healthcare, energy, financial services, or the public sector.\n• Experience building or scaling a design function from a small base.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
    "id": "g42:3414",
@@ -3457,29 +3572,6 @@
    "url": "https://jobs.smartrecruiters.com/ifs1/744000159100950",
    "first_seen": "2026-11-02T22:33:19Z",
    "description": "Job Description\nAbout the role:\n\nWe're looking for a UX Designer who thrives on understanding people. You're at your best when talking to users, uncovering their needs, and translating those insights into better products. Research isn't just part of your process, it's what drives your decisions.\n\nIn this role, you'll lead the research side of our design practice, from planning studies and running usability tests to uncovering insights that directly influence our product direction. You'll also help shape how AI can enhance research by making it faster, more scalable, and more effective, while ensuring that human judgment remains at the center of every decision.\n\nKey Responsibilities:\n\nWhat you'll do\n\n• Lead user research activities, including interviews, contextual inquiries, field studies, and usability testing (moderated and unmoderated).\n• Design and execute research plans that answer real product questions, from participant recruitment and study design to scripts, tasks, and analysis.\n• Turn qualitative and quantitative findings into clear insights, customer journeys, opportunities, and actionable recommendations.\n• Validate concepts, designs, and prototypes early and frequently, then measure success through post-release research.\n• Leverage AI throughout the research process, including transcription, tagging, clustering, synthesis, interview preparation, and test design, while critically evaluating outputs and safeguarding participant privacy.\n• Build and maintain a scalable research practice through templates, research repositories, standards, and shared ways of working.\n• Collaborate closely with product owners, developers, and designers in an agile environment, ensuring the voice of the user is represented in product decisions, refinements, and roadmap discussions.\n• Advocate for evidence-based decision making and help foster a culture of continuous learning and user-centered design.\n\nQualifications\n• 3+ years of experience in UX Research, or UX Design with a strong research focus.\n• A bachelor’s in Human-Computer Interaction (HCI), User Experience Design, Interaction Design, Design Research, or a related field. Equivalent practical experience will also be considered.\n• Strong expertise across a variety of research methods and the ability to choose the right approach for the problem at hand.\n• Proven ability to transform complex and sometimes ambiguous user feedback into compelling insights and clear recommendations.\n• Practical experience using AI tools to support research workflows, combined with a healthy skepticism and understanding of their limitations.\n• Solid understanding of research ethics, informed consent, accessibility, and data privacy regulations such as GDPR.\n• Strong prototyping and design skills, with experience using tools such as Figma to explore, test, and validate ideas.\n• Excellent communication and storytelling skills, enabling you to influence stakeholders across disciplines.\n• Fluency in English, both written and spoken.\n\nAdditional Information\nWe champion flexibility and hybrid work options to support varying lifestyles and personal needs. At the same time, we value the power of in-person collaboration to build community, spark innovation, and strengthen connections. Our approach ensures you can work in ways that suit you best while still engaging with colleagues to share ideas and grow together. #LI-Hybrid #LI-DNP"
-  },
-  {
-   "id": "presight:3412",
-   "source": "presight",
-   "company": "Presight",
-   "via": "",
-   "title": "Senior Engineer - Full Stack",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "On-site",
-   "category": "",
-   "posted_date": "2026-11-02",
-   "summary": "",
-   "url": "https://iaambv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3412",
-   "first_seen": "2026-11-02T22:33:19Z",
-   "description": "Role: Senior Engineer - Full Stack\n\nLocation: Abu Dhabi\n\nAbout Presight\n\nPresight is an ADX-listed public company with Abu Dhabi based G42 as its majority shareholder and is the region’s leading big data analytics company powered by GenAI. It combines big data, analytics, and AI expertise to serve every sector, of every scale, to create business and positive societal impact. Presight excels at all-source data interpretation to support insight-driven decision-making that shapes policy and creates safer, healthier, happier, and more sustainable societies. Today, through its range of GenAI-driven products and solutions, Presight is bringing Applied AI to the private and public sector, enabling them to realize their AI strategy and ambitions faster.\n\nThe Opportunity:\n\nPresight is seeking a strongly customer-focused, self-driven and results-oriented Senior Full Stack Engineer.\n\nResponsibilities\nKey Responsibilities:\n\nAs a Senior Full Stack Engineer, you will work within the development team to build the annotation platform on both sides front-end and back-end. Collaborating with Product Managers, Architects and Software Engineers to research, design, implement and improve functionalities of the annotation platform as part of a Big Data analytic system.\n\nFunctional\n\n• Own scoped features end to end: from requirements and technical design through implementation, testing, release, and production follow-up.\n• Build responsive, accessible interfaces for annotation and data-review workflows.\n• Develop backend services, RESTful APIs, data models, and asynchronous workflows.\n• Collaborate with Product, Design, and Engineering to clarify requirements, address edge cases, and deliver complete user journeys.\n• Use AI development tools to accelerate implementation, testing, debugging, and documentation while remaining accountable for quality.\n• Write automated tests, participate in code reviews, and apply security, privacy, performance, and reliability practices.\n• Troubleshoot issues across the stack and improve features based on production behavior and user feedback.\n• Follow applicable company policies and engineering standards.\n• Comply with QHSE (Quality Health Safety and Environment), Business Continuity, Information Security, Privacy, Risk, Compliance Management and Governance of Organizations policies, procedures, plans and related risk assessments.\n\nQualifications\nRequirements:\n\n•\nBachelor’s degree in information technology, Computer Science, Engineering or related field.\n\n•\nStrong computer science and basic algorithms knowledge.\n\n•\n7+ years of professional software development experience, including delivering features across frontend and backend.\n\n•\nA full-stack ownership mindset, with the ability to move between application layers and follow work through to production.\n\n•\nStrong JavaScript and TypeScript skills, alongside HTML, CSS, and web fundamentals.\n\n•\nExperience with component-based frontend development, preferably React and Next.js, including state management, data fetching, and client/server rendering concepts.\n\n•\nStrong backend development experience with Java and Spring Boot, alongside working proficiency in Python for AI agent orchestration, LLM integrations, and supporting backend services.\n\n•\nPractical knowledge of OOP concepts, SOLID principles, and modular design.\n\n•\nUnderstanding of modular monoliths and microservices, including service boundaries and architectural trade-offs.\n\n•\nWorking knowledge of relational databases, data modelling, RESTful APIs, authentication, and authorization.\n\n•\nFamiliarity with message brokers, such as RabbitMQ or Kafka, and asynchronous processing concepts, including retries and idempotency.\n\n•\nExperience with automated testing, Git, code reviews, and debugging across the stack.\n\n•\nAn AI-driven development mindset, with practical experience using coding assistants or agents and independently reviewing and validating their outputs.\n\n•\nClear communication, collaborative problem-solving, and the ability to explain technical trade-offs, raise risks early, and work effectively with product, design, and engineering teams.\n\nIdeally, you’ll also need\n\n• Experience building data-intensive applications.\n• Experience integrating AI or LLM capabilities into applications.\n• Familiarity with UI component libraries and design systems, such as Ant Design.\n• Experience with CI/CD pipelines, Docker, cloud platforms, and application monitoring.\n\nJoin us at Presight, where we offer a culture of innovation, outstanding career growth opportunities, and competitive rewards. If you're eager to conquer new frontiers in AI and thrive in a dynamic environment, we welcome you to our community.\n\nWhat working at Presight offers:\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Accelerate your career through high-impact projects and access to resources for continuous growth and learning opportunities.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more."
   },
   {
    "id": "edge:733613122",
@@ -4747,29 +4839,6 @@
    "description": "• Opportunity to shape technology and AI strategy\n• Lead major enterprise transformation initiatives\n\nAbout Our Client\n\nOur client is a rapidly expanding healthcare group operating across the Middle East, with ambitious growth plans and a strong focus on digital transformation, innovation, and clinical excellence. As they continue to scale, they are investing heavily in modernising their technology landscape and building a future-ready AI strategy.\n\nJob Description\n\n• Define and execute the organisation's technology and AI strategy.\n• Lead EMR, ERP, integration, and digital transformation programmes.\n• Drive data, analytics, and AI initiatives that support business and clinical objectives.\n• Oversee enterprise architecture, application landscape, and system modernisation.\n• Manage and develop a high-performing technology team and key technology partners.\n• Act as a trusted advisor to senior leadership on technology investment and innovation.\n\nThe Successful Applicant\n\n• Proven technology leadership experience within a healthcare provider environment.\n• Strong background in EMR/HIS platforms, integrations, and system migrations.\n• Experience delivering large-scale ERP transformation programmes.\n• Understanding of healthcare informatics, interoperability, and data strategy.\n• Exposure to AI, automation, or advanced analytics initiatives.\n• Arabic language skills and GCC healthcare experience would be a major plus.\n\nWhat's on Offer\n\n• Play a pivotal role in transforming healthcare delivery through technology and AI.\n• Join a high-growth organisation where your impact will be visible from day one.\n\nIf you're a healthcare technology leader passionate about digital transformation and innovation, we'd love to hear from you. Apply now or contact us for a confidential discussion."
   },
   {
-   "id": "amazon:3180622",
-   "source": "amazon",
-   "company": "Amazon",
-   "via": "",
-   "title": "AWS Solutions Architect - Kuwait Nationals",
-   "field": "DevOps & Cloud",
-   "country_code": "KW",
-   "country": "Kuwait",
-   "countries": [
-    "Kuwait"
-   ],
-   "locations": [
-    "Kuwait"
-   ],
-   "workplace_type": "",
-   "category": "Solutions Architect",
-   "posted_date": "2026-02-13",
-   "summary": "Amazon Web Services (AWS) is looking for experienced and motivated technologists who possess a unique balance of technical depth and customer facing experience. We are seeking Solutions Architects that",
-   "url": "https://www.amazon.jobs/en/jobs/3180622/aws-solutions-architect-kuwait-nationals",
-   "first_seen": "2026-10-13T08:50:29Z",
-   "description": "Amazon Web Services (AWS) is looking for experienced and motivated technologists who possess a unique balance of technical depth and customer facing experience. We are seeking Solutions Architects that will have an opportunity to work with customers, account managers and several internal teams to craft highly scalable, flexible and resilient cloud architectures that address customer business problems and help accelerate the adoption of AWS. In collaboration with sales, you will drive AWS platform adoption across a broad set of customers. \r\n\n\r\n\nAs a trusted customer advocate, the solutions architect will help organizations understand advanced cloud-based solutions, and how to migrate existing workloads to the cloud. You will have the opportunity to help shape and execute a strategy to build mind share and broad use of AWS within organizations ranging from new start-ups to large enterprise customers. The ability to link technology with measurable business value is critical to a solutions architect. You should also have a demonstrated ability to think strategically about business, products, and technical challenges.\r\n\n\r\n\nFor the Solutions Architect role, we are looking for a candidate who is comfortable at the intersection of technology and business. He or she will be broadly competent across many areas of technology and deep in a handful of areas. It's ok for them to be less deep in some places, but we need to feel confident that they have the fundamentals and the ability to learn complex new technologies quickly. \r\n\n\r\n\nOn the business side, we are looking for excellent communication skills. The Solutions Architect will spend most of their day interacting with customers via email, phone, instant messaging, and in-person meetings. They will meet with developers, team leads, engineering directors, and CxOs. Given the large portion of customers who are self-served, interest in and ability to create one-to-many content such as reference architectures and blog posts is an important part of the role.\r\n\n\r\n\nOn the soft-skills side, we are looking for ability to moderate tone and technical depth based on audience and solid ability to pick up on non-verbal communication. Also ability to pick up on “un-said” drivers is important.\r\n\n\r\n\nOn the personal attributes side, we are looking for individuals who are passionate about technology and have the drive and capability to absorb and retain vast amounts of deep technical information continuously.\r\n\n\r\n\n\r\n\nJob responsibilities\r\n\n• As a key member of the business development and sales team, ensure success in building and migrating applications, software and services on the AWS platform\r\n\n• Partner with the account management team, formulate and execute an account strategy.\r\n\n• Educate customers of all sizes on the value proposition of AWS, and participate in deep architectural discussions to ensure solutions are designed for successful deployment in the cloud\r\n\n• Conduct one-to-few and one-to-many training sessions to transfer knowledge to customers considering or already using AWS\r\n\n• Capture and share best-practice knowledge within the AWS solutions architect community\r\n\n• Author or otherwise contribute to AWS customer-facing publications such as whitepapers\r\n\n• Build deep relationships with senior technical individuals within customers to enable them to be cloud advocates\r\n\n• Act as a technical liaison between customers, service engineering teams and support\n\nBasic qualifications\n- 4+ years of specific technology domain areas (e.g. software development, cloud computing, systems engineering, infrastructure, security, networking, data & analytics) experience\n\n- 2+ years of design, implementation, or consulting in applications and infrastructures experience\n\n- 10+ years of IT development or implementation/consulting in the software or Internet industries experience\n\nPreferred qualifications\n- Experience working within software development or Internet-related industries\n\n- Experience migrating or transforming legacy customer solutions to the cloud\n\n- Experience working with AWS technologies from a dev/ops perspective\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
-  },
-  {
    "id": "amazon:10575733",
    "source": "amazon",
    "company": "Amazon",
@@ -5552,29 +5621,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nEmbedded Software Engineer\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nRESPONSIBILITIES\n\r\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
   },
   {
-   "id": "edge:733532022",
-   "source": "edge",
-   "company": "EDGE · ADASI",
-   "via": "",
-   "title": "Principal Embedded Software Engineer",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "ADASI",
-   "posted_date": "2026-10-08",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
-  },
-  {
    "id": "edge:733532822",
    "source": "edge",
    "company": "EDGE · ADASI",
@@ -5596,6 +5642,29 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Software-Test-Engineer-Abu/733532822/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "External Job Description\n\r\n\nSoftware Test Engineer II\n\nPosition Overview: We're seeking an experienced Software Test Engineer with a strong background in embedded systems and aviation software testing.\n\nKey Responsibilities:\n\n• Design and maintain test cases from requirements and design docs\n\n• Execute manual and automated tests against functional, performance, and safety requirements\n\n• Ensure compliance with RTCA DO-178C in safety-critical environments\n\n• Manage the full testing lifecycle: planning, execution, defect reporting, completion\n\n• Oversee testing for embedded and avionics-related systems\n\n• Mentor the team on test automation and CI best practices\n\n• Drive continuous improvement in QA strategies and methodologies\n\n• Collaborate with cross-functional teams on system integration and validation\n\nQualifications:\n\n• Education: Bachelor’s degree in Computer Science, Software Engineering, Electrical Engineering, or related field.\n\n• Experience: Minimum of 5 years of experience in software testing for embedded systems in the aerospace or defence industry.\n\n• Technical Skills:\n\n• Strong experience with RTCA DO-178C standards and regulatory compliance.\n\n• Proven ability to develop and execute test cases, test plans, and test procedures.\n\n• Proficiency with test automation tools; experience with the Rapita Verification Suite is preferred.\n\n• Strong working knowledge of JIRA and the Atlassian suite for defect tracking and team collaboration.\n\nPreferred Skills:\n\n• Technical and line management experience\n\n• Automated testing frameworks and tools\n\n• Agile and TDD familiarity\n\n• Strong analytical and communication skills"
+  },
+  {
+   "id": "edge:733532022",
+   "source": "edge",
+   "company": "EDGE · ADASI",
+   "via": "",
+   "title": "Principal Embedded Software Engineer",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "ADASI",
+   "posted_date": "2026-10-08",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
   },
   {
    "id": "edge:733532222",
@@ -5621,29 +5690,6 @@
    "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
   },
   {
-   "id": "edge:733531522",
-   "source": "edge",
-   "company": "EDGE · ADASI",
-   "via": "",
-   "title": "Senior Embedded Software Engineer",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "ADASI",
-   "posted_date": "2026-10-08",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531522/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
-  },
-  {
    "id": "edge:733532422",
    "source": "edge",
    "company": "EDGE · ADASI",
@@ -5665,6 +5711,29 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733532422/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nEmbedded Software Engineer\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nRESPONSIBILITIES\n\r\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
+  },
+  {
+   "id": "edge:733531522",
+   "source": "edge",
+   "company": "EDGE · ADASI",
+   "via": "",
+   "title": "Senior Embedded Software Engineer",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "ADASI",
+   "posted_date": "2026-10-08",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531522/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
   },
   {
    "id": "edge:733451122",
@@ -5780,29 +5849,6 @@
    "description": "• Lead enterprise infrastructure, cloud and cybersecurity strategy\n• Drive resilience, compliance and technology innovation\n\nAbout Our Client\n\nOur client is a well-established organisation operating in a dynamic and growth-focused environment. Committed to operational excellence and continuous innovation, the business invests in technology to support its long-term strategic objectiv\n\nJob Description\n\n• Lead the design, implementation and continuous improvement of enterprise IT infrastructure, networks and cloud environments.\n• Develop and maintain cybersecurity governance, incident response processes, vulnerability management programmes and disaster recovery capabilities.\n• Ensure compliance with regulatory requirements, internal policies and industry best practices while proactively managing technology risk.\n• Evaluate emerging technologies and provide strategic recommendations to enhance operational efficiency, security and scalability.\n• Manage vendor relationships, monitor service delivery and contribute to budgeting, reporting and performance optimisation initiatives\n\nThe Successful Applicant\n\n• Bachelor's degree in Computer Science, Information Technology or a related discipline.\n• 7-10+ years of experience in IT infrastructure, cybersecurity or related technology leadership roles.\n• Strong expertise across networks, servers, cloud platforms, infrastructure operations and security technologies.\n• Professional certifications such as CISSP, CISM, CEH, ITIL and/or Microsoft Azure certification are highly desirable.\n• Demonstrated project delivery, stakeholder management, leadership and problem-solving capabilities\n\nWhat's on Offer\n\n• Opportunity to lead critical infrastructure and cybersecurity initiatives within a growing organisation.\n• Exposure to enterprise-wide technology transformation projects and strategic decision-making."
   },
   {
-   "id": "edge:733278122",
-   "source": "edge",
-   "company": "EDGE · HALCON",
-   "via": "",
-   "title": "Senior Engineer, Software",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "HALCON",
-   "posted_date": "2026-10-03",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer%2C-Software-Abu/733278122/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "External Job Description\n\r\n\nSenior Engineer – EECE\nDepartment: Electrical, Electronics & Computer Engineering\n\nRole Purpose\nLead cross‑functional engineering teams in the development, integration, and qualification of RF systems, power electronics, embedded systems, software, and AI solutions. Drive innovation through system‑level design, testing, and validation. Ensure technical excellence, project alignment, and high‑impact delivery across advanced industrial and defense technologies.\n\n• Key Accountabilities\nTechnical Leadership — Guide hardware/firmware design teams, ensuring compliance with international standards and qualification requirements.\n\n• Design Reviews — Organize and chair multidisciplinary reviews; enforce MIL‑STD, IEEE/IEC, DO‑178C, and best engineering practices.\n\n• System Architecture — Define system requirements and integrate RF, digital hardware, AI, and embedded control into unified product platforms.\n\n• Hardware Development — Lead simulation, testing, and qualification of power electronics, RF systems, and high‑speed digital hardware.\n\n• Embedded Software — Oversee firmware/software lifecycle from requirements to verification, ensuring maintainability and certification compliance.\n\n• AI/ML Integration — Design and integrate AI/ML/CV/NLP solutions for real‑time analytics, automation, and intelligent decision‑making.\n\n• R&D Innovation — Lead advanced R&D initiatives and promote MBSE and emerging technologies.\n\n• Documentation — Ensure traceable, complete technical documentation across hardware and software domains.\n\n• Mentorship — Coach junior engineers and drive capability development.\n\n• Strategic Planning — Support technology roadmaps, resource planning, recruitment, and budget alignment.\n\nExperience\n8+ years in technical project management or embedded electronics development within defense/aerospace, ideally missile systems.\n\n• Proven leadership of cross‑functional engineering teams.\n\n• Experience delivering electronics sub‑assemblies or complex systems across full lifecycle.\n\n• Strong understanding of missile/weapon system development and production.\n\n• Ability to operate in fast‑paced, regulated environments.\n\nQualifications\nBachelor’s degree in Electrical/Electronics Engineering or related field; Master’s preferred.\n\n• PMP certification desirable.\n\n• Knowledge of hardware, firmware, integration, qualification, V&V, and production transition.\n\n• Familiarity with configuration management, technical reviews, milestones, and documentation in regulated environments.\n\n#Halcon"
-  },
-  {
    "id": "edge:732890522",
    "source": "edge",
    "company": "EDGE · Advance Concepts",
@@ -5824,6 +5870,29 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer-%28C&amp;E%29-RF-Signal-Processing-Software-Abu/732890522/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "ADVANCED CONCEPTS is an entity within EDGE dedicated to the design and deployment of advanced, innovative technologies.\n\nADVANCED CONCEPTS is fast-tracking the development of high-technology autonomous systems, including three Medium Endurance, High Altitude, fixed-wing unmanned aerial systems, a family of precision loitering munitions, a cost- effective family of cruise missiles, and a range of guided artillery munitions.\n\nCore Accountabilities:\n\n• Implement OSI: PHY/layer 1 and layer 2 radio for running on Microcontroller or FPGA\n\n• Develop embedded software for RF systems, including signal processing for data‑links\n\n• Write device drivers and low level software for RF-chipsets and modules\n\n• Develop and maintain bare-metal firmware for microcontrollers based on ARM Cortex-M architectures\n\n• Develop and maintain firmware with RTOS on microcontrollers\n\n• Integrate various communication protocols like I2C, UART, SPI, CAN and ETH in both Linux and microcontroller environments\n\n• Use of programming languages for Microcontrollers such as C/C++ and Assembly\n\n• Design and generation of Board Support Packages\n\n• Participate in code reviews, ensure code quality, and follow established coding standards.\n\n• Stay up-to-date with advancements in embedded technologies and best practices.\n\n• Analyse and improve the performance of the developed RF systems in terms of throughput , latency, power consumption, and signal quality.\n\n• Build of Linux images such as Yocto and FreeRTOS.\n\n• Use of version controlled environment such as Git or SVN\n\n• Use of code writing style guides (as for example pep8 for python)\n\n• Implement Linux drivers and kernel modules for custom hardware components\n\n• Implement Linux client/server against UDP, TCP or IP\n\n• Excellent problem-solving, analytical, and debugging skills\n\n• Conduct testing and troubleshooting of both software and hardware\n\n• Support, lead and mentor junior engineers and share knowledge\n\nQualifications / Experience:\n\n• Bachelor’s or Master's degree in computer science, communication, electronic, software engineering.\n\n• Minimum 8 years of experience in embedded software engineering, C and C++ and Assembler\n\n• Knowledge and understanding of OSI model: PHY/layer 1 and layer 2\n\n• Strong understanding of ARM and Cortex-M architectures.\n\n• Knowledge in Linux driver and kernel development.\n\n• Knowledge with bare-metal firmware development for microcontrollers\n\n• Knowledge with RTOS on microcontrollers.\n\n• Knowledge of I2C, UART, SPI, and CAN protocols and their implementation in both Linux and microcontrollers.\n\n• Understanding of RF principles, including modulation, coding, and signal processing.\n\n• Experience with RF hardware, including transceivers, power amplifier, and antenna systems.\n\n• Ability to design and implement efficient algorithms for real time RF systems.\n\n• Strong problem-solving, analytical, and debugging skills.\n\n• Strong communication and interpersonal skills, with the ability to collaborate effectively with engineers and other stakeholders.\n\n• Proven ability to work independently and manage multiple projects simultaneously."
+  },
+  {
+   "id": "edge:733278122",
+   "source": "edge",
+   "company": "EDGE · HALCON",
+   "via": "",
+   "title": "Senior Engineer, Software",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "HALCON",
+   "posted_date": "2026-10-03",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Engineer%2C-Software-Abu/733278122/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "External Job Description\n\r\n\nSenior Engineer – EECE\nDepartment: Electrical, Electronics & Computer Engineering\n\nRole Purpose\nLead cross‑functional engineering teams in the development, integration, and qualification of RF systems, power electronics, embedded systems, software, and AI solutions. Drive innovation through system‑level design, testing, and validation. Ensure technical excellence, project alignment, and high‑impact delivery across advanced industrial and defense technologies.\n\n• Key Accountabilities\nTechnical Leadership — Guide hardware/firmware design teams, ensuring compliance with international standards and qualification requirements.\n\n• Design Reviews — Organize and chair multidisciplinary reviews; enforce MIL‑STD, IEEE/IEC, DO‑178C, and best engineering practices.\n\n• System Architecture — Define system requirements and integrate RF, digital hardware, AI, and embedded control into unified product platforms.\n\n• Hardware Development — Lead simulation, testing, and qualification of power electronics, RF systems, and high‑speed digital hardware.\n\n• Embedded Software — Oversee firmware/software lifecycle from requirements to verification, ensuring maintainability and certification compliance.\n\n• AI/ML Integration — Design and integrate AI/ML/CV/NLP solutions for real‑time analytics, automation, and intelligent decision‑making.\n\n• R&D Innovation — Lead advanced R&D initiatives and promote MBSE and emerging technologies.\n\n• Documentation — Ensure traceable, complete technical documentation across hardware and software domains.\n\n• Mentorship — Coach junior engineers and drive capability development.\n\n• Strategic Planning — Support technology roadmaps, resource planning, recruitment, and budget alignment.\n\nExperience\n8+ years in technical project management or embedded electronics development within defense/aerospace, ideally missile systems.\n\n• Proven leadership of cross‑functional engineering teams.\n\n• Experience delivering electronics sub‑assemblies or complex systems across full lifecycle.\n\n• Strong understanding of missile/weapon system development and production.\n\n• Ability to operate in fast‑paced, regulated environments.\n\nQualifications\nBachelor’s degree in Electrical/Electronics Engineering or related field; Master’s preferred.\n\n• PMP certification desirable.\n\n• Knowledge of hardware, firmware, integration, qualification, V&V, and production transition.\n\n• Familiarity with configuration management, technical reviews, milestones, and documentation in regulated environments.\n\n#Halcon"
   },
   {
    "id": "edge:733058022",
@@ -6282,29 +6351,6 @@
    "url": "https://www.amazon.jobs/en/jobs/10533909/sr-solutions-architect-cs-emea-account-sa-romena",
    "first_seen": "2026-10-08T07:37:59Z",
    "description": "Amazon Web Services (AWS) is looking for experienced and motivated technologists who possess a unique balance of technical depth and strong interpersonal skills. As a Senior Solutions Architect at Amazon Web Services, you will have the exciting opportunity to assist and shape the future of a high potential set of digitally native customers. You will partner with various AWS teams to craft highly scalable, flexible and resilient cloud architectures that address customer business problems and accelerate the adoption of AWS services.\n\nIn collaboration with sales, you will drive revenue growth across a set of digital native customers. As a trusted customer advocate, the solutions architect will help organizations understand best practices around advanced cloud-based solutions, and how to migrate existing workloads to the cloud. You will have the opportunity to help shape and execute a strategy to build a mindshare and broad use of AWS.\n\nThe ideal candidate must be self-motivated with a proven track record in software/technology sales or consulting. The ability to connect technology with measurable business value is critical to a solutions architect. You should also have a demonstrated ability to think strategically about business, products, and technical challenges.\n\nThis role is based in Manama, Bahrain\n\nKey job responsibilities\n\nAs a key member of the sales team, ensure success in building and migrating applications, software and services on the AWS platform in partnership with the sales team, formulate and execute a sales strategy to exceed revenue objectives through the adoption of AWS, Solutions Architects own the overall technical relationship between customers and AWS and make recommendations on security, cost, performance, reliability and operational efficiency.\n\nEducate customers of all sizes on the value proposition of AWS, and participate in deep architectural discussions to ensure solutions are designed for successful deployment in the cloud\n\nConduct one-to-few and one-to-many training sessions to transfer knowledge to customers considering or already using AWS\n\nCapture and share best-practice knowledge among the AWS solutions architect community.\n\nA day in the life\n\nIn this role, you will love what you do, and instinctively know how to make work fun. You will be dynamic and creative, and willing to take on any challenge and make a big impact.\n\nEnjoy working with dynamic digital native customers. You will have a passion for educating, training, designing, and building cloud solutions for a diverse and challenging set of customers.\n\nHave a strong understanding of large-scale computing solutions. The ideal candidate will have past experience working as a systems engineer/architect. You will enjoy keeping your existing technical skills honed and developing new ones, so you can make strong contributions to deep architecture discussions. You will regularly take part in deep-dive education and design exercises to create world-class solutions built on AWS.\n\nBasic qualifications\n- 6+ years of specific technology domain areas (e.g. software development, cloud computing, systems engineering, infrastructure, security, networking, data & analytics) experience\n\nPreferred qualifications\n- Experience working with AWS technologies from a dev/ops perspective\n\n- Experience migrating or transforming legacy customer solutions to the cloud\n\n- Experience working within software development or Internet-related industries\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
-  },
-  {
-   "id": "amazon:10531864",
-   "source": "amazon",
-   "company": "Amazon",
-   "via": "",
-   "title": "Sr Mgr, Solutions Architecture, MENAT AGS SA",
-   "field": "Architecture",
-   "country_code": "SA",
-   "country": "Saudi Arabia",
-   "countries": [
-    "Saudi Arabia"
-   ],
-   "locations": [
-    "Riyadh, Saudi Arabia"
-   ],
-   "workplace_type": "",
-   "category": "Solutions Architect",
-   "posted_date": "2026-09-08",
-   "summary": "AWS Global Sales drives adoption of the AWS cloud worldwide, enabling customers of all sizes to innovate and expand in the cloud. Our team empowers every customer to grow by providing tailored service,",
-   "url": "https://www.amazon.jobs/en/jobs/10531864/sr-mgr-solutions-architecture-menat-ags-sa",
-   "first_seen": "2026-10-08T07:37:59Z",
-   "description": "AWS Global Sales drives adoption of the AWS cloud worldwide, enabling customers of all sizes to innovate and expand in the cloud. Our team empowers every customer to grow by providing tailored service, unmatched technology, and committed support. We dive deep to understand each customer's unique challenges, then craft innovative solutions that accelerate their success. This customer-first approach is how we built the world's most adopted cloud. Join us and help us grow.\n\nAs a Sr. Manager, Solutions Architect you will partner with customers, AWS Sales, and several other AWS teams to craft highly scalable, flexible, and resilient cloud architectures that address customer business problems and accelerate the adoption of AWS services. In collaboration with sales, you should help drive revenue growth across a broad set of customers across industries. As a trusted customer advocate, you should help organizations understand best practices around advanced cloud-based solutions. You should seek out opportunity to help shape and execute a strategy to build mindshare and broaden the use of the AWS platform across the customer's organization. You should also have a demonstrated ability to think strategically about business, products, and technical challenges.\n\nAs an Amazon Web Services (AWS) Sr. Manager, Solutions Architect you are joining a team that invests in your success by providing a comprehensive learning program. The AWS Solutions Architecture team provides an opportunity to work in an open environment that includes self-paced learning, instructor-led training, hands-on projects, and job shadowing opportunities to develop your knowledge of the AWS ecosystem of services and solutions. The ideal candidate has a curious mind, a thirst for knowledge, and a desire to understand how technology works. By working backwards from defined customer outcomes, you achieve results that delight AWS customers. You enjoy keeping your existing technical skills honed and develop new ones so you can make meaningful contributions to long-term customer success.\n\nKey job responsibilities\n\nServe as a leader for the SA team, and a key member of the business development team.\n\nHire, enable, and develop an industry-leading team of solutions architects\n\nBuild deep relationships with customers to become a trusted advisor for their most critical workloads that support their digital transformation and journey to the cloud.\n\nSupport achievement of revenue objectives through the adoption and migration of applications, software, and services onto the AWS platform, in partnership with the sales team.\n\nEducate customers on the value proposition of AWS, and participate in deep architectural discussions to ensure solutions are designed for successful deployment in the cloud.\n\nContribute to AWS internal and customer-facing publications such as white-papers and blogs as a means of scaling your knowledge.\n\nAct as a liaison between customers, service engineering teams, and support to address customer needs.\n\nA day in the life\n\nNo two days look the same. You might start the morning reviewing a customer architecture with one of your SAs, then join a pipeline review with your Sales counterpart mid-morning. Over lunch you review a reference architecture your team is publishing, and in the afternoon you surface Ent. field patterns to an AWS service team to inform their next release. You close the day interviewing a candidate.\n\nYou lead a team of Solutions Architects covering Saudi customers, where needs range from first-cloud migrations to AI-powered architectures. Your stakeholders span Sales, Business Development, AWS service teams, and executive leadership, and your mission is constant: help customers move fast, confidently, and with real business impact\n\nAbout the team\n\nWe operate by tenets that define how we work: deep customer understanding precedes technical recommendations; data drives our priorities; we measure impact over volume; we push boundaries over the status quo; and diverse perspectives make our solutions better. We celebrate customer wins not just as recognition, but as tools for community growth.\n\nWe value work-life harmony, continuous learning, and a culture of curiosity and connection, where every team member can do their best work and grow their career.\n\nBasic qualifications\n- 5+ years of management of technical, enterprise customer facing resources or equivalent experience\n\n- 5+ years of infrastructure architecture, database architecture and networking experience\n\n- Bachelor's degree\n\n- Experience architecting/operating solutions built on any cloud service provider like Azure, AWS, GCP, OCI, etc.\n\nPreferred qualifications\n- Experience architecting, migrating, transforming or modernizing customer requirements to the cloud\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
    "id": "amazon:10529676",
