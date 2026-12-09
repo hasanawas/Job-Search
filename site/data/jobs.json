@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:30:17Z",
+ "updated_at": "2026-12-09T14:06:18Z",
  "fields": [
   "Cybersecurity",
   "Data & AI",
@@ -21,22 +21,22 @@
    "id": "eand",
    "company": "e& (Etisalat)",
    "careers_page": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
-   "it_jobs": 4,
-   "listed": 9,
-   "in_location": 9,
-   "it": 4,
-   "new": 3
+   "last_ok_at": "2026-12-09T14:06:18Z",
+   "it_jobs": 5,
+   "listed": 10,
+   "in_location": 10,
+   "it": 5,
+   "new": 1
   },
   {
    "id": "fortinet",
    "company": "Fortinet",
    "careers_page": "https://www.fortinet.com/corporate/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 13,
    "listed": 1130,
    "in_location": 24,
@@ -47,9 +47,9 @@
    "id": "g42",
    "company": "G42",
    "careers_page": "https://careers.g42.ai/global/en/home",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 24,
    "listed": 31,
    "in_location": 25,
@@ -60,20 +60,20 @@
    "id": "ifs",
    "company": "IFS",
    "careers_page": "https://www.ifs.com/en/about/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 26,
-   "listed": 239,
-   "in_location": 35,
+   "listed": 243,
+   "in_location": 37,
    "it": 26,
-   "new": 0
+   "new": 1
   },
   {
    "id": "accenture",
    "company": "Accenture",
    "careers_page": "https://www.accenture.com/ae-en/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": false,
    "last_ok_at": "2026-12-01T04:23:16Z",
    "error": "POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs failed: HTTP Error 429: Too Many Requests",
@@ -83,38 +83,38 @@
    "id": "syscolabs",
    "company": "Sysco LABS",
    "careers_page": "https://syscolabs.lk/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
-   "it_jobs": 42,
-   "listed": 47,
-   "in_location": 47,
-   "it": 42,
+   "last_ok_at": "2026-12-09T14:06:18Z",
+   "it_jobs": 38,
+   "listed": 44,
+   "in_location": 44,
+   "it": 38,
    "new": 0
   },
   {
    "id": "presight",
    "company": "Presight",
    "careers_page": "https://careers.presight.ai/",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 3,
    "listed": 4,
    "in_location": 4,
    "it": 3,
-   "new": 1
+   "new": 0
   },
   {
    "id": "khazna",
    "company": "Khazna Data Centers",
    "careers_page": "https://khaznadatacenters.com/careers/",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 0,
-   "listed": 6,
-   "in_location": 6,
+   "listed": 5,
+   "in_location": 5,
    "it": 0,
    "new": 0
   },
@@ -122,12 +122,12 @@
    "id": "m42",
    "company": "M42",
    "careers_page": "https://careers.m42.ae/jobs",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 2,
-   "listed": 84,
-   "in_location": 84,
+   "listed": 87,
+   "in_location": 87,
    "it": 2,
    "new": 0
   },
@@ -135,12 +135,12 @@
    "id": "astratech",
    "company": "Astra Tech",
    "careers_page": "https://careers.astratech.ae/jobs",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 5,
-   "listed": 23,
-   "in_location": 21,
+   "listed": 24,
+   "in_location": 22,
    "it": 5,
    "new": 0
   },
@@ -148,12 +148,12 @@
    "id": "amazon",
    "company": "Amazon",
    "careers_page": "https://www.amazon.jobs/content/en/locations/united-arab-emirates",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 31,
-   "listed": 148,
-   "in_location": 148,
+   "listed": 149,
+   "in_location": 149,
    "it": 31,
    "new": 0
   },
@@ -161,12 +161,12 @@
    "id": "apple",
    "company": "Apple",
    "careers_page": "https://jobs.apple.com/en-ae/search?location=united-arab-emirates-ARE",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 0,
-   "listed": 55,
-   "in_location": 28,
+   "listed": 54,
+   "in_location": 27,
    "it": 0,
    "new": 0
   },
@@ -174,25 +174,25 @@
    "id": "edge",
    "company": "EDGE",
    "careers_page": "https://careers.edgegroup.ae/go/View-All-Jobs/4166222/",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 39,
-   "listed": 127,
-   "in_location": 127,
+   "listed": 129,
+   "in_location": 129,
    "it": 39,
-   "new": 1
+   "new": 0
   },
   {
    "id": "adnoc",
    "company": "ADNOC",
    "careers_page": "https://jobs.adnoc.ae/us/en/search-results",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 3,
-   "listed": 60,
-   "in_location": 60,
+   "listed": 73,
+   "in_location": 73,
    "it": 3,
    "new": 0
   },
@@ -200,9 +200,9 @@
    "id": "michaelpage",
    "company": "Michael Page (recruiter)",
    "careers_page": "https://www.michaelpage.ae/jobs/technology/united-arab-emirates",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 17,
    "listed": 28,
    "in_location": 28,
@@ -213,12 +213,12 @@
    "id": "fab",
    "company": "First Abu Dhabi Bank (FAB)",
    "careers_page": "https://www.bankfab.com/en-ae/about-fab/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 4,
-   "listed": 73,
-   "in_location": 67,
+   "listed": 76,
+   "in_location": 70,
    "it": 4,
    "new": 0
   },
@@ -226,35 +226,35 @@
    "id": "altayer",
    "company": "Al Tayer Group",
    "careers_page": "https://www.altayer.com/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
-   "it_jobs": 1,
-   "listed": 67,
-   "in_location": 67,
-   "it": 1,
-   "new": 0
+   "last_ok_at": "2026-12-09T14:06:18Z",
+   "it_jobs": 2,
+   "listed": 69,
+   "in_location": 69,
+   "it": 2,
+   "new": 1
   },
   {
    "id": "maf",
    "company": "Majid Al Futtaim",
    "careers_page": "https://careers.majidalfuttaim.com/global/en/home",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
-   "it_jobs": 15,
-   "listed": 246,
+   "last_ok_at": "2026-12-09T14:06:18Z",
+   "it_jobs": 14,
+   "listed": 245,
    "in_location": 155,
-   "it": 15,
+   "it": 14,
    "new": 0
   },
   {
    "id": "nyuad",
    "company": "NYU Abu Dhabi",
    "careers_page": "https://nyuad.nyu.edu/en/about/careers.html",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 0,
    "listed": 20,
    "in_location": 20,
@@ -265,9 +265,9 @@
    "id": "salt",
    "company": "SALT (recruiter)",
    "careers_page": "https://welovesalt.com/job-category/united-arab-emirates",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 13,
    "listed": 13,
    "in_location": 13,
@@ -278,9 +278,9 @@
    "id": "charterhouse",
    "company": "Charterhouse (recruiter)",
    "careers_page": "https://www.charterhouseme.ae/jobs/information-technology",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 0,
    "listed": 0,
    "in_location": 0,
@@ -291,22 +291,19 @@
    "id": "nvidia",
    "company": "NVIDIA",
    "careers_page": "https://jobs.nvidia.com/careers",
-   "checked_at": "2026-12-09T00:30:17Z",
-   "ok": true,
+   "checked_at": "2026-12-09T14:06:18Z",
+   "ok": false,
    "last_ok_at": "2026-12-09T00:30:17Z",
-   "it_jobs": 2,
-   "listed": 2,
-   "in_location": 2,
-   "it": 2,
-   "new": 0
+   "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: HTTP Error 429: Too Many Requests",
+   "it_jobs": 2
   },
   {
    "id": "enec",
    "company": "ENEC",
    "careers_page": "https://careers.enec.ae/search/",
-   "checked_at": "2026-12-09T00:30:17Z",
+   "checked_at": "2026-12-09T14:06:18Z",
    "ok": true,
-   "last_ok_at": "2026-12-09T00:30:17Z",
+   "last_ok_at": "2026-12-09T14:06:18Z",
    "it_jobs": 4,
    "listed": 55,
    "in_location": 55,
@@ -315,6 +312,75 @@
   }
  ],
  "jobs": [
+  {
+   "id": "eand:11479",
+   "source": "eand",
+   "company": "e& (Etisalat)",
+   "via": "",
+   "title": "Engineer/National Business Network Development",
+   "field": "Networking & Telecom",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Sharjah, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "",
+   "posted_date": "2026-12-09",
+   "summary": "Responsible for planning and optimizing Business Network capacity and architecture to meet KPIs and enhance customer experience, ensuring projects comply with engineering and financial standards, coordinating with internal teams and vendors, implementing short- and long-term network development projects, and preparing yearly CWP proposals, audits, and financial controls.",
+   "url": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11479",
+   "first_seen": "2026-12-09T14:06:18Z",
+   "description": "- Perform network capacity & architecture activities to ensure KPIs enhance customer experience and mitigate Business network failures.\n- Perform all projects with consistency, reliability, efficiency and financially in compliance with the engineering standards, objectives, priorities, guidelines and procedures.\n- Coordinates with design, operations, vendors and internal technical teams toward achieving optimal services and equipment utilization\n- Performs the implementation of short and long-term projects for development of respective Business Network equipment, systems and services.\n- Preparation of yearly CWP proposals, network auditing and financial control.\n\nResponsibilities\n1. Participates in preparing CWP, Manpower, Admin and operating budget for the Business Network\n\n2. Works closely with departments peers of Operations & Maintenance, projects, design, Marketing, Carrier & Wholesale and other related sections to introduce latest network needs and ensure fast time to market for new services\n\n3. Keeps abreast of latest developments in the telecommunication industry with respect to the assigned area and assign plans to team heads for implementation in order to maintain network as per the latest standards and new requirements.\n\n4. Study and analyze Business network capacity expansion requirement and need for expansion to meet high demand in bandwidth locally.\n\n5. Performs Planning activities such as Planning, Forecast, Budget, procurements, Inventory, Contracts management, etc..., for Business Network inside UAE.\n\n6. Performs Infrastructure expansion & optimization activities such as new services introduction, HW release, cards & nodes installation, commissioning, Integration, etc..., for Business Network inside UAE.\n\n7. Perform Business network capacity expansion requirement and need for expansion to meet high demand in bandwidth locally\n\n8. Participates in handling special requirements such as Marketing and Carrier & Wholesale requirements for Business Network inside UAE.\n\n9. Assists in technical/ operational reports for superiors as required.\n\n10. Performs any other related duties, as required.\n\nQualifications\nFormal Education Required: Bachelor’s Degree in Engineering / Telecommunications/ Electrical Engineering or equivalent.\n\nMandatory: Fundamentals of IP and Transport Technology, Project Management, CCNA.\n\nPreferred: PMP"
+  },
+  {
+   "id": "ifs:744000166206298",
+   "source": "ifs",
+   "company": "IFS",
+   "via": "",
+   "title": "ServiceNow Platform Engineer",
+   "field": "ERP & Business Apps",
+   "country_code": "LK",
+   "country": "Sri Lanka",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "locations": [
+    "Colombo, Western Province, Sri Lanka"
+   ],
+   "workplace_type": "",
+   "category": "Information Technology",
+   "posted_date": "2026-12-09",
+   "summary": "",
+   "url": "https://jobs.smartrecruiters.com/IFS1/744000166206298-servicenow-platform-engineer",
+   "first_seen": "2026-12-09T14:06:18Z",
+   "description": "Job Description\nAs our ServiceNow Platform Engineer, you be part of our Solution Centre of Excellence team where we strongly believe that working hard and having fun are two compatible elements.\n\nWe are looking for a proactive and experienced ServiceNow Platform Engineer to join our team and play a key role in supporting our ServiceNow instance. You will act as a trusted advisor to stakeholders, bringing support expertise to the team.\n\nKey Responsibilities:\n\nTroubleshooting and issue resolution \n\nResponsible for diagnosing and fixing issues identified with our ServiceNow instance to minimise disruptions and keep systems fully operational. \n\nEffective case management\n\nEscalate unresolved or complex incidents to L3 support when the issue requires code or configuration changes.  \n\nSystem maintenance \n\nPerform routine maintenance tasks to prevent issues before they arise. \n\nDocumentation and reporting \n\nDocumentation is vital — keeping detailed records of technical issues, solutions provided and system updates helps technical support specialists maintain consistent support and communication with other technical teams. \n\nDevelopment & Configuration\n\nProvide support to the development to help to implement configuration and minor development changes\n\nUser support and training \n\nAssisting users with understanding and using technology effectively is a major focus, including providing training on new systems and software.\n\nQualifications\nRequirements\n\n• 4+ years of experience working with ServiceNow CSM and ITSM.\n\n• Strong understanding of customer service workflows and ServiceNow capabilities.\n\n• Awareness of ServiceNow ITOM and its integration points.\n\n• Proven ability to manage multiple tasks and stakeholders in a fast-paced environment.\n\n• Excellent interpersonal, communication, and documentation skills.\n\n• Strong team player with experience working in global delivery models.\n\nQualifications:\n\n• ServiceNow Certified System Administrator (CSA)\n\n• ITIL Foundation certification.\n\n• Experience with Agile methodologies (Scrum, Kanban).\n\n• Degree in Computer Science, Information Systems, or equivalent experience.\n\n• Proven experience working with enterprise-scale applications.\n\nAdditional Information\nWe embrace flexibility and hybrid work opportunities to support diverse needs and lifestyles, while also valuing inclusive workplace experiences. By fostering a sense of community, we drive innovation, strengthen connections, and nurture belonging. Our commitment ensures you can work in a way that suits you best, while also engaging with colleagues to share ideas and build meaningful relationships."
+  },
+  {
+   "id": "altayer:5103",
+   "source": "altayer",
+   "company": "Al Tayer Group",
+   "via": "",
+   "title": "Senior Vehicle Tester, Land Rover - Abu Dhabi",
+   "field": "QA & Testing",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "On-site",
+   "category": "",
+   "posted_date": "2026-12-09",
+   "summary": "",
+   "url": "https://hchx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5103",
+   "first_seen": "2026-12-09T14:06:18Z",
+   "description": "To check quality of repair and road worthiness of the vehicle before handing over to the customer\n\nResponsibilities\nFunctional Roles and Responsibilities\n\n• To work extra hours, in case the job needs to be completed to ensure customer satisfaction as per Team Leaders requirement.\n• Ensure removed/ replaced old parts are securely kept inside the boot without staining the interior.\n• Ensure used batteries are not kept inside the vehicle.\n• Adhere to health, safety and environment regulations of the company.\n• Follow speed limits wherever applicable.\n• Ensure all complaints in the repair order are complete as per manufacturer’s standard. If not, report to Technician/ Team leader about the same and do not signoff.\n• Check road worthiness of the vehicle by testing on road and visual inspection on ramp and certify the vehicle is fit for delivery to the customer.\n• Ensure vehicles are parked in the appropriate place after road test and inspection.\n• Upgrade knowledge by regularly doing web based courses and by attending class room trainings.\n• Keep all personal tools safe. Any breakages or accidents must be reported to the Team Leader / Supervisor immediately.\n• Any unused parts must be returned or stored properly as per company procedure. Used parts must be disposed in an environment friendly manner.\n\nQualification & Experience\n\n• Industrial Technical Institute ITI ( 2 years vocational course) - Certified Auto Technician Course\n• 3 to 4 years' experience as a technician (if diploma holder) and a valid UAE driving license.\n• 5 to 7 years' experience as a technician if ITI holder\n• Additional technical skills, if any, are an additional advantage\n\nQualifications\n."
+  },
   {
    "id": "eand:11134",
    "source": "eand",
@@ -1416,29 +1482,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nWe are looking for a Senior AI Engineer to join our AI/Computer Vision team and work on the development of next-generation AI solutions for real-time, embedded and autonomous systems.\n\nThis is a hands-on engineering role for an experienced professional who combines strong software engineering and C++ expertise with AI/ML and Computer Vision. You will work on challenging applications across computer vision, video analytics, sensor fusion, navigation and autonomous systems, with the opportunity to contribute to advanced aerospace and defence programmes.\n\nRESPONSIBILITIES\n\r\n\n• Design, develop and integrate AI/ML and Computer Vision solutions for real-time and edge platforms.\n\n• Develop algorithms for object detection, tracking, recognition and classification.\n\n• Work on video analytics, sensor fusion, navigation and autonomous systems.\n\n• Develop production-quality software using C++ and Python.\n\n• Deploy and optimize AI models on GPU and edge computing platforms.\n\n• Integrate AI solutions with embedded systems, sensors and hardware/software interfaces.\n\n• Perform software design, development, integration, testing, verification and debugging.\n\n• Collaborate with multidisciplinary teams across AI, software, embedded, systems, hardware and testing.\n\n• Contribute to system architecture, technical decisions and major programme milestones.\n\n• Work in accordance with established V-model, quality and safety-critical development processes.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Machine Learning, Software Engineering or a related field.\n\n• 8–10+ years of relevant hands-on engineering experience.\n\n• Strong programming skills in C++ and Python.\n\n• Strong experience in AI/ML and Computer Vision.\n\n• Experience with deep-learning frameworks such as PyTorch or TensorFlow.\n\n• Hands-on experience with embedded and/or real-time systems.\n\n• Strong Linux, Git and Docker experience.\n\n• Experience taking AI/ML solutions from development through integration and production deployment.\n\n• Strong software development, debugging and system integration experience.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Experience with NVIDIA Jetson and GPU optimization.\n\n• Experience with ROS2.\n\n• Strong knowledge of sensor fusion, autonomous navigation/guidance or reinforcement learning.\n\n• Experience in aerospace, defence, UAV/UGV, robotics or autonomous systems.\n\n• Real-time Linux and embedded AI experience.\n\n• Knowledge of DO-178B, ARP4754 or other safety-critical development standards.\n\n• Experience with communication protocols and hardware/software interfaces.\n\n• Strong system design, software architecture and technical leadership experience.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
   },
   {
-   "id": "ifs:744000163669690",
-   "source": "ifs",
-   "company": "IFS",
-   "via": "",
-   "title": "Intern Data Engineering",
-   "field": "Data & AI",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Colombo, Western Province, Sri Lanka"
-   ],
-   "workplace_type": "",
-   "category": "Information Technology",
-   "posted_date": "2026-11-25",
-   "summary": "",
-   "url": "https://jobs.smartrecruiters.com/ifs1/744000163669690",
-   "first_seen": "2026-11-25T22:53:27Z",
-   "description": "Job Description\nAre you passionate about data and eager to gain hands-on experience in data engineering? Join IFS as a Data Engineering Intern and work with cutting-edge Azure technologies like Power BI, Microsoft Fabric, Azure Synapse, and Azure Data Lake.\n\nKey Responsibilities:\n\n• Data Pipeline Development: Assist in creating and maintaining ETL data pipelines from diverse sources into our data lake.\n• Data Quality Assurance: Collaborate on data validation and quality checks to ensure accurate and reliable data.\n• Database Management: Work with relational databases, optimizing data storage and retrieval.\n• Technology Exploration: Learn and apply new data engineering tools and frameworks.\n• Documentation: Create and update pipeline and workflow documentation.\n• Collaboration: Work with cross-functional teams to understand data requirements.\n• Performance Optimization: Optimize data pipelines for efficiency and scalability.\n• Data Security: Apply data security best practices and privacy regulations.\n\nQualifications\n• Enrolled in a Computer Science, Data Science, or related program.\n• Basic understanding of data engineering, ETL, and relational databases.\n• Familiarity with SQL & Power BI (DAX and M-Query)\n• Strong problem-solving skills.\n• Eagerness to learn and adapt.\n• Excellent communication and teamwork.\n• Attention to detail and commitment to data quality.\n\nWhat the Role Offers\n\n• Hands-on experience with Microsoft Fabric, Azure Synapse, and more.\n• Mentorship from experienced data professionals.\n• Exposure to cutting-edge data technologies.\n• A collaborative and inclusive work environment.\n• Networking opportunities.\n• Competitive compensation and potential for full-time employment.\n\nAdditional Information\nWe embrace flexibility and hybrid work opportunities to support diverse needs and lifestyles, while also valuing inclusive workplace experiences. By fostering a sense of community, we drive innovation, strengthen connections, and nurture belonging. Our commitment ensures you can work in a way that suits you best, while also engaging with colleagues to share ideas and build meaningful relationships."
-  },
-  {
    "id": "syscolabs:R267477",
    "source": "syscolabs",
    "company": "Sysco LABS",
@@ -1759,27 +1802,6 @@
    "description": "Job Description\nAbout the Client: Centric\n\nCentric Global is a growing technology company with offices in Kenya, Dubai, and Sri Lanka, specializing in ICT, enterprise applications, and digital transformation solutions.\n\nAs an IFS partner, Centric Global delivers IFS ERP solutions and supports organizations across various industries with implementation, consulting, optimization, and technology services. The company also partners with global technology providers including Microsoft, AWS, SUSE, Kaspersky, and Red Hat.\n\nWith a focus on innovation, regional growth, and customer success, Centric Global brings together talented technology professionals to deliver scalable solutions and create meaningful impact for clients across the region.\n\nJoin Centric Global and be part of a growing team delivering technology solutions that help businesses operate smarter and grow sustainably.\n\nAbout the role:\n\nWe are hiring a Senior / Lead IFS Projects Consultant to lead the implementation and support of project management and project accounting processes in IFS Cloud.\n\nYou will own the Projects workstream end-to-end from solution design and configuration to Go-Live, hypercare, and continuous improvement.\n\nKey Responsibilities:\n\n• Lead Projects Fit-to-Standard workshops and solution design\n• Configure modules:\n\no Project Planning & Structure (WBS)\n\no Project Budgeting & Forecasting\n\no Resource Planning\n\no Project Costing & Revenue Recognition\n\no Time & Expense Management\n\n• Align project accounting with Finance (GL, costing, revenue)\n• Support project data migration and validation\n• Drive Project-to-Cash lifecycle optimization\n• Support integrations (Finance, Procurement, HR/Resource Management)\n• Lead SIT, UAT, and Go-Live activities\n• Provide L2/L3 support and continuous improvement post Go-Live\n• Engage stakeholders across PMO, Finance, and Operations\n\nQualifications\nRequired Skills & Experience:\n\n• Bachelor’s degree in a related field\n• 7+ years ERP Projects / Project Accounting consulting experience\n• Proven delivery in IFS Applications or IFS Cloud\n• Strong understanding of:\n\no Project lifecycle (initiation → execution → closure)\n\no Project costing, billing, and revenue recognition\n\n• Experience in data migration, UAT, and Go-Live support\n• Strong stakeholder management and workshop facilitation skills\n• Relevant IFS certifications preferred\n• The role involves travel to customer sites to support client engagements, project delivery, stakeholder meetings, and other business requirements. Candidates must be willing and able to travel internationally as required by the role.\n\nAdditional Information\nWe champion flexibility and hybrid work options to support varying lifestyles and personal needs. At the same time, we value the power of in-person collaboration to build community, spark innovation, and strengthen connections. Our approach ensures you can work in ways that suit you best while still engaging with colleagues to share ideas and grow together. #LI-Hybrid #LI-DNP"
   },
   {
-   "id": "edge:733667122",
-   "source": "edge",
-   "company": "EDGE · FADA",
-   "via": "",
-   "title": "Senior Devops Engineer",
-   "field": "DevOps & Cloud",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [],
-   "workplace_type": "",
-   "category": "FADA",
-   "posted_date": "2026-11-23",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/ARE-Senior-Devops-Engineer/733667122/",
-   "first_seen": "2026-11-23T10:09:44Z",
-   "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nFADA is seeking a highly skilled, forward-thinking DevOps Engineer (Cloud, AI Infrastructure, Telemetry & Geospatial Systems) to architect, automate, and optimize mission-critical infrastructure powering advanced geospatial intelligence (GEOINT), Intelligence, Surveillance, and Reconnaissance (ISR), and Earth Observation (EO) platforms.\n\nThis role plays a pivotal part in delivering secure, scalable, and resilient multi-cloud and hybrid environments across Azure and AWS for high-throughput imagery ingestion, raster/SAR/optical processing, AI/ML pipelines, and mission analytics. In alignment with industry standards, the role integrates AI-assisted operations and autonomous DevOps/SRE agents, InfluxDB time-series telemetry, and end-to-end observability to accelerate mission capability delivery while maintaining strict security, reliability, and governance.\n\nRESPONSIBILITIES\n\r\n\n• Multi-Cloud & Hybrid Architecture (Azure & AWS): Architect, deploy, and govern cloud-native and hybrid infrastructure across Azure and AWS for mission-critical GEOINT and imagery workflows—covering compute, object/block storage, networking, IAM/Entra ID, landing zones, and secure on-premise or air-gapped connectivity.\n\n• AI Infrastructure & DevOps/SRE Agents: Deploy, govern, and integrate AI tooling and autonomous/semi-autonomous DevOps and SRE agents (such as incident investigation, IaC/PR review, drift/compliance checking, and deployment risk workflows) with strict human-in-the-loop approvals, least-privilege guardrails, and full auditability.\n\n• Infrastructure as Code (IaC) & DevOps: Implement and maintain modular IaC (Terraform, Bicep, Ansible) and GitOps workflows (ArgoCD or Flux) to automate provisioning of geospatial data pipelines, GPU compute clusters, AI inference/training environments, and distributed mission services.\n\n• Time-Series & Telemetry Engineering (InfluxDB & OTel): Design, scale, and maintain high-throughput telemetry and time-series pipelines using InfluxDB (and collectors such as Telegraf and OpenTelemetry) to capture infrastructure metrics, pipeline throughput, sensor/ground/platform telemetry, and real-time operational events.\n\n• End-to-End Observability & AIOps: Build and optimize observability stacks (OpenTelemetry, Prometheus, Grafana, InfluxDB, ELK/Loki, Azure Monitor, AWS CloudWatch) combining metrics, logs, traces, and anomaly detection to ensure proactive reliability across GEOINT workloads and mission platforms.\n\n• CI/CD & Python Automation: Architect resilient CI/CD pipelines (Azure DevOps, GitHub Actions, GitLab CI) and build Python-based automation tools, CLI utilities, and API integrations for data ingestion, STAC/metadata workflows, telemetry automation, and automated verification.\n\n• Container & GPU Orchestration: Deploy and manage containerized workloads on Docker and Kubernetes (AKS and EKS), including GPU-accelerated node pools for computer vision/AI models, raster processing, and geospatial web services.\n\n• Performance & Scalability for EO/SAR Workloads: Tune storage, networking, caching, and distributed compute to handle bursty EO/SAR ingestion, large raster/COG datasets, and real-time analytics under strict SLAs.\n\n• Zero Trust Security & Mission Governance: Enforce Zero Trust architecture, network segmentation (VNet/VPC, firewalls, VPN/ExpressRoute/Direct Connect, service mesh), encryption at rest and in transit, secrets management, and compliance controls suited to sensitive defense and space/geospatial environments.\n\n• Incident Response, FinOps & Documentation: Lead root-cause analysis and incident response across dev, test, and operational environments; drive cloud/GPU FinOps optimization; and maintain architecture decision records (ADRs), playbooks, and operational runbooks.\n\n• Cross-Functional Collaboration: Partner closely with GEOINT engineers, AI/ML scientists, data engineers, and security teams to align infrastructure performance, telemetry, and automation with mission needs.\n\nBASIC QUALIFICATIONS\n\r\n\n• Education: Bachelor’s or Master’s degree in Computer Science, Cloud/Systems Engineering, GIS/Geospatial Technology, or a related technical field.\n\n• Experience: 8–10+ years of hands-on experience in DevOps, Platform Engineering, SRE, or Cloud Infrastructure roles.\n\n• Cloud Expertise (Azure & AWS): Deep practical experience with both Azure and AWS, including multi-account/multi-subscription landing zones, IAM/RBAC, networking, storage, and managed Kubernetes (AKS and EKS).\n\n• AI & DevOps Agents: Practical experience integrating AI/LLM-powered developer and operations agents, agentic tool/MCP workflows, or AIOps into CI/CD, IaC validation, or incident triage—including security, sandboxing, and governance controls.\n\n• Telemetry & InfluxDB: Hands-on experience with InfluxDB (time-series schema design, retention/downsampling policies, ingestion pipelines) alongside OpenTelemetry and industry-standard metrics, logs, and tracing stacks.\n\n• IaC & Automation: Strong proficiency in Python for operational tooling and APIs, paired with proven experience in Terraform (preferred), Bicep, or Ansible and Git-based workflows.\n\n• Containers & Orchestration: Solid mastery of Kubernetes architecture, workload autoscaling, ingress/egress, and GPU scheduling.\n\n• Geospatial Foundations: Hands-on experience supporting geospatial or imagery workflows (e.g., PostGIS, GeoTIFF/COG, WMTS/vector tiles, STAC catalogs, or raster processing pipelines).\n\n• Networking & Security: Strong command of DNS, routing, VPNs, load balancers, firewalls, Zero Trust principles, and enterprise security/compliance frameworks.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Experience building InfluxDB pipelines for high-frequency telemetry, hardware/satellite/ground-station metrics, or real-time operational analytics.\n\n• Experience deploying and governing AI agents (e.g., automated PR/IaC reviewers, SRE investigation agents, policy/compliance agents) with deterministic guardrails and audit trails.\n\n• Hands-on experience with Azure ML / AWS SageMaker, GPU clusters, and air-gapped, sovereign, or hybrid/on-premise deployments.\n\n• Experience integrating DevOps pipelines with EO/SAR processing engines, orthorectification/tiling/mosaicking workflows, or cloud EO platforms (e.g., SentinelHub, Google Earth Engine, OpenEO).\n\n• Experience with GitOps (ArgoCD or Flux), service mesh (e.g., Istio/Linkerd), and OpenTelemetry instrumentation across microservices and batch jobs.\n\n• Advanced Python for parallel geospatial/raster processing, metadata extraction, and automated infrastructure testing.\n\n• Background in defense, aerospace/space systems, ISR ecosystems, or high-assurance operational enclaves.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
-  },
-  {
    "id": "edge:733667722",
    "source": "edge",
    "company": "EDGE · AL TAIF",
@@ -1801,6 +1823,27 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-System-Engineer-I-Abu/733667722/",
    "first_seen": "2026-11-23T10:09:44Z",
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nThe System Engineer I is responsible for the administration, maintenance, monitoring, and technical support of the organization’s IT infrastructure, including Windows Server systems, networking, virtualization, storage solutions, and hybrid environments. The role focuses on ensuring system availability, reliability, performance, and security through regular maintenance, troubleshooting, and system upgrades. Additionally, the engineer supports backup and disaster recovery operations, infrastructure projects, and compliance with IT policies and best practices.\n\nRESPONSIBILITIES\n\r\n\n• Install, configure, maintain, and troubleshoot Microsoft Windows Server systems.\n\n• Administer Active Directory, Group Policy, DNS, DHCP, user accounts, and access permissions.\n\n• Support Microsoft Exchange Server, Microsoft 365, and related email services.\n\n• Manage and monitor virtualization environments, including VMware and Hyper-V.\n\n• Support networking services and protocols, including TCP/IP, DNS, DHCP, VPN, and VLAN.\n\n• Maintain storage systems, including SAN/NAS, file servers, and backup solutions.\n\n• Monitor system performance, perform backups, and support disaster recovery procedures.\n\n• Perform system upgrades, security patching, and software deployment using SCCM, WSUS, or equivalent tools.\n\n• Support on-premises and hybrid environments, including Microsoft Azure and Entra ID.\n\n• Assist in data center operations, including server hardware, racks, and network infrastructure.\n\n• Troubleshoot technical issues and coordinate with vendors when required.\n\n• Maintain technical documentation and ensure compliance with IT security policies and procedures.\n\n• Support other employees of the IT section in fulfilling their roles and provide technical assistance.\n\n• Ensure compliance with all safety, housekeeping, and environmental directives.\n\n• Perform other duties as directed by the Manager, IT and Digitalization.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor’s degree in Computer Science, Computer Engineering, Information Technology, or a related field.\n\n• Minimum of 3–5 years of experience in Windows Server administration, IT infrastructure, networking, virtualization, and system support.\n\n• Strong knowledge of Windows Server administration, Active Directory, and Group Policy.\n\n• Good understanding of networking protocols: TCP/IP, DNS, DHCP, VPN, and VLAN.\n\n• Experience with Microsoft Exchange Server and Microsoft 365.\n\n• Working knowledge of virtualization technologies (VMware, Hyper-V).\n\n• Familiarity with storage systems (SAN, NAS) and backup solutions.\n\n• Knowledge of SCCM, WSUS, system monitoring, and troubleshooting tools.\n\n• Basic understanding of data center operations and server hardware.\n\n• Familiarity with disaster recovery and hybrid infrastructure environments.\n\n• Basic knowledge of Microsoft Azure, Entra ID, and PowerShell.\n\n• MCSE (Microsoft Certified Systems Engineer).\n\n• Additional certifications such as VMware, Azure, or CCNA are a plus.\n\n• Strong problem-solving and analytical skills.\n\n• Ability to work effectively in a team and manage priorities.\n\n• Good communication and technical documentation skills.\n\n• Commitment to safety, housekeeping, and environmental directives.\n\nPREFERRED QUALIFICATIONS\n\r\n\nClick to add description here. To maintain a consistent format and candidate experience, text formatting is strictly prohibited. When pasting content, always use Remove Formatting before inserting the text"
+  },
+  {
+   "id": "edge:733667122",
+   "source": "edge",
+   "company": "EDGE · FADA",
+   "via": "",
+   "title": "Senior Devops Engineer",
+   "field": "DevOps & Cloud",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [],
+   "workplace_type": "",
+   "category": "FADA",
+   "posted_date": "2026-11-23",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/ARE-Senior-Devops-Engineer/733667122/",
+   "first_seen": "2026-11-23T10:09:44Z",
+   "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nFADA is seeking a highly skilled, forward-thinking DevOps Engineer (Cloud, AI Infrastructure, Telemetry & Geospatial Systems) to architect, automate, and optimize mission-critical infrastructure powering advanced geospatial intelligence (GEOINT), Intelligence, Surveillance, and Reconnaissance (ISR), and Earth Observation (EO) platforms.\n\nThis role plays a pivotal part in delivering secure, scalable, and resilient multi-cloud and hybrid environments across Azure and AWS for high-throughput imagery ingestion, raster/SAR/optical processing, AI/ML pipelines, and mission analytics. In alignment with industry standards, the role integrates AI-assisted operations and autonomous DevOps/SRE agents, InfluxDB time-series telemetry, and end-to-end observability to accelerate mission capability delivery while maintaining strict security, reliability, and governance.\n\nRESPONSIBILITIES\n\r\n\n• Multi-Cloud & Hybrid Architecture (Azure & AWS): Architect, deploy, and govern cloud-native and hybrid infrastructure across Azure and AWS for mission-critical GEOINT and imagery workflows—covering compute, object/block storage, networking, IAM/Entra ID, landing zones, and secure on-premise or air-gapped connectivity.\n\n• AI Infrastructure & DevOps/SRE Agents: Deploy, govern, and integrate AI tooling and autonomous/semi-autonomous DevOps and SRE agents (such as incident investigation, IaC/PR review, drift/compliance checking, and deployment risk workflows) with strict human-in-the-loop approvals, least-privilege guardrails, and full auditability.\n\n• Infrastructure as Code (IaC) & DevOps: Implement and maintain modular IaC (Terraform, Bicep, Ansible) and GitOps workflows (ArgoCD or Flux) to automate provisioning of geospatial data pipelines, GPU compute clusters, AI inference/training environments, and distributed mission services.\n\n• Time-Series & Telemetry Engineering (InfluxDB & OTel): Design, scale, and maintain high-throughput telemetry and time-series pipelines using InfluxDB (and collectors such as Telegraf and OpenTelemetry) to capture infrastructure metrics, pipeline throughput, sensor/ground/platform telemetry, and real-time operational events.\n\n• End-to-End Observability & AIOps: Build and optimize observability stacks (OpenTelemetry, Prometheus, Grafana, InfluxDB, ELK/Loki, Azure Monitor, AWS CloudWatch) combining metrics, logs, traces, and anomaly detection to ensure proactive reliability across GEOINT workloads and mission platforms.\n\n• CI/CD & Python Automation: Architect resilient CI/CD pipelines (Azure DevOps, GitHub Actions, GitLab CI) and build Python-based automation tools, CLI utilities, and API integrations for data ingestion, STAC/metadata workflows, telemetry automation, and automated verification.\n\n• Container & GPU Orchestration: Deploy and manage containerized workloads on Docker and Kubernetes (AKS and EKS), including GPU-accelerated node pools for computer vision/AI models, raster processing, and geospatial web services.\n\n• Performance & Scalability for EO/SAR Workloads: Tune storage, networking, caching, and distributed compute to handle bursty EO/SAR ingestion, large raster/COG datasets, and real-time analytics under strict SLAs.\n\n• Zero Trust Security & Mission Governance: Enforce Zero Trust architecture, network segmentation (VNet/VPC, firewalls, VPN/ExpressRoute/Direct Connect, service mesh), encryption at rest and in transit, secrets management, and compliance controls suited to sensitive defense and space/geospatial environments.\n\n• Incident Response, FinOps & Documentation: Lead root-cause analysis and incident response across dev, test, and operational environments; drive cloud/GPU FinOps optimization; and maintain architecture decision records (ADRs), playbooks, and operational runbooks.\n\n• Cross-Functional Collaboration: Partner closely with GEOINT engineers, AI/ML scientists, data engineers, and security teams to align infrastructure performance, telemetry, and automation with mission needs.\n\nBASIC QUALIFICATIONS\n\r\n\n• Education: Bachelor’s or Master’s degree in Computer Science, Cloud/Systems Engineering, GIS/Geospatial Technology, or a related technical field.\n\n• Experience: 8–10+ years of hands-on experience in DevOps, Platform Engineering, SRE, or Cloud Infrastructure roles.\n\n• Cloud Expertise (Azure & AWS): Deep practical experience with both Azure and AWS, including multi-account/multi-subscription landing zones, IAM/RBAC, networking, storage, and managed Kubernetes (AKS and EKS).\n\n• AI & DevOps Agents: Practical experience integrating AI/LLM-powered developer and operations agents, agentic tool/MCP workflows, or AIOps into CI/CD, IaC validation, or incident triage—including security, sandboxing, and governance controls.\n\n• Telemetry & InfluxDB: Hands-on experience with InfluxDB (time-series schema design, retention/downsampling policies, ingestion pipelines) alongside OpenTelemetry and industry-standard metrics, logs, and tracing stacks.\n\n• IaC & Automation: Strong proficiency in Python for operational tooling and APIs, paired with proven experience in Terraform (preferred), Bicep, or Ansible and Git-based workflows.\n\n• Containers & Orchestration: Solid mastery of Kubernetes architecture, workload autoscaling, ingress/egress, and GPU scheduling.\n\n• Geospatial Foundations: Hands-on experience supporting geospatial or imagery workflows (e.g., PostGIS, GeoTIFF/COG, WMTS/vector tiles, STAC catalogs, or raster processing pipelines).\n\n• Networking & Security: Strong command of DNS, routing, VPNs, load balancers, firewalls, Zero Trust principles, and enterprise security/compliance frameworks.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Experience building InfluxDB pipelines for high-frequency telemetry, hardware/satellite/ground-station metrics, or real-time operational analytics.\n\n• Experience deploying and governing AI agents (e.g., automated PR/IaC reviewers, SRE investigation agents, policy/compliance agents) with deterministic guardrails and audit trails.\n\n• Hands-on experience with Azure ML / AWS SageMaker, GPU clusters, and air-gapped, sovereign, or hybrid/on-premise deployments.\n\n• Experience integrating DevOps pipelines with EO/SAR processing engines, orthorectification/tiling/mosaicking workflows, or cloud EO platforms (e.g., SentinelHub, Google Earth Engine, OpenEO).\n\n• Experience with GitOps (ArgoCD or Flux), service mesh (e.g., Istio/Linkerd), and OpenTelemetry instrumentation across microservices and batch jobs.\n\n• Advanced Python for parallel geospatial/raster processing, metadata extraction, and automated infrastructure testing.\n\n• Background in defense, aerospace/space systems, ISR ecosystems, or high-assurance operational enclaves.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
   },
   {
    "id": "salt:716117",
@@ -1984,7 +2027,7 @@
    "summary": "Do you want to be part of a team of builders and innovators, directly responsible for the expansion and upgrade of Amazon network across AMET (Africa, Middle East and Turkey) region? Keep reading.This",
    "url": "https://www.amazon.jobs/en/jobs/10610863/engineering-project-manager-meatr-operations-engineering",
    "first_seen": "2026-11-21T09:05:02Z",
-   "description": "Do you want to be part of a team of builders and innovators, directly responsible for the expansion and upgrade of Amazon network across AMET (Africa, Middle East and Turkey) region? Keep reading.\n\nThis Engineering Project Management role is dedicated to develop warehouse innovation and automation solutions. The individual will lead end-to-end automation program delivery, from feasibility assessment and business case development through commissioning and operational handover. The role will support multiple business segments across Amazon supply chain: Fulfillment, Sort Centers (FC/SC), Delivery Stations (DS), Sub-Same-Day (SSD) and Quick Commerce (QC).\n\nThe role requires high level of Ownership, Invent & Simplify, Deliver Results and Frugality to drive impactful results. Functionally, the role requires a deep expertise of fulfillment operations, automation, technologies, and AI.\n\nKey responsibilities:\n\n- Proactively scout new technologies and industry trends, participating in major industry exhibitions worldwide and evaluating their potential applicability to Amazon.\n\n- Evaluate technical feasibility and vendor capability for automation opportunities across all types of Amazon sites.\n\n- Develop ROI models, payback analyses, and capital investment plans to support automation business cases.\n\n- Create, submit, and track CAPEX requests to ensure all projects are delivered within budget and at the best overall value.\n\n- Partner with Software, IT, Safety, Operations, Maintenance, Procurement, Change Management, and Finance teams to ensure seamless integration of automation and innovative solutions into existing warehouse operations.\n\n- Lead pilots of selected technologies in operationally live environments and analyze the actual benefits achieved.\n\n- Coordinate the regional deployment of successful technologies and innovations across 10+ sites.\n\n- Communicate project status, risks, and outcomes to senior leadership, driving escalations on potential risks and delays across multiple teams.\n\n- Drive continuous improvement initiatives to enhance system reliability, throughput, safety, and cost efficiency.\n\n- Synchronize international innovation efforts, primarily across the MEATR, LATAM, and IN teams. Support the development of Amazon's low-cost automation and frugal innovation initiatives.\n\n- Become the Subject Matter Expert for a specific piece of technology or equipment used at Amazon, advising Engineering teams internationally.\n\nThe role will be based in Dubai, with expected travel within the MEATR region and beyond up to 50% per year.\n\nBasic qualifications\n- 5+ years of industrial engineer, operations engineer, manufacturing engineer, or project engineer in a manufacturing environment experience\n\n- Bachelor's degree\n\n- Experience in English-language communication skills, both written and verbal\n\nPreferred qualifications\n- Knowledge of AutoCAD, VBA, and SQL at the intermediate level\n\n- Experience working with and managing third party vendors\n\n- Experience with Six Sigma, lean manufacturing\n\n- Experience leading cross-functional teams across engineering, operations, and field execution through launch readiness and go-live phases\n\n- Ability to speak English is a must. Other languages such as French, German, Polish, Arabic, Portuguese, Turkish, Zulu, Chinese (Mandarin) are considered preferred qualifications.\n\n- Experience in managing cool chains, refrigeration equipment and installations, temperature-controlled environments are considered a strong plus.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+   "description": "Do you want to be part of a team of builders and innovators, directly responsible for the expansion and upgrade of Amazon network across AMET (Africa, Middle East and Turkey) region? Keep reading.\n\nThis Engineering Project Management role is dedicated to develop warehouse innovation and automation solutions. The individual will lead end-to-end automation program delivery, from feasibility assessment and business case development through commissioning and operational handover. The role will support multiple business segments across Amazon supply chain: Fulfillment, Sort Centers (FC/SC), Delivery Stations (DS), Sub-Same-Day (SSD) and Quick Commerce (QC).\n\nThe role requires high level of Ownership, Invent & Simplify, Deliver Results and Frugality to drive impactful results. Functionally, the role requires a deep expertise of fulfillment operations, automation, technologies, and AI.\n\nKey responsibilities:\n\n- Proactively scout new technologies and industry trends, participating in major industry exhibitions worldwide and evaluating their potential applicability to Amazon.\n\n- Evaluate technical feasibility and vendor capability for automation opportunities across all types of Amazon sites.\n\n- Develop ROI models, payback analyses, and capital investment plans to support automation business cases.\n\n- Create, submit, and track CAPEX requests to ensure all projects are delivered within budget and at the best overall value.\n\n- Partner with Software, IT, Safety, Operations, Maintenance, Procurement, Change Management, and Finance teams to ensure seamless integration of automation and innovative solutions into existing warehouse operations.\n\n- Lead pilots of selected technologies in operationally live environments and analyze the actual benefits achieved.\n\n- Coordinate the regional deployment of successful technologies and innovations across 10+ sites.\n\n- Communicate project status, risks, and outcomes to senior leadership, driving escalations on potential risks and delays across multiple teams.\n\n- Drive continuous improvement initiatives to enhance system reliability, throughput, safety, and cost efficiency.\n\n- Synchronize international innovation efforts, primarily across the MEATR, LATAM, and IN teams. Support the development of Amazon's low-cost automation and frugal innovation initiatives.\n\n- Become the Subject Matter Expert for a specific piece of technology or equipment used at Amazon, advising Engineering teams internationally.\n\nThe role will be based in Dubai, with expected travel within the MEATR region and beyond up to 50% per year.\n\nBasic qualifications\n- 5+ years of industrial engineer, operations engineer, manufacturing engineer, or project engineer in a manufacturing environment experience\n\n- Bachelor's degree\n\n- Experience in English-language communication skills, both written and verbal\n\nPreferred qualifications\n- Knowledge of AutoCAD, VBA, and SQL at the intermediate level\n\n- Experience working with and managing third party vendors\n\n- Experience with Six Sigma, lean manufacturing\n\n- Experience leading cross-functional teams across engineering, operations, and field execution through launch readiness and go-live phases\n\n- Ability to speak English is a must. Other languages such as French, German, Polish, Arabic, Portuguese, Turkish, Zulu, Chinese (Mandarin) are considered preferred qualifications.\n\n- Experience in managing cool chains, refrigeration equipment and installations, temperature-controlled environments are considered a strong plus.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nnull"
   },
   {
    "id": "amazon:10607984",
@@ -2788,29 +2831,6 @@
    "description": "Job Description\nAt IFS Labs, we explore what is next for enterprise software and turn emerging technologies into working capabilities that shape future IFS products. Our focus spans applied AI, agentic systems, next-generation application architectures, data services, strategic technology direction, and technology partnerships.\n\nWe are looking for a Senior Lead / Principal Software Engineer with strong software engineering and architectural skills, combined with a product mindset and a passion for solving real-world problems through software and AI.\n\nThis is a hands-on technical leadership role focused on building software, validating emerging technologies, creating production-grade prototypes, and influencing future product and technology direction across IFS. The emphasis is on delivering working solutions that can move from investigation and prototype into real product capabilities.\n\nWe are particularly interested in candidates who embrace modern AI-driven engineering practices and agentic engineering approaches to accelerate research, architecture, software development, testing, and delivery. The successful candidate will be comfortable using AI as a force multiplier—leveraging agentic workflows to automate routine knowledge work, rapidly evaluate technologies, synthesise architectural insights, and significantly shorten the path from idea to working software while maintaining high standards of engineering quality.\n\nProjects typically run for 6–12 months and are delivered individually or in small teams. Work ranges from evaluating emerging technologies and architectural patterns to building capabilities that influence future IFS products, platforms, and technology strategy.\n\nA key part of the role involves creating compelling demonstrations, proof-of-concepts, and technical showcases for major IFS events, customer engagements, and strategic initiatives. This includes building innovative solutions, validating ideas with customers and partners, and communicating technical vision to diverse audiences.\n\nAs a Senior Lead / Principal Software Engineer in IFS Labs, you will identify, evaluate, and apply emerging technologies to real customer and industry challenges, transforming ideas into working capabilities that influence future IFS products, platforms, and technology strategy.\n\nKey Responsibilities\n\n• Identify, evaluate, and validate emerging technologies, architectural patterns, and industry trends relevant to IFS products and customers.\n• Design, build, and deliver prototypes, proof-of-concepts, and production-ready capabilities across software engineering, cloud, data, and AI domains.\n• Lead technical investigations and architectural studies, producing clear recommendations, reference implementations, and actionable next steps.\n• Drive complex technical initiatives from concept through implementation and product handover, applying agentic engineering and AI-assisted workflows to accelerate delivery.\n• Collaborate closely with Product Management, Industry teams, Engineering teams, Sales, Presales, customers, and partners to validate ideas, solve real business problems, and shape future IFS products and technology direction.\n• Contribute to technical strategy, architectural direction, and engineering practices across IFS.\n• Represent IFS in customer engagements, strategic demonstrations, major events, and partner collaborations.\n• Mentor engineers and champion engineering excellence, technical curiosity, and high-quality delivery.\n\nQualifications\nEssential\n\n• Bachelor's degree in Software Engineering, Computer Science, Information Technology, or a related field.\n• 8+ years of professional experience in software engineering and software architecture, demonstrated through successfully delivered products and platforms.\n• Deep expertise in one or more programming languages such as Python, Java, C#, Golang, or TypeScript.\n• Extensive experience designing, building, deploying, and operating enterprise-grade software, with strong architectural expertise across distributed, cloud-native, API-driven, and event-driven systems.\n• Proven track record of taking ideas from concept and prototype through to production-ready solutions that integrate with enterprise applications, business processes, and data platforms.\n• Demonstrated proficiency in AI-assisted research and software engineering, using tools such as GitHub Copilot, Cursor, Claude Code, and modern AI platforms to accelerate technology evaluation, architectural reasoning, and implementation.\n• Exceptional ability to rapidly learn and apply new technologies, combined with strong systems thinking, architectural judgement, and a bias towards experimentation and delivery.\n• Strong engineering judgement with a relentless focus on code quality, maintainability, security, operational reliability, and fitness for purpose.\n• Proven ability to lead complex technical initiatives, influence technical direction, and communicate effectively with technical and non-technical stakeholders.\n• Ability to connect technology decisions to customer outcomes, business value, and product strategy, combining innovative thinking with pragmatic execution.\n\nDesirable\n\n• Experience with applied AI, agentic systems, LLM-powered applications, or data-intensive platforms.\n• Experience applying agentic engineering practices and agentic workflows to accelerate research, architecture, implementation, testing, and documentation.\n• Experience with Spec-Driven Development (SDD) or comparable agent-driven engineering methodologies such as BMAD.\n• Hands-on experience with cloud platforms, preferably Azure, including CI/CD, containerization, observability, and infrastructure automation.\n• Strong full-stack engineering experience across modern backend technologies.\n• Experience working directly with customers, stakeholders, and domain experts to validate ideas and deliver business value.\n• Experience with enterprise or industrial domains such as ERP, Service Management, Asset Management, Manufacturing, Supply Chain, industrial IoT, robotics, autonomous systems, digital twins, or cyber-physical systems.\n• Knowledge of the IFS product portfolio and the industries it serves.\n\nAdditional Information\nWe embrace flexibility and hybrid work opportunities to support diverse needs and lifestyles, while also valuing inclusive workplace experiences. By fostering a sense of community, we drive innovation, strengthen connections, and nurture belonging. Our commitment ensures you can work in a way that suits you best, while also engaging with colleagues to share ideas and build meaningful relationships."
   },
   {
-   "id": "maf:22114",
-   "source": "maf",
-   "company": "Majid Al Futtaim",
-   "via": "",
-   "title": "Project Manager",
-   "field": "Product & Project",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai"
-   ],
-   "workplace_type": "Regular",
-   "category": "Other",
-   "posted_date": "2026-08-13",
-   "summary": "Become part of our team as a Project Manager, driving operational excellence by executing process standardisation projects and supporting business performance. You will facilitate process mapping, track project progress, and deliver data-driven insights. Ideal for candidates with project management experience and strong analytical skills.",
-   "url": "https://careers.majidalfuttaim.com/global/en/job/22114",
-   "first_seen": "2026-11-11T21:00:41Z",
-   "description": "JOB TITLE\nProject Manager | MAF Retail | Head Office UAE\n\nROLE SUMMARY\nProject Manager is responsible for business Excellence executes operational excellence projects within the Process Standardization workstream working under the direction of the Sr. Manager Cost leadership & CX / Operational Excellence. Responsible for hands-on project delivery: running diagnostics, facilitating process mapping sessions, tracking implementation progress, and maintaining stage-gate discipline across assigned workstreams.\n\nROLE PROFILE\n\n• Execute process diagnostic exercises, data gathering, root-cause analysis, and statistical problem formulation across assigned operational areas (stores, DC, eCommerce).\n• Build and maintain analytical models, operational dashboards, and exception reports to surface performance gaps, quantify improvement opportunities, and support evidence-based recommendations.\n• Facilitate process mapping workshops with frontline and functional teams, documenting current-state and future-state operating models.\n• Track and manage project plans, stage-gate milestones, action logs, and delivery timelines across active workstreams.\n• Support SOP drafting, validation, and readiness-for-handover documentation for functional teams.\n• Monitor implementation progress post-recommendation, track benefits realization, and flag deviations, risks, or blockers to the Senior Manager.\n• Prepare project status updates, data-driven performance reports, and milestone dashboards for internal and management review.\n• Data analysis & reporting: Able to extract, structure, and interpret operational data from ERP, WMS, or BI tools to support diagnostics and performance tracking.\n\nREQUIREMENTS\n\n• Bachelor’s degree in business, Industrial Engineering, Operations Management, Supply Chain, or related field; PMP or Lean Six Sigma Green Belt preferred.\n• 3–6 years in project management, process improvement, operations, or supply chain — preferably in retail or eCommerce.\n• Strong analytical and problem-solving skills: able to formulate operational problems from data, conduct root-cause diagnostics using statistical methods, and translate findings into actionable recommendations; proficiency in Excel, SQL.\n• Structured, detail-oriented, and able to manage multiple workstreams simultaneously with minimal supervision.\n• Hands-on experience with process mapping tools and project tracking platforms .\n• English (Full professional proficiency - Required) .\n\nWHAT WE OFFER\n\n• At Majid Al Futtaim, we’re on a mission to create great moments, to spread happiness, to build, experiences that stay in our memories for a lifetime. We’re proud to say that over the past 27 years, we have built a reputation as a regional market leader in what we do. Join us!\n• Work in a friendly environment, where everyone shares positive vibes and excited about our future.\n• Work with over 45,000 diverse and talented colleagues, all guided by our Leadership Model."
-  },
-  {
    "id": "syscolabs:R272017",
    "source": "syscolabs",
    "company": "Sysco LABS",
@@ -3064,29 +3084,6 @@
    "description": "Overview:\n\r\n\nThe Senior SOC Engineer is responsible for managing SIEM services within the Security Operations Center, with a primary focus on Splunk SIEM and Splunk UEBA. This role involves onboarding new log sources, optimizing telemetry, ensuring system updates, troubleshooting issues, and maintaining SIEM performance. Additionally, the engineer will support SIEM architecture improvements and deployments aligned with business requirements.\n\nResponsibilities:\n\r\n\nKey Responsibilities:\n\n• Manage Splunk SIEM services within the SOC environment.\n• Implement scalable Splunk-based SIEM solutions following best practices.\n• Define data ingestion strategies, parsing logic, and correlation rules.\n• Onboard new log sources and ensure proper integration with Splunk SIEM.\n• Monitor and maintain critical log sources; troubleshoot and resolve issues promptly.\n• Optimize telemetry for improved data collection, correlation, and reporting.\n• Collaborate with SOC and threat intelligence teams to develop detection use cases.\n• Create dashboards, alerts, and reports for proactive threat monitoring.\n• Perform system updates, version upgrades, and feature rollouts.\n• Ensure CIM compliance, field extractions, and data normalization.\n• Maintain SIEM performance and troubleshoot Splunk-related issues.\n• Evaluate and deploy Splunk apps and add-ons as needed.\n• Document SIEM workflows, configurations, and operational procedures.\n• Support continuous process improvements to enhance SOC efficiency. Work cross-functionally with IT, DevOps, and security teams.\n\nCharacteristics:\n\n• Profound knowledge and hands-on experience with Splunk SIEM, UEBA and other related technologies like CRIBL.\n• Understanding of SOC workflows, MITRE ATT&CK framework, and threat detection methodologies.\n• Ability to correlate data across multiple sources to identify patterns and anomalies.\n• Strong understanding of cloud and network technologies, essential for efficient log source onboarding.\n• Proven technical capabilities in a complex, fast-paced SOC environment.\n• Ability to diagnose and troubleshoot log source issues related to cloud and network infrastructures.\n• Strong understanding of SOC operations, cybersecurity principles, and best practices.\n• Excellent problem-solving skills and the ability to make decisions under pressure.\n• Ability to collaborate effectively with a variety of team members, including interfacing with customers to resolve issues.\n• High proficiency in written and verbal communication\n\nQualifications:\n\r\n\nSkills/Certifications (Technical & Non-Technical)\n\n• Splunk Certified Administrator.\n• Mastery of SPL (Search Processing Language) for complex queries, dashboards, and reports.\n• Scripting skills (Python, Bash, PowerShell)\n• Cloud-related certifications like AWS Certified Solutions Architect, Google Professional Cloud Architect, or Microsoft Certified: Azure Solutions Architect Expert.\n• Certified Information Systems Security Professional (CISSP), GIAC is preferred.\n• Excellent communication and documentation skills\n• Ability to lead technical initiatives and work independently\n\nMinimum Work Experience\n\n• A minimum of 3-5 years of experience in SOC operations, with significant experience in Splunk SIEM management.\n• Prior experience in a technical role within a SOC or similar cybersecurity environment.\n\nEducation\n\n• Bachelor’s degree in computer science, Information Technology, Cybersecurity, or a related field."
   },
   {
-   "id": "syscolabs:R274043",
-   "source": "syscolabs",
-   "company": "Sysco LABS",
-   "via": "",
-   "title": "Senior Software Engineer",
-   "field": "Software Development",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Sysco LABS  -  Sri Lanka"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-05",
-   "summary": "",
-   "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Senior-Software-Engineer_R274043",
-   "first_seen": "2026-11-05T20:54:22Z",
-   "description": "JOB DESCRIPTION\n\nSenior Software Engineer\n\nAbout Sysco LABS:\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry.\n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion.\n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations.\n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer.\n\nRole Overview\n\nIndependently delivers well-engineered, secure code while guiding junior engineers on best practices and taking ownership of medium-complexity problems. This role combines strong hands-on engineering - architecture, coding, testing, cloud/DevOps - with mentorship, design judgment, and the responsible use and oversight of AI-assisted development tools.\n\nDevelops expertise in the Pricefx ecosystem, understand platform capabilities and best practices, and contributes to the design and delivery of scalable, maintainable pricing solutions on Pricefx platform.\n\nSome flexibility in daily schedule may be expected, on an as-needed basis, to allow for reasonable working-hour overlap with global colleagues, supporting collaboration across regions including North America and Europe.\n\nKey Responsibilities\n\nTechnical Delivery & Architecture\n\n• Apply OOP/SOLID principles, design patterns, and data structures & algorithms confidently, and guide juniors on the same - with a focus on code maintainability and readability. Actively contribute to design discussions and code reviews, helping prioritize vulnerability and quality fixes.\n• Apply secure programming practices and leverage approved frameworks/libraries to build efficient, secure software. Use AI coding assistants confidently for generation, debugging, and refactoring, and guide juniors on responsible usage, output validation, and AI's limitations.\n• Interpret functional, non-functional, and business requirements across development, testing, and operations; build strong understanding of the team's business domain and enterprise architecture patterns to explain solution trade-offs clearly.\n• Design and implement features that integrate approved AI services, understanding cost, latency, and model trade-offs; stay open to learning new languages, frameworks, and tools as team needs evolve.\n• Develop and maintain solutions on the Pricefx SaaS platform using the Pricefx application framework, configuring and extending platform capabilities to meet business requirements.\n• Complete Pricefx training and successfully obtain the Pricefx Configuration Engineer certification, building expertise in the Pricefx application framework and platform capabilities.\n\nDelivery, Quality & Operations\n\n• Manage version control and branching practices, and operate proficiently within the team's project methodology (Scrum, Kanban etc.); support release management planning and scheduling.\n• Drive code quality - implementing best practices, guiding peers, and participating in reviews - while writing effective unit/integration tests and delivering solutions with minimal production defects. Hold AI-generated code and tests to the same review rigor as human-written work.\n• Perform root cause analysis independently, resolving issues from straightforward through medium complexity, using approved monitoring tools (e.g., DataDog, CloudWatch).\n• Contribute comfortably to DevOps and cloud tasks, remediate vulnerabilities using approved security tooling, and integrate cloud services with an understanding of cost, security, and performance trade-offs.\n\nPeople & Stakeholder Management\n\n• Communicate clearly and constructively, verbally and in writing, maintaining transparent two-way communication within the team; actively participate in ceremonies and planning, including accurate task estimation.\n• Support task planning and mentor junior members - identify teammates who need extra support and communicate with team leadership.\n• Grow awareness of the business impact of technical decisions; document and share knowledge, recommend learning resources for less experienced engineers, and stay current on industry and AI trends.\n• Proactively evaluate new technologies, tools, and AI-driven improvement ideas that could benefit the team, discussing outcomes collaboratively.\n• Participate in technical interviews as needed, assessing candidates' coding and problem-solving skills to help maintain a high engineering bar.\n\nRequirements\n\nTechnical Skills\n\n• Strong command of OOP/SOLID principles, design patterns, and data structures & algorithms, with practical secure programming knowledge.\n• Confident use of design patterns/reference architectures with clear articulation of trade-offs.\n• Comfortable with at least one cloud platform (AWS/GCP/Azure), DevOps/CI-CD fundamentals, and IaC.\n• Judgment-driven use of AI coding assistants, including validating output and guiding others on safe usage.\n• Exposure to Groovy programming language and scripting concepts is considered an added advantage.\n\nLeadership & Soft Skills\n\n• Strong verbal and written communication, both upward and downward within the team.\n• Demonstrated mentorship of junior engineers.\n• Autonomous problem-solving within an assigned domain, without requiring close supervision.\n• Reliable task estimation and self-management within a defined project methodology.\n\nExperience & Education\n\n• Bachelor's degree in Computer Science, Engineering, or related field.\n• 2+ years of professional software engineering experience.\n\nBenefits: \n\n• Performance-based annual bonus \n• Performance rewards and recognition \n• Agile Benefits - special allowances for Health, Wellness & Academic purposes  Entertainment allowance \n• Team engagement allowance \n• Comprehensive Health & Life Insurance Cover - extendable to parents and in-laws \n• Hybrid work arrangement   \n\nSysco LABS is an Equal Opportunity Employer."
-  },
-  {
    "id": "syscolabs:R272517",
    "source": "syscolabs",
    "company": "Sysco LABS",
@@ -3224,29 +3221,6 @@
    "url": "https://jobs.smartrecruiters.com/ifs1/744000159288229",
    "first_seen": "2026-11-03T08:55:21Z",
    "description": "Job Description\nAbout the Role\n\nAs a Forward Deployed AI Engineer, you’ll work directly with enterprise customers to deliver custom, production-ready AI solutions that solve real-world problems. You’ll lead the design and deployment of intelligent agents across customer workflows—owning everything from discovery and prototyping to configuration, testing, and launch.\n\nThis is a fast-paced, hands-on role that combines engineering, customer collaboration, and applied AI. You will serve as a critical link between our product and the customer’s needs—ensuring rapid value delivery and laying the foundation for long-term success.\n\nWhat You’ll Do\n\n• Partner with enterprise customers to scope and implement AI Agent use cases across complex workflows\n• Integrate IFS Loops platform with customer systems\n• Tune agent behavior and logic to deliver measurable outcomes (e.g., lower costs, increase in efficiency, fewer errors)\n• Troubleshoot deployments and iterate quickly to ensure performance, accuracy, and user adoption\n• Collaborate closely with Product, Engineering, and Customer Success to feed customer insights into the roadmap\n• Document technical decisions and hand off stable deployments to customer engineering or support teams\n\nQualifications\nWhat We’re Looking For\n\n• 2–5 years of experience in a software engineering, solutions engineering, or ML deployment role\n• Proficiency in Python and working knowledge of AI/ML frameworks (e.g. OpenAI, Hugging Face, LangChain, Pinecone, Weaviate, etc.)\n• Familiarity with building LLM applications, RAG systems, or conversational AI workflows\n• Experience integrating with enterprise systems via APIs or middleware (e.g. Salesforce, ServiceNow, SAP, Oracle)\n• Ability to translate business problems into technical solutions—and deliver them fast\n• Strong interpersonal skills; you’re just as comfortable on a whiteboard with a customer as you are in code\n• Bias toward action, ownership, and continuous learning in dynamic environments\n\nNice to Have\n\n• Background in SaaS, customer experience, support operations, or manufacturing systems\n• Experience deploying AI in mission-critical environments\n• Prior work with enterprise AI platforms or multi-agent orchestration\n\nAdditional Information\nWe embrace flexibility and hybrid work opportunities to support diverse needs and lifestyles, while also valuing inclusive workplace experiences. By fostering a sense of community, we drive innovation, strengthen connections, and nurture belonging. Our commitment ensures you can work in a way that suits you best, while also engaging with colleagues to share ideas and build meaningful relationships."
-  },
-  {
-   "id": "syscolabs:R273718",
-   "source": "syscolabs",
-   "company": "Sysco LABS",
-   "via": "",
-   "title": "Intern - Software Engineering",
-   "field": "Software Development",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Sysco LABS  -  Sri Lanka"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-03",
-   "summary": "",
-   "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Software-Engineering_R273718",
-   "first_seen": "2026-11-03T08:55:21Z",
-   "description": "JOB DESCRIPTION\n\nIntern – Software Engineering\n\nThe Big Picture\n\nAbout Sysco LABS:\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry.\n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion.\n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations.\n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer.\n\nResponsibilities:\n\n• Designing scalable, robust and cost-effective solutions, in collaboration with the senior engineering staff\n\n• Implementing solutions based on the design, adhering to engineering best practices, Continuous Integration and Continuous Delivery\n\n• Writing unit, integration, and functional tests for the solutions\n\n• Working collaboratively in a cross functional team environment\n\n• Adhering to DevOps principles and being involved with projects during their full software lifecycle from development, QA, and deployment\n\nRequirements:\n\n• Sound knowledge of Object-Oriented Programming using Java\n\n• Sound knowledge of the fundamentals of JavaScript\n\n• A basic working proficiency of RDBMS technology\n\n• Knowledge of NodeJS would be an added advantage\n\nBenefits: \n\n• An attractive allowance \n\n• Paid birthday leave \n\n• Exposure to the corporate culture of a Fortune 100 company \n\n• An opportunity to work with and learn from industry specialists, and develop professionally in your chosen field \n\n• Opportunities to network and build lasting professional relationships \n\n• A progressive culture that promotes work-life harmony and personal development \n\nSysco LABS is an Equal Opportunity Employer"
   },
   {
    "id": "g42:3492",
@@ -4604,52 +4578,6 @@
    "description": "Job Description\nAbout the role:\n\nUltimo is using AI to transform how their own internal teams work across Sales, Services, Support, HR, Finance and Marketing. As Senior AI Business Analyst, you'll own our internal AI products and agents end-to-end from discovery through delivery, launch and adoption. We are not just adding AI to our processes; we are transforming the way our company works.\n\nThe Senior AI Business Analyst turns business problems into valuable and usable AI solutions. Working within the AI Transformation Team, you will work with business stakeholders and technical teams to identify opportunities, define product requirements, prioritise the backlog, and guide AI products from idea to launch and continuous improvement.\n\nKey Responsibilities:\n\n• Collaborating and establishing a clear product vision for the internal AI solutions together with leadership aligned with organizations’ business objectives.\n• Working with internal business stakeholders to understand processes, challenges, and opportunities where AI can create meaningful value.\n• Translating business needs into clear, practical product requirements and solutions.\n• Managing and continuously refining a goal-oriented AI product backlog, prioritising items based on value, impact, risks, and dependencies.\n• Delivering AI product increments in close collaboration with technical teams.\n• Defining clear acceptance criteria and ensuring solutions meet the intended business needs.\n• Supporting the launch and adoption of AI solutions by communicating their purpose, capabilities, and value to users.\n• Gathering feedback and usage insights to continuously improve AI products and identify new opportunities.\n• Keeping up to date with relevant AI developments, including enterprise AI, and identifying practical opportunities to apply them within the business.\n\nQualifications\n• A degree in Computer Science, Information Technology, Business IT & Management, or a comparable field.\n• 4+ years of experience as a Project Manager, Business Analyst, Product Owner, or similar role.\n• Strong experience in requirements analysis, backlog management, and Agile ways of working.\n• Excellent verbal and written communication skills.\n• Experience working in multidisciplinary teams and managing internal and external stakeholders.\n• Strong understanding of business processes and the ability to translate business needs into practical solutions.\n• Demonstrates critical thinking, analytical decision-making, and a value-driven mindset.\n• Experience presenting solutions, facilitating discussions, and gathering feedback from stakeholders.\n• Good understanding of AI concepts and their practical application in business.\n\nAdditional Information\nWe champion flexibility and hybrid work options to support varying lifestyles and personal needs. At the same time, we value the power of in-person collaboration to build community, spark innovation, and strengthen connections. Our approach ensures you can work in ways that suit you best while still engaging with colleagues to share ideas and grow together. #LI-Hybrid #LI-DNP"
   },
   {
-   "id": "edge:733531822",
-   "source": "edge",
-   "company": "EDGE · ADASI",
-   "via": "",
-   "title": "Senior Embedded Software Engineer",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "ADASI",
-   "posted_date": "2026-10-08",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531822/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nEmbedded Software Engineer\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nRESPONSIBILITIES\n\r\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
-  },
-  {
-   "id": "edge:733532022",
-   "source": "edge",
-   "company": "EDGE · ADASI",
-   "via": "",
-   "title": "Principal Embedded Software Engineer",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "ADASI",
-   "posted_date": "2026-10-08",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
-  },
-  {
    "id": "edge:733532822",
    "source": "edge",
    "company": "EDGE · ADASI",
@@ -4673,7 +4601,7 @@
    "description": "External Job Description\n\r\n\nSoftware Test Engineer II\n\nPosition Overview: We're seeking an experienced Software Test Engineer with a strong background in embedded systems and aviation software testing.\n\nKey Responsibilities:\n\n• Design and maintain test cases from requirements and design docs\n\n• Execute manual and automated tests against functional, performance, and safety requirements\n\n• Ensure compliance with RTCA DO-178C in safety-critical environments\n\n• Manage the full testing lifecycle: planning, execution, defect reporting, completion\n\n• Oversee testing for embedded and avionics-related systems\n\n• Mentor the team on test automation and CI best practices\n\n• Drive continuous improvement in QA strategies and methodologies\n\n• Collaborate with cross-functional teams on system integration and validation\n\nQualifications:\n\n• Education: Bachelor’s degree in Computer Science, Software Engineering, Electrical Engineering, or related field.\n\n• Experience: Minimum of 5 years of experience in software testing for embedded systems in the aerospace or defence industry.\n\n• Technical Skills:\n\n• Strong experience with RTCA DO-178C standards and regulatory compliance.\n\n• Proven ability to develop and execute test cases, test plans, and test procedures.\n\n• Proficiency with test automation tools; experience with the Rapita Verification Suite is preferred.\n\n• Strong working knowledge of JIRA and the Atlassian suite for defect tracking and team collaboration.\n\nPreferred Skills:\n\n• Technical and line management experience\n\n• Automated testing frameworks and tools\n\n• Agile and TDD familiarity\n\n• Strong analytical and communication skills"
   },
   {
-   "id": "edge:733532222",
+   "id": "edge:733532022",
    "source": "edge",
    "company": "EDGE · ADASI",
    "via": "",
@@ -4691,7 +4619,7 @@
    "category": "ADASI",
    "posted_date": "2026-10-08",
    "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532222/",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532022/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
   },
@@ -4738,6 +4666,52 @@
    "posted_date": "2026-10-08",
    "summary": "",
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531522/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
+  },
+  {
+   "id": "edge:733531822",
+   "source": "edge",
+   "company": "EDGE · ADASI",
+   "via": "",
+   "title": "Senior Embedded Software Engineer",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "ADASI",
+   "posted_date": "2026-10-08",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-Embedded-Software-Engineer-Abu/733531822/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nEmbedded Software Engineer\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nRESPONSIBILITIES\n\r\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
+  },
+  {
+   "id": "edge:733532222",
+   "source": "edge",
+   "company": "EDGE · ADASI",
+   "via": "",
+   "title": "Principal Embedded Software Engineer",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "ADASI",
+   "posted_date": "2026-10-08",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Principal-Embedded-Software-Engineer-Abu/733532222/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "External Job Description\n\r\n\nEmbedded Software Engineer\n\nLocation: Abu Dhabi\n\nAbout ADASI: ADASI is a leading aerospace company dedicated to advancing the aerospace industry through innovative technology solutions. Our mission is to enhance the safety, efficiency, and sustainability of airspace management. We are seeking a talented Embedded Software Developer to join our team and contribute to our mission.\n\nRole Overview:\nDevelop and maintain embedded software for aerospace and UAV systems, ensuring high performance, reliability, and compliance with safety standards.\n\nKey Responsibilities:\n\n• Design, develop, and test embedded software in C/C++.\n\n• Develop software for real-time and safety-critical systems.\n\n• Integrate software with hardware components, sensors, and actuators.\n\n• Implement control algorithms and optimize code performance.\n\n• Perform debugging, troubleshooting, and system testing.\n\n• Maintain technical documentation and support certification activities.\n\n• Collaborate with hardware, systems, and QA teams.\n\nRequirements:\n\n• Bachelor's degree in Computer Science, Electrical Engineering, or related field.\n\n• 5–7+ years of embedded software development experience.\n\n• Strong proficiency in C/C++ and embedded systems.\n\n• Experience with RTOS (e.g., FreeRTOS, VxWorks, QNX).\n\n• Knowledge of hardware-software integration and communication protocols (SPI, I2C, UART, CAN).\n\n• Familiarity with aerospace/safety standards such as DO-178C and DO-254.\n\n• Experience with Git and software debugging tools.\n\n• Strong problem-solving and teamwork skills.\n\nPreferred:\n\n• Aerospace, defense, automotive, or other safety-critical industry experience.\n\n• Relevant embedded systems or aerospace certifications."
   },
@@ -4880,29 +4854,6 @@
    "description": "External Job Description\n\r\n\nResponsibilities:\nDevelop and maintain Ground Control Station (GCS) software using the Qt Framework and QML, with a focus on intuitive and high-performance GUI development. Participate in the full software development lifecycle, including planning, design, coding, testing, integration, and deployment. Collaborate with hardware and embedded systems teams to ensure seamless integration of software with connected and networked components. Perform integration testing to validate system functionality, reliability, and performance.\n\nDocument software architecture, design decisions, and requirement specifications, ensuring clarity and traceability. Create and maintain user guides and technical documentation to support end users and internal teams. Write and maintain unit tests to ensure high-quality, reliable, and maintainable software. Work closely with cross-functional teams to define technical requirements and deliver scalable and efficient solutions. Ensure adherence to coding standards and best practices, particularly in safety-critical environments.\n\nQualifications:\nBachelor’s or Master’s degree in Engineering (Electrical, Electronics, Computer) or Computer Science. Minimum 10 years of software development experience (or 7+ years with a Master’s degree). At least 5 years of hands-on experience in C++ development. Strong expertise in Qt Framework, Qt QML, and GUI-based application development. Proven experience working with large and complex codebases.\n\nTechnical Competencies:\nStrong proficiency in C++ and object-oriented programming principles, along with solid understanding of design patterns. Deep expertise in Qt Framework, Qt QML, and GUI development. Experience in integration and unit testing, especially in embedded systems environments. Good understanding of networking protocols such as TCP, UDP, and IP.\n\nHands-on experience with Linux-based development environments and familiarity with Python for supporting tools and automation. Experience with continuous integration tools such as Jenkins. Understanding of real-time operating systems (RTOS) and real-time software design concepts. Familiarity with communication protocols such as UART, SPI, I2C, CAN, and Ethernet.\n\nAwareness of safety-critical software standards such as DO-178C, ISO 26262, and RTCA guidelines. Experience handling large or legacy codebases, including refactoring and integration. Strong debugging, performance optimization, and testing skills. Knowledge of version control systems such as Git. Familiarity with Agile or Scrum methodologies is an added advantage."
   },
   {
-   "id": "edge:733122122",
-   "source": "edge",
-   "company": "EDGE · AL TAIF",
-   "via": "",
-   "title": "Data Analyst",
-   "field": "Data & AI",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "AL TAIF",
-   "posted_date": "2026-09-28",
-   "summary": "",
-   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Data-Analyst-Abu/733122122/",
-   "first_seen": "2026-10-09T07:32:04Z",
-   "description": "External Job Description\n\r\n\nMAJOR DUTIES AND RESPONSIBILITIES\n\n• Provide annual supply forecasting requirements for the Annual Service Plan (ASP).\n• Provide analysis of due—ins from OEMS, vendors, balance on hand and store level repairable for assigned equipment systems.\n• Coordinate with the Technical Supply Department and Technical Planning Department to provide advice on required platform stock levels and assessment reports of balance on hand.\n• Review inventory data and advise the Technical Supply Department of optimal line item stock levels for the main stores.\n• Facilitate the establishment of safety and reserve levels for line items critical to ensure operational readiness for all required equipment systems.\n• Coordinate with Technical Planning Department on the status of spares and maintenance trends for the assigned platforms.\n• Facilitate maintenance of the spares master data record in the computer system and coordinate all aspects of demand analysis in support of the units for the assigned platforms.\n• Advise the Technical Supply Department on the status of spares and maintenance trends for the assigned platforms whenever required.\n• Facilitate the requisition of authorised supplies by the Technical Supply Department for equipment system support.\n• Apply continuous improvement and LEAN management principles.\n• Ensure all issued tools, test equipment and high value property is maintained in a serviceable condition routinely inventoried and safeguarded.\n• Support other members of the material section in fulfilling their roles.\n• Maintain the confidentiality and security of all company documents.\n• Perform other duties as required by the Material Manager."
-  },
-  {
    "id": "edge:733505022",
    "source": "edge",
    "company": "EDGE · AL TAIF",
@@ -4924,6 +4875,29 @@
    "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Senior-IT-Analyst-Abu/733505022/",
    "first_seen": "2026-10-09T07:32:04Z",
    "description": "CANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nMAJOR DUTIES AND RESPONSIBILITIES\n\n• Ensure the smooth operation of applications and functional area computers to ensure all computer systems are consistently available and in compliance with applicable standards.\n\n• Coordinate the installation, configuration and maintenance of the organisation’s applications and work stations.\n\n• Direct diagnostic investigations of program errors and direct or recommend solutions or methodologies for resolution.\n\n• Manage communication with all areas of the enterprise that impacts the scope, budget, risk, and resources of the work effort being managed.\n\n• Correct program errors using methods such as modifying programs or altering the sequence of program steps. Analyse, review and rewrite programs to increase operating efficiency or to adapt programs to new requirements.\n\n• Prepare detailed workflow charts to illustrate the sequence of steps that programs must follow; describe input, output and logical operations involved.\n\n• Manage the administration, maintenance and upgrades of the organisation’s applications.\n\n• Analyse and recommend the use of new applications and services to senior management.\n\n• Conduct and validate the physical inventory of IT equipment and software.\n\n• Provide instructions and training to staff when necessary.\n\n• Assist with the enforcement of all IT directives within the company.\n\n• Ensure all IT property is maintained in a serviceable condition, routinely inventoried and safeguarded.\n\n• Supervise, monitor and train IT Analyst(s), Applications on a variety of IT tasks.\n\n• Maintain the confidentiality and security of all company information.\n\n• Support other members of the IT section in fulfilling their roles.\n\n• Ensure compliance with all safety, housekeeping and environmental directives.\n\nMINIMUM QUALIFICATIONS\n\n• Bachelor degree in computer science, information systems or a related discipline required; Master degree preferred, or Equivalent years of Experiences in same field\n\n• A minimum of five to six years of experience in an IT Applications role is required.\n\n• A minimum of one year of experience in a supervisory position is required.\n\n• Certifications in Cisco Certified Network Professions (CCNP), Cisco Certified Design Professions (CCDP), Cisco Certified Internetwork Expert (CCIE) and Cisco Certified Design Associate (CCDA) are an advantage.\n\n• The ability to communicate effectively in English, both in writing and verbally is required.\n\n• Have, or be able to obtain a valid UAE driver’s license."
+  },
+  {
+   "id": "edge:733122122",
+   "source": "edge",
+   "company": "EDGE · AL TAIF",
+   "via": "",
+   "title": "Data Analyst",
+   "field": "Data & AI",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "AL TAIF",
+   "posted_date": "2026-09-28",
+   "summary": "",
+   "url": "https://careers.edgegroup.ae/job/Abu-Dhabi-Data-Analyst-Abu/733122122/",
+   "first_seen": "2026-10-09T07:32:04Z",
+   "description": "External Job Description\n\r\n\nMAJOR DUTIES AND RESPONSIBILITIES\n\n• Provide annual supply forecasting requirements for the Annual Service Plan (ASP).\n• Provide analysis of due—ins from OEMS, vendors, balance on hand and store level repairable for assigned equipment systems.\n• Coordinate with the Technical Supply Department and Technical Planning Department to provide advice on required platform stock levels and assessment reports of balance on hand.\n• Review inventory data and advise the Technical Supply Department of optimal line item stock levels for the main stores.\n• Facilitate the establishment of safety and reserve levels for line items critical to ensure operational readiness for all required equipment systems.\n• Coordinate with Technical Planning Department on the status of spares and maintenance trends for the assigned platforms.\n• Facilitate maintenance of the spares master data record in the computer system and coordinate all aspects of demand analysis in support of the units for the assigned platforms.\n• Advise the Technical Supply Department on the status of spares and maintenance trends for the assigned platforms whenever required.\n• Facilitate the requisition of authorised supplies by the Technical Supply Department for equipment system support.\n• Apply continuous improvement and LEAN management principles.\n• Ensure all issued tools, test equipment and high value property is maintained in a serviceable condition routinely inventoried and safeguarded.\n• Support other members of the material section in fulfilling their roles.\n• Maintain the confidentiality and security of all company documents.\n• Perform other duties as required by the Material Manager."
   },
   {
    "id": "michaelpage:jn-092026-7113158",
@@ -5314,7 +5288,7 @@
    "summary": "About the RoleAs a Senior Network & Systems Engineer - Lead you use your technical knowledge and specialized skills to support, build, implement, and improve technology solutions across sites in a defined",
    "url": "https://www.amazon.jobs/en/jobs/3204447/senior-network-systems-engineer-lead-ots",
    "first_seen": "2026-10-08T07:37:59Z",
-   "description": "About the Role\n\nAs a Senior Network & Systems Engineer - Lead you use your technical knowledge and specialized skills to support, build, implement, and improve technology solutions across sites in a defined geographical area. You manage large projects with minimal guidance that affect multiple locations in a region. You resolve customer issues in crisis situations and are actively expanding your scope into software design patterns, data structures, AWS technologies, and distributed systems.\n\nKey job responsibilities\n\nTechnical Operations & Infrastructure\n\n• Drive network excellence through advanced engineering, troubleshooting, and systems administration across multiple facilities\n\n• Maintain critical systems uptime; serve as first escalation point for complex issues\n\n• Troubleshoot difficult IT problems without established SOPs; resolve incidents under time pressure\n\n• Demonstrate complete networking expertise: routers, switches, firewalls, wireless APs, structured cabling (DNS, DHCP, VLANs, TCP/IP, subnetting, network security protocols)\n\n• Plan and coordinate Change Management (CMs) and CM templates across the region\n\nProject Execution & Automation\n\n• Lead and execute regional technical projects from conception to completion with minimal guidance\n\n• Collaborate with internal teams and external vendors to deliver infrastructure improvements and technology rollouts\n\n• Automate manual tasks; create and improve tools that increase team efficiency\n\n• Manage large-scale initiatives impacting multiple sites within the region\n\nProblem-Solving & Continuous Improvement\n\n• Conduct root cause analysis to resolve recurring challenges and prevent future incidents\n\n• Lead continuous improvement efforts across processes, documentation, and tooling\n\n• Design and implement efficient IT solutions; develop and maintain technical documentation and SOPs\n\n• Actively expand knowledge in software design patterns, data structures, AWS technologies, and distributed systems\n\nPeople Development & Quality Assurance\n\n• Participate in hiring, onboarding, training, and professional development of team members\n\n• Audit work quality and provide constructive feedback; mentor junior engineers\n\n• Present training and partner with development teams on complex issues\n\nCustomer Support & Collaboration\n\n• Provide expert technical support across multiple buildings and remote sites\n\n• Provide on-call support beyond business hours during critical incidents; ensure minimal downtime\n\n• Communicate effectively in writing and verbally across a wide variety of stakeholders\n\nBasic Qualifications:\n\n• 3+ years of IT client, server, and network service delivery\n\n• 4+ years of IT systems or relevant commercial production environment experience\n\n• 4+ years of networking (DNS, DHCP, SSL/TLS, OSI Model, TCP/IP, VLANs, subnetting, routing protocols)\n\n• 4+ years of Windows/Server administration, Linux administration, or Cisco IOS (CLI)\n\n• 4+ years of troubleshooting in a multi-user, high-availability environment\n\n• Experience with new site launches including end-to-end IT infrastructure buildout and go-live support\n\n• Ability to coordinate with multiple stakeholders across operations, engineering, vendors, and leadership\n\n• Excellent written and verbal communication skills\n\nAbout the team\n\nOperations – Fulfilment Center and Logistics. Operations is at the heart of the Amazon customer experience. Each action we undertake is done on behalf of our customers, as meeting their expectations makes us feel good.\n\nThe Operations teams in our Fulfilment Centers are responsible for managingthe vast range of fast paced inventory from inbound to outbound and work very hard to ensure that our customers receive what they want, when they want it. OpsTechIT is at the heart of this process and plays a vital role to the business ability to meet the customer promise.\n\nBasic qualifications\n- Bachelor's degree in IT, computer science or equivalent\n\n- Experience with networking technology (TCP/IP, subnetting, DNS and DHCP)\n\n- Experience working with Windows server technologies: AD, DFS, Print Services, SCCM\n\n- Experience in technical support\n\n- Experience supporting Windows, Mac and/or Linux operating systems in a corporate setting\n\nPreferred qualifications\n- Experience supporting a windows server environment\n\n- Experience supporting video conference and teleconference equipment\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+   "description": "About the Role\n\nAs a Senior Network & Systems Engineer - Lead you use your technical knowledge and specialized skills to support, build, implement, and improve technology solutions across sites in a defined geographical area. You manage large projects with minimal guidance that affect multiple locations in a region. You resolve customer issues in crisis situations and are actively expanding your scope into software design patterns, data structures, AWS technologies, and distributed systems.\n\nKey job responsibilities\n\nTechnical Operations & Infrastructure\n\n• Drive network excellence through advanced engineering, troubleshooting, and systems administration across multiple facilities\n\n• Maintain critical systems uptime; serve as first escalation point for complex issues\n\n• Troubleshoot difficult IT problems without established SOPs; resolve incidents under time pressure\n\n• Demonstrate complete networking expertise: routers, switches, firewalls, wireless APs, structured cabling (DNS, DHCP, VLANs, TCP/IP, subnetting, network security protocols)\n\n• Plan and coordinate Change Management (CMs) and CM templates across the region\n\nProject Execution & Automation\n\n• Lead and execute regional technical projects from conception to completion with minimal guidance\n\n• Collaborate with internal teams and external vendors to deliver infrastructure improvements and technology rollouts\n\n• Automate manual tasks; create and improve tools that increase team efficiency\n\n• Manage large-scale initiatives impacting multiple sites within the region\n\nProblem-Solving & Continuous Improvement\n\n• Conduct root cause analysis to resolve recurring challenges and prevent future incidents\n\n• Lead continuous improvement efforts across processes, documentation, and tooling\n\n• Design and implement efficient IT solutions; develop and maintain technical documentation and SOPs\n\n• Actively expand knowledge in software design patterns, data structures, AWS technologies, and distributed systems\n\nPeople Development & Quality Assurance\n\n• Participate in hiring, onboarding, training, and professional development of team members\n\n• Audit work quality and provide constructive feedback; mentor junior engineers\n\n• Present training and partner with development teams on complex issues\n\nCustomer Support & Collaboration\n\n• Provide expert technical support across multiple buildings and remote sites\n\n• Provide on-call support beyond business hours during critical incidents; ensure minimal downtime\n\n• Communicate effectively in writing and verbally across a wide variety of stakeholders\n\nBasic Qualifications:\n\n• 3+ years of IT client, server, and network service delivery\n\n• 4+ years of IT systems or relevant commercial production environment experience\n\n• 4+ years of networking (DNS, DHCP, SSL/TLS, OSI Model, TCP/IP, VLANs, subnetting, routing protocols)\n\n• 4+ years of Windows/Server administration, Linux administration, or Cisco IOS (CLI)\n\n• 4+ years of troubleshooting in a multi-user, high-availability environment\n\n• Experience with new site launches including end-to-end IT infrastructure buildout and go-live support\n\n• Ability to coordinate with multiple stakeholders across operations, engineering, vendors, and leadership\n\n• Excellent written and verbal communication skills\n\nAbout the team\n\nOperations – Fulfilment Center and Logistics. Operations is at the heart of the Amazon customer experience. Each action we undertake is done on behalf of our customers, as meeting their expectations makes us feel good.\n\nThe Operations teams in our Fulfilment Centers are responsible for managingthe vast range of fast paced inventory from inbound to outbound and work very hard to ensure that our customers receive what they want, when they want it. OpsTechIT is at the heart of this process and plays a vital role to the business ability to meet the customer promise.\n\nBasic qualifications\n- Bachelor's degree in IT, computer science or equivalent\n\n- Experience with networking technology (TCP/IP, subnetting, DNS and DHCP)\n\n- Experience working with Windows server technologies: AD, DFS, Print Services, SCCM\n\n- Experience in technical support\n\n- Experience supporting Windows, Mac and/or Linux operating systems in a corporate setting\n\nPreferred qualifications\n- Experience supporting a windows server environment\n\n- Experience supporting video conference and teleconference equipment\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nnull"
   },
   {
    "id": "syscolabs:R270255",
@@ -5412,29 +5386,6 @@
    "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Director---Cyber-Security_R269987",
    "first_seen": "2026-10-04T17:59:24Z",
    "description": "JOB DESCRIPTION\n\nDirector – Cyber Security\n\nAbout Sysco LABS: \n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry. \n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion. \n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations. \n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer. \n\nThe Opportunity:\n\nSysco LABS is currently on the lookout for a Director – Cyber Security to join its Sri Lanka leadership team and function as its Regional Business Information Security Officer (BISO).\n\nDirector – Cyber Security, will lead a team of BISOs in the region and work on balancing risk management and Cybersecurity requirements.\n\nThe right candidate will have strong business and technical acumen, consultative skills, and the ability to engage with business leaders and operations stakeholders to enhance understanding, identification, and management of business risks.\n\nResponsibilities:\n\n• Providing independent and objective oversight and monitoring for the implementation of Cybersecurity across Sysco’s European operating companies\n\n• Directing and managing Security Leads across regions\n\n• Translating Policy(s) and Standards set forth by the Cybersecurity Risk and Compliance Management Team into the environment\n\n• Increasing awareness and fostering accountability for security across the enterprise\n\n• Facilitating bi-directional communication between operations teams globally and enterprise security while advocating for both in a balanced manner\n\n• Escalating risks and exceptions to the Cybersecurity Risk and Compliance Management Team and Change Management\n\n• Participating in and assisting with security incident readiness and response training and awareness including supporting cybersecurity incident response activities\n\n• Overseeing responsibilities for both security and business continuity - governance, reporting, compliance, risk assessments, etc.\n\nRequirements:\n\n• A Bachelor’s Degree in Computer Science, Cybersecurity, Information Technology, or related fields\n\n• 12+ years of experience of Cybersecurity and or information risk management\n\n• A solid grasp of how operational systems and their environments are designed, including familiarity with software/firmware that form parts of the applications/solutions and insights in to their behavior\n\n• An in-depth understanding of cybersecurity solutions and requirements within the food and service industry\n\n• Excellent communication skills, with an ability to tailor and engage communication across all levels of the organization\n\n• One or more of the following certifications: Certified Information on Systems Security Professional (CISSP), Certified Information Security Manager (CISM), Information Systems Security Architecture Professional (ISSAP), Information Systems Security Engineering Professional (ISSEP), GIAC Response and Industrial Defense (GRID)\n\n• The ability to understand and provide metrics\n\nBenefits:  \n\n• Performance-based annual bonus  \n\n• Performance rewards and recognition  \n\n• Agile Benefits - special allowances for Health, Wellness & Academic purposes  \n\n• Entertainment allowance  \n\n• Team engagement allowance  \n\n• Comprehensive Health & Life Insurance Cover - extendable to parents and in-laws  \n\n• Hybrid work arrangement  \n\n  \n\nSysco LABS is an Equal Opportunity Employer."
-  },
-  {
-   "id": "syscolabs:R268275",
-   "source": "syscolabs",
-   "company": "Sysco LABS",
-   "via": "",
-   "title": "Senior Operations Engineer",
-   "field": "Systems & Infrastructure",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Sysco LABS  -  Sri Lanka"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-10-02",
-   "summary": "",
-   "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Senior-Operations-Engineer_R268275",
-   "first_seen": "2026-10-04T17:59:24Z",
-   "description": "JOB DESCRIPTION\n\nSenior Technical Operations Engineer\n\nAbout Sysco LABS:\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry.\n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion.\n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations.\n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer.\n\nAbout the Team & Scope\n\nTechnical Operations safeguards the business continuity, availability, stability, and digital experience of Sysco’s critical technology platforms.\n\nThrough 24/7 operational coverage, Technical Operations provides proactive production monitoring, rapid incident detection and service restoration, application and production support, problem management, release and change support, operational readiness, hypercare, stakeholder communication, service governance, and continuous operational improvement to minimize business disruption and protect Sysco’s customer, business, and brand experience.\n\nTechnical Operations works closely with Engineering, SRE, DevOps, Platform Engineering, Product, Business, Security, Infrastructure, vendors, and other technology functions. Technical Operations primarily owns the operational management and support of production applications, while partnering with engineering functions on deeper reliability engineering, architectural remediation, platform engineering, and systemic reliability improvements.\n\nRole Focus - Serve as the senior technical escalation point and lead complex production troubleshooting.\n\nResponsibilities:\n\n• Provide senior-level support for business-critical applications, managing incidents, defects, and alerts within agreed SLAs to maintain availability and business continuity.\n\n• Act as the technical lead during P1/P2 and Major Incidents, leading bridge calls, triage, troubleshooting, escalation, service restoration, recovery validation, stakeholder communication, and closure while clearly communicating customer and business impact.\n\n• Lead complex investigations across front-end and back-end applications, APIs, databases, integrations, and upstream and downstream services using logs, metrics, traces, and errors.\n\n• Partner with Engineering, SRE, DevOps, Infrastructure, Security, Product, Business, vendors, and resolver teams to mitigate production risks and resolve escalated issues.\n\n• Monitor applications, infrastructure, databases, ETL/data pipelines, APIs, integrations, and service dependencies using Datadog dashboards and alerts.\n\n• Lead Problem Management and blameless postmortems, driving corrective, preventive, and long-term remediation actions.\n\n• Analyze availability, SLA, MTTA, MTTR, backlog, performance, defects, alerts, and recurring defect trends to identify risks and improve services.\n\n• Improve monitoring, observability, dashboards, alerts, and logging by addressing coverage gaps, noisy alerts, anomalies, and degradation trends to enable earlier detection and faster troubleshooting.\n\n• Support production releases, migrations, and changes through validation, monitoring, hypercare, and coordination of release-related defect resolution.\n\n• Implement automation, self-service, and AI-assisted solutions to automate repetitive activities, reduce operational toil, accelerate troubleshooting, and improve MTTR and operational efficiency.\n\n• Drive operational and service-management improvements by improving runbooks, SOPs, workflows, knowledge management, incident practices, troubleshooting standards, and automation.\n\n• Mentor Associate and Technical Operations Engineers in troubleshooting, incident management, RCA, operational practices, and stakeholder communication.\n\n• Support cross-functional activities, Security, Legal, Audit, and Compliance activities as a senior production and operational point of contact.\n\nRequirements:\n\n• Bachelor’s degree in Software Engineering.\n\n• 3+ years of relevant experience in Technical Operations, Production Support, or a similar capacity.\n\n• Strong working knowledge of ITIL/ITSM and production-support practices, including Incident, Problem, Change, Release, Service Request, Major Incident Management, postmortems, ITSM KPIs.\n\n• Familiarity with ServiceNow, Jira, Datadog, or equivalent tools.\n\n• Demonstrated experience leading technical investigations during P1/P2 Major Incidents, including bridge coordination, escalation, communication, and resolution.\n\n• Advanced hands-on experience with monitoring, logging, observability, and APM tools, including dashboards, monitors, log analysis, anomaly investigation, and alert tuning.\n\n• Strong experience troubleshooting production defects, including front-end and back-end application issues and upstream and downstream service dependencies.\n\n• Strong understanding of modern web and mobile applications, client-server architectures, microservices, and REST APIs.\n\n• Experience with Swagger/OpenAPI or equivalent API-testing technologies.\n\n• Working knowledge of cloud and container technologies, such as AWS and Docker; exposure to Kubernetes and cloud-native application environments is advantageous.\n\n• AWS Certified Solutions Architect certification is required, and ITIL 4 certification is preferred.\n\n• Strong scripting and automation capabilities using Python, Bash/Shell, PowerShell for workflow automation, self-service capabilities, and toil reduction.\n\n• Familiarity with modern web technologies and application frameworks, such as Node.js, React.js, JavaScript for front-end and back-end troubleshooting.\n\n• Working knowledge of Release Management, Change Activities and hypercare practices in general.\n\n• Strong analytical, troubleshooting, problem-solving, and decision-making skills, with the ability to lead complex production investigations and make sound decisions under pressure.\n\n• Strong verbal and written communication skills, with the ability to explain technical issues clearly to technical, non-technical, senior, and global stakeholders.\n\n• Strong stakeholder management and collaboration skills, with the ability to partner with Engineering/L3, SRE, DevOps, Infrastructure, Security, Product, Business, vendors, and other resolver teams to drive issues to resolution.\n\n• Demonstrated ability to mentor junior engineers, share technical knowledge, and improve team-level troubleshooting and operational practices.\n\n• Experience working in a 24/7 production-support environment, including shift-based operations, incident response, and on-call support.\n\nBenefits:\n\n• Performance-based annual bonus\n\n• Performance rewards and recognition\n\n• Agile Benefits - special allowances for Health, Wellness & Academic purposes\n\n• Paid birthday leave\n\n• Team engagement allowance\n\n• Comprehensive Health & Life Insurance Cover - extendable to parents and in-laws\n\n• Hybrid work arrangement\n\nSysco LABS is an Equal Opportunity Employer."
   },
   {
    "id": "fortinet:22450",
@@ -5757,29 +5708,6 @@
    "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Senior-Engineer---Data-Engineering_R249563",
    "first_seen": "2026-10-04T17:59:24Z",
    "description": "JOB DESCRIPTION\n\nJob Title: Senior Engineer - Data Engineering (Cyber Security Analytics, Intelligence & AI)\n\nLocation: Sysco LABS – Hybrid\n\nAbout the Role\n\nThis position is with the Cyber Analytics & Business Intelligence program at Sysco where you’ll play a key role integrating data end-to-end for a complete lifecycle view. Your primary responsibility will be engineering AI-enabled Business Intelligence solutions for Cyber Security programs.\n\nBy utilizing the underlying data from diverse security tools and technologies, you will build actionable dashboards and AI-ready data models. These solutions will help cyber security teams identify existing and emerging threats, highlight operational gaps, and empower business stakeholders to make timely decisions, proactively mitigate risks, and invest wisely. You will be instrumental in transforming data into the structured foundations required for predictive analytics and Generative AI (GenAI) enablement.\n\nResponsibilities\n\n• AI-Enabled Data Pipeline Development: Design, build, and maintain scalable ETL/ELT pipelines to ingest, transform, and load massive volumes of cyber security data (SIEMs, EDRs, network logs, cloud logs, vulnerability scanners) using a DevSecOps mindset. Utilize modern cloud orchestration and container tools (e.g., AWS ECS, Azure Data Factory/Container Apps, or optionally GCP Cloud Composer/Run), ensuring pipelines are optimized to feed both BI tools and AI/ML model training.\n• Advanced Data Modeling & AI Prep: Develop, optimize, and manage highly efficient data models in enterprise cloud data warehouses (e.g., Snowflake, AWS Redshift, Azure Synapse/Fabric, or Google BigQuery). Design feature stores, semantic layers, and vector-ready datasets that ensure data integrity, performance, and accessibility for both traditional reporting and GenAI (e.g., RAG) integrations.\n• Cloud-Native ETL Solutions: Leverage cloud services—including serverless functions and orchestration workflows—for robust data processing, automation, and comprehensive monitoring across AWS or Azure (GCP experience is a plus).\n• Power BI / Looker Reporting & AI Integration: Ensure data models are highly optimized for consumption by Power BI (or Looker). Collaborate with stakeholders to build compelling dashboards that visualize key security metrics and integrate AI driven forecasting and anomaly indicators.\n• AI Strategy & Enablement: Partner with cross-functional teams to integrate foundational AI concepts into the data architecture, paving the way for LLM adoption, automated summaries, and intelligent alerting.\n• Data Quality & Governance: Implement robust data quality checks, monitoring, and alerting mechanisms to ensure the accuracy and reliability of security data. Contribute to governance policies critical for trusted AI outputs.\n• Performance Optimization: Continuously monitor and tune the performance of data pipelines, queries, and warehouse models to ensure efficient processing and low-latency insights.\n• Collaboration & Documentation: Work closely with Cyber Security Analysts, Security Operations, and engineering teams to capture data/AI requirements. Create and maintain thorough documentation for pipelines, models, and architectures.\n• Innovation: Stay current with the latest trends in data engineering, multi-cloud capabilities (AWS/Azure / GCP preferred), and AI/ML data practices to drive continuous innovation within the cyber security domain.\n\nRequired Qualifications & Experience\n\n• Experience: 3 - 5+ years of experience as a Data Engineer, with a strong focus on building data pipelines, data warehousing, and preparing data for advanced analytics.\n• Cloud Data Warehousing: Deep hands-on experience with modern cloud data platforms such as Snowflake, AWS Redshift, or Azure Synapse (Google BigQuery experience is good to have), including advanced data modeling, query optimization, and data migration/re-platforming frameworks.\n• Cloud Platform Expertise (AWS or Azure Required; GCP is optional):\n• Hands-on experience with serverless functions and cloud orchestration (e.g., AWS Lambda, ECS/Fargate, Step Functions, Azure Functions, Container Apps, Data Factory).\n• Familiarity with broader cloud data ecosystems (e.g., AWS S3, Pub/Sub via Kinesis/MSK, EMR/Databricks OR Azure Blob Storage, Event Hubs, Databricks).\n• AI/ML Exposure: Practical exposure to AI concepts, platforms, and data engineering practices that support Machine Learning (e.g., AWS SageMaker, Azure AI Services, Vertex AI, embedding generation, setting up pipelines for LLMs).\n• Programming: Strong proficiency in Python for data manipulation, API integration, and automation.\n• Data Architecture: Strong understanding of ETL/ELT principles, data warehousing concepts, and dimensional data modeling.\n• BI Tooling: Knowledge of building data solutions specifically optimized for Power BI (Looker expertise is a plus).\n• Process Orientation: Strict adherence to engineering standards, agile methodologies, and DevSecOps best practices.\n• Communication: Excellent ability to read/comprehend specifications, produce clear documentation, and articulate technical roadblocks or architectural decisions in meetings.\n\nGood to Have (Not Mandatory)\n\n• 1+ Years hands on Experience with GCP platform and related technologies (BigQuery , Manged Airflow, Cloud Functions, GCS etc )\n• Cyber Security Domain: Experience working with security-related data, such as SIEM logs, network flows, or vulnerability management platforms.\n• DevOps Tooling: Hands-on experience with fundamental CI/CD and infrastructure as-code tools (e.g., Terraform, GitHub Actions).\n• Governance: Understanding of data governance frameworks and strict security protocols for handling sensitive data.\n• Data Science Interest: A strong interest or background in data science, predictive modeling, or statistical analysis.\n\nBenefits:\n\n• Performance rewards and recognition\n\n• Agile Benefits - special allowances for Health, Wellness & Academic purposes\n\n• Paid birthday leave\n\n• Team engagement allowance\n\n• Comprehensive Health & Life Insurance Cover - extendable to parents and in-laws\n• Hybrid work arrangement\n\nSysco LABS is an Equal Opportunity Employer."
-  },
-  {
-   "id": "syscolabs:R258006",
-   "source": "syscolabs",
-   "company": "Sysco LABS",
-   "via": "",
-   "title": "Intern - Operations Engineering",
-   "field": "Systems & Infrastructure",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Sysco LABS  -  Sri Lanka"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-07-09",
-   "summary": "",
-   "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Operations-Engineering_R258006",
-   "first_seen": "2026-10-04T17:59:24Z",
-   "description": "JOB DESCRIPTION\n\nIntern - Operations Engineering\n\nThe Big Picture\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 56th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry. \n\nSysco employs over 75,000 associates, has 337 smart distribution facilities worldwide and over 14,000 IoT-enabled trucks serving 730,000 customer locations. For fiscal year 2025 that ended June 29, 2025, the company generated sales of more than $81.4 billion. \n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations. Sysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer. \n\nResponsibilities:\n\n•\nAssisting in monitoring Sysco’s global infrastructure and applications on a scheduled roster, supporting 24/7 operations under the guidance of senior engineers\n\n•\nSupporting the team in proactively identifying potential incidents by using monitoring dashboards to help prevent impacts on Sysco associates and customers\n\n•\nHelping ensure Sysco’s IT infrastructure and applications remain operational by escalating potential incidents to support teams within defined service level agreements (SLAs), as directed\n\n•\nActively engaging and collaborating with all relevant stakeholders to learn from their experience and insights throughout the internship period\n\n•\nActively monitoring and completing learning objectives to ensure coverage for the duration of the internship\n\n•\nActively participating in all training and development sessions\n\nRequirements:\n\n•\nA basic understanding or coursework in Operations Engineering, Site Reliability Engineering, or similar technical areas; prior experience is not required but is a plus\n\n•\nMust demonstrate a strong problem-solving & analytical mindset, and attention to detail\n\n•\nMust possess excellent communication and interpersonal skills\n\n•\nMust be self-driven and a team player\n\nBenefits: \n\n•\nAn attractive allowance \n\n•\nPaid birthday leave \n\n•\nExposure to the corporate culture of a Fortune 100 company \n\n•\nAn opportunity to work with and learn from industry specialists, and develop professionally in your chosen field \n\n•\nOpportunities to network and build lasting professional relationships \n\n•\nA progressive culture that promotes work-life harmony and personal development \n\nSysco LABS is an Equal Opportunity Employer."
   },
   {
    "id": "syscolabs:R252690",
