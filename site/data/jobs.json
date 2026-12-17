@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:58:35Z",
+ "updated_at": "2026-12-17T18:47:54Z",
  "fields": [
   "Cybersecurity",
   "Data & AI",
@@ -21,9 +21,9 @@
    "id": "eand",
    "company": "e& (Etisalat)",
    "careers_page": "https://peoplehub.eand.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 4,
    "listed": 10,
    "in_location": 10,
@@ -34,46 +34,46 @@
    "id": "fortinet",
    "company": "Fortinet",
    "careers_page": "https://www.fortinet.com/corporate/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 13,
-   "listed": 1167,
-   "in_location": 24,
-   "it": 13,
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 12,
+   "listed": 1163,
+   "in_location": 23,
+   "it": 12,
    "new": 0
   },
   {
    "id": "g42",
    "company": "G42",
    "careers_page": "https://careers.g42.ai/global/en/home",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 35,
-   "listed": 52,
-   "in_location": 37,
-   "it": 35,
-   "new": 0
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 36,
+   "listed": 53,
+   "in_location": 38,
+   "it": 36,
+   "new": 1
   },
   {
    "id": "ifs",
    "company": "IFS",
    "careers_page": "https://www.ifs.com/en/about/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 29,
-   "listed": 240,
-   "in_location": 39,
-   "it": 29,
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 27,
+   "listed": 237,
+   "in_location": 37,
+   "it": 27,
    "new": 0
   },
   {
    "id": "accenture",
    "company": "Accenture",
    "careers_page": "https://www.accenture.com/ae-en/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": false,
    "last_ok_at": "2026-12-01T04:23:16Z",
    "error": "POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs failed: HTTP Error 429: Too Many Requests",
@@ -83,22 +83,22 @@
    "id": "syscolabs",
    "company": "Sysco LABS",
    "careers_page": "https://syscolabs.lk/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 35,
    "listed": 42,
    "in_location": 42,
    "it": 35,
-   "new": 1
+   "new": 0
   },
   {
    "id": "presight",
    "company": "Presight",
    "careers_page": "https://careers.presight.ai/",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 4,
    "listed": 15,
    "in_location": 6,
@@ -109,9 +109,9 @@
    "id": "khazna",
    "company": "Khazna Data Centers",
    "careers_page": "https://khaznadatacenters.com/careers/",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 0,
    "listed": 5,
    "in_location": 5,
@@ -122,22 +122,19 @@
    "id": "m42",
    "company": "M42",
    "careers_page": "https://careers.m42.ae/jobs",
-   "checked_at": "2026-12-17T07:58:35Z",
-   "ok": true,
+   "checked_at": "2026-12-17T18:47:54Z",
+   "ok": false,
    "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 2,
-   "listed": 95,
-   "in_location": 95,
-   "it": 2,
-   "new": 0
+   "error": "GET https://careers.m42.ae/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false failed: <urlopen error timed out>",
+   "it_jobs": 2
   },
   {
    "id": "astratech",
    "company": "Astra Tech",
    "careers_page": "https://careers.astratech.ae/jobs",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 4,
    "listed": 22,
    "in_location": 21,
@@ -148,25 +145,25 @@
    "id": "amazon",
    "company": "Amazon",
    "careers_page": "https://www.amazon.jobs/content/en/locations/united-arab-emirates",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 34,
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 36,
    "listed": 149,
    "in_location": 149,
-   "it": 34,
-   "new": 0
+   "it": 36,
+   "new": 2
   },
   {
    "id": "apple",
    "company": "Apple",
    "careers_page": "https://jobs.apple.com/en-ae/search?location=united-arab-emirates-ARE",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 0,
-   "listed": 57,
-   "in_location": 30,
+   "listed": 59,
+   "in_location": 32,
    "it": 0,
    "new": 0
   },
@@ -174,12 +171,12 @@
    "id": "edge",
    "company": "EDGE",
    "careers_page": "https://careers.edgegroup.ae/go/View-All-Jobs/4166222/",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 45,
-   "listed": 136,
-   "in_location": 136,
+   "listed": 139,
+   "in_location": 139,
    "it": 45,
    "new": 0
   },
@@ -187,12 +184,12 @@
    "id": "adnoc",
    "company": "ADNOC",
    "careers_page": "https://jobs.adnoc.ae/us/en/search-results",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 3,
-   "listed": 72,
-   "in_location": 72,
+   "listed": 75,
+   "in_location": 75,
    "it": 3,
    "new": 0
   },
@@ -200,38 +197,38 @@
    "id": "michaelpage",
    "company": "Michael Page (recruiter)",
    "careers_page": "https://www.michaelpage.ae/jobs/technology/united-arab-emirates",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 15,
-   "listed": 27,
-   "in_location": 27,
-   "it": 15,
-   "new": 0
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 16,
+   "listed": 28,
+   "in_location": 28,
+   "it": 16,
+   "new": 1
   },
   {
    "id": "fab",
    "company": "First Abu Dhabi Bank (FAB)",
    "careers_page": "https://www.bankfab.com/en-ae/about-fab/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 9,
-   "listed": 92,
-   "in_location": 85,
+   "listed": 98,
+   "in_location": 91,
    "it": 9,
-   "new": 4
+   "new": 0
   },
   {
    "id": "altayer",
    "company": "Al Tayer Group",
    "careers_page": "https://www.altayer.com/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 1,
-   "listed": 70,
-   "in_location": 70,
+   "listed": 72,
+   "in_location": 72,
    "it": 1,
    "new": 0
   },
@@ -239,22 +236,22 @@
    "id": "maf",
    "company": "Majid Al Futtaim",
    "careers_page": "https://careers.majidalfuttaim.com/global/en/home",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 14,
-   "listed": 243,
-   "in_location": 151,
+   "listed": 245,
+   "in_location": 152,
    "it": 14,
-   "new": 1
+   "new": 0
   },
   {
    "id": "nyuad",
    "company": "NYU Abu Dhabi",
    "careers_page": "https://nyuad.nyu.edu/en/about/careers.html",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 1,
    "listed": 20,
    "in_location": 20,
@@ -265,9 +262,9 @@
    "id": "salt",
    "company": "SALT (recruiter)",
    "careers_page": "https://welovesalt.com/job-category/united-arab-emirates",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 10,
    "listed": 10,
    "in_location": 10,
@@ -278,9 +275,9 @@
    "id": "charterhouse",
    "company": "Charterhouse (recruiter)",
    "careers_page": "https://www.charterhouseme.ae/jobs/information-technology",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
+   "last_ok_at": "2026-12-17T18:47:54Z",
    "it_jobs": 0,
    "listed": 0,
    "in_location": 0,
@@ -291,7 +288,7 @@
    "id": "nvidia",
    "company": "NVIDIA",
    "careers_page": "https://jobs.nvidia.com/careers",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": false,
    "last_ok_at": "2026-12-14T16:44:20Z",
    "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: HTTP Error 429: Too Many Requests",
@@ -301,17 +298,132 @@
    "id": "enec",
    "company": "ENEC",
    "careers_page": "https://careers.enec.ae/search/",
-   "checked_at": "2026-12-17T07:58:35Z",
+   "checked_at": "2026-12-17T18:47:54Z",
    "ok": true,
-   "last_ok_at": "2026-12-17T07:58:35Z",
-   "it_jobs": 7,
-   "listed": 60,
-   "in_location": 60,
-   "it": 7,
-   "new": 0
+   "last_ok_at": "2026-12-17T18:47:54Z",
+   "it_jobs": 8,
+   "listed": 61,
+   "in_location": 61,
+   "it": 8,
+   "new": 1
   }
  ],
  "jobs": [
+  {
+   "id": "g42:3255",
+   "source": "g42",
+   "company": "G42 · Inception42",
+   "via": "",
+   "title": "ITSM Manager",
+   "field": "Other IT",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Information Technology Operations",
+   "posted_date": "2026-12-17",
+   "summary": "We are seeking an ITSM Manager to lead the design and implementation of ITIL-based processes across Inception’s AI-driven ecosystem. Drive ITSM transformation, ensure operational excellence, and foster process standardisation. Ideal for an experienced IT leader with deep expertise in ITSM frameworks and enterprise environments.",
+   "url": "https://careers.g42.ai/global/en/job/3255",
+   "first_seen": "2026-12-17T18:47:54Z",
+   "description": "Inception, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inceptionai.ai\n\nOverview:\n\r\n\nThe ITSM Manager will lead the design, implementation, and continuous improvement of ITIL-based processes across the enterprise. This individual will be responsible for establishing and maturing ITSM frameworks from the ground up, ensuring operational excellence, compliance, and service quality throughout Inception's AI-driven ecosystem of partners, suppliers, and enterprise customers.\n\nResponsibilities:\n\r\n\n- Establish, design, and implement enterprise-wide ITIL processes including Incident, Problem, Change, Release, and Knowledge Management.\n\n- Drive end-to-end ITSM transformation initiatives, ensuring integration with the organization’s technology and business vision.\n\n- Develop and maintain ITSM policies and procedures aligned with ISO and audit requirements to ensure full auditability at all times.\n\n- Champion ITIL awareness programs, internal trainings, and enterprise roadshows to promote adoption and process discipline.\n\n- Collaborate with Engineering, Product, Security, and Customer Success teams to embed ITSM principles into AI product development and delivery workflows.\n\n- Provide leadership and direction for continuous service improvement initiatives through measurable KPIs and governance metrics.\n\n- Act as a key influencer in driving cultural change and process standardization across global teams.\n\n- Support ITSM tool selection, configuration, and optimization aligned to defined process needs.\n\n- Partner with audit and compliance stakeholders to ensure adherence to ISO 20000, ISO 27001, and other quality frameworks.\n\nQualifications:\n\r\n\n- Bachelor in Computer Science, Information Technology, Business Administration, or Computer Information Systems.\n\n- Minimum 15 years of overall IT experience, with at least 10 years in ITSM or ITIL leadership roles within large enterprise environments.\n\n- Proven success in establishing ITSM frameworks and achieving process maturity from inception.\n\n- Strong technical understanding of AI-driven product development, cloud infrastructure, and enterprise platforms.\n\n- Advanced knowledge of Microsoft Azure and cloud-based service delivery models.\n\n- Deep familiarity with ITIL processes such as Incident, Change, Release, Problem, and Knowledge Management.\n\n- Experience managing complex partner, supplier, and customer ecosystems within a technology product organization.\n\n- Excellent leadership, stakeholder management, and communication skills with the ability to influence across business and technical\n\nCertifications\n\n- Mandatory: ITIL Certification (v4 Managing Professional or equivalent)\n\n- Mandatory: SCRUM and Agile Certifications\n\n- Optional: PMP or PRINCE2 Certification\n\n- Cloud certifications in Azure / AWS/GCP.\n\nKey Attributes\n\n- Strategic and process-driven mindset with hands-on execution capability.\n\n- Strong technical appreciation of product lifecycle, DevOps, and cloud operations.\n\n- Passionate communicator and trainer, capable of simplifying complex process concepts.\n\n- Committed to operational excellence, continuous improvement, and service quality.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception community.\n\nWhat Working At Inception Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+  },
+  {
+   "id": "amazon:10631848",
+   "source": "amazon",
+   "company": "Amazon",
+   "via": "",
+   "title": "Ops Supervisor UAENational, Fulfilment Center Operations, Fulfilment Center Operations",
+   "field": "IT Support",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Operations, IT, & Support Engineering",
+   "posted_date": "2026-12-17",
+   "summary": "We’re expanding our team within Amazon Logistics! If you’re interested in joining a business where you can have fun, achieve amazing results and put smiles on people’s faces, this could be the role for",
+   "url": "https://www.amazon.jobs/en/jobs/10631848/ops-supervisor-uaenational-fulfilment-center-operations-fulfilment-center-operations",
+   "first_seen": "2026-12-17T18:47:54Z",
+   "description": "We’re expanding our team within Amazon Logistics! If you’re interested in joining a business where you can have fun, achieve amazing results and put smiles on people’s faces, this could be the role for you. You will oversee the shift management in one of our first mile fulfillment centers, middle mile sortation centers or final mile delivery stations. Our Operations Supervisors drive the pulse of our operations on the ground and play a key role in getting our customers’ orders out to them in every step of the chain.\n\nThis is a varied, challenging role and every day is different!\n\nKey job responsibilities\n\nYou will…\n\n• Create and cultivate a safe working environment by identifying safety opportunities across your work area\n\n• Manage and train our Associates to help deliver the best service for our customers\n\n• Ensure that customer orders are fulfilled in line with quality and safety guidelines\n\n• Continuously provide critical shift related information to frontline management and operators\n\n• Adjust labor allocation throughout your shifts to meet and exceed plans and forecasts\n\n• Engage with support functions and/or other departments to address common issues or needs in key areas of performance e.g. process area readiness, 5S, safety, training\n\n• Help to solve logistics and supply chain challenges through data analysis, innovation and process optimization\n\nAbout the team\n\nWhy Amazon?\n\nSince our beginnings in 1995, Amazon has been pushing the boundaries of possible further and further. Whether it’s exploring successful new business lines, pushing our technology and processes to get the very quickest delivery times for our customers or delivering record volumes, Amazon has achieved incredible feats in defining industries.\n\nOur journey to become the Earth’s most customer-centric company is one full of exciting innovation, pace and change. From the second an order is placed online to the seamless coordination of that order behind the scenes, we strive to stay agile, fluid and intentional in what we do. Our employees move this business forward and hiring great people allows us to continually set records.\n\nIf you are engaging, innovative, supportive, a problem solver or a trail blazer we want to hear from you!\n\nCome and join us in building our future!\n\n\"As part of our commitment to complying with national labor laws and applicable legislations in the United Arab Emirates, this position is open to candidates who fulfill the specific nationality criteria stipulated by local regulations.\"\n\nBasic qualifications\nPossession of UAE Family book\n\nRotational Shifts(Day , Evening & Night)\n\nPreferred qualifications\nPossession of UAE Family book Rotational Shifts(Day , Evening & Night) Our inclusive culture empowers Amazonians to deliver the best results for our customers\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+  },
+  {
+   "id": "michaelpage:jn-122026-7167344",
+   "source": "michaelpage",
+   "company": "Michael Page (recruiter)",
+   "via": "",
+   "title": "Head of User Acceptance Testing - Software Testing services",
+   "field": "QA & Testing",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Dubai, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "",
+   "posted_date": "2026-12-17",
+   "summary": "We are seeking an experienced Head of User Acceptance Testing (UAT) to establish and lead a business-focused UAT practice for a leading UAE bank, ensuring technology solutions meet business, operational and regulatory expectations.\n\nThis is a strategic leadership opportunity to build UAT capabilitie",
+   "url": "https://www.michaelpage.ae/job-detail/head-user-acceptance-testing-uat/ref/jn-122026-7167344",
+   "first_seen": "2026-12-17T18:47:54Z",
+   "description": "• Lead and establish a UAT practice for a leading UAE bank\n• Drive enterprise-wide banking transformation and quality assurance\n\nAbout Our Client\n\nOur client is a leading technology services organisation supporting major banking and financial services institutions across the UAE. With a strong focus on innovation, digital transformation and operational excellence, the organisation delivers technology solutions that support business growth and enhance customer experiences.\n\nJob Description\n\n• Establish and lead the UAT operating model, governance framework, testing standards and delivery strategy across enterprise-wide banking programmes.\n• Build and scale a high-performing UAT function, developing structured processes, performance measures and effective onsite and offshore delivery capabilities.\n• Oversee end-to-end UAT delivery across digital banking, core banking, regulatory initiatives, product enhancements and large-scale transformation programmes.\n• Collaborate with senior business leaders, product owners, technology teams and programme sponsors to align testing activities with business priorities and acceptance requirements.\n• Lead test planning, execution, defect management, risk assessment and business acceptance processes, ensuring comprehensive coverage and timely resolution of critical issues.\n• Ensure effective validation across banking channels, cards, payments, treasury, risk and core banking systems, including transaction processing, reconciliations and customer journeys.\n• Maintain robust testing governance, audit-ready documentation and alignment with applicable UAE Central Bank regulations and internal banking policies.\n• Build, mentor and develop UAT teams while driving improvements in testing efficiency, reusable assets, business engagement and AI-enabled testing approaches.\n\nThe Successful Applicant\n\n• 15-22 years of overall experience in banking technology, quality engineering, software testing, business assurance or technology delivery.\n• 8-10 years of leadership experience in UAT, business testing or business assurance, preferably within large-scale banking environments.\n• Proven experience establishing, transforming or leading enterprise-wide UAT functions, including developing operating models, governance frameworks and testing strategies.\n• Strong banking domain expertise across multiple areas, including Core Banking, Payments, Cards, Digital Channels, Treasury, Risk and Data.\n• Demonstrated experience managing large, distributed onsite and offshore testing teams, with strong people leadership and capability development skills.\n• Excellent stakeholder management capabilities, with experience engaging senior business executives, CIOs, technology leaders, product owners and programme sponsors.\n• Strong understanding of SDLC, SIT/UAT methodologies, risk-based testing, defect management and requirements traceability, with exposure to tools such as Azure DevOps, Jira or ALM.\n• Bachelor's or Master's degree in IT, Computer Science, Engineering or Business. ISTQB, CBAP, PMP or Agile certifications are advantageous, while UAE/GCC banking experience and familiarity with local regulatory requirements are preferred.\n\nWhat's on Offer\n\n• High-impact leadership role with exposure to enterprise-wide transformation programmes and senior executive stakeholders.\n• Competitive package and opportunity to shape testing strategy, build high-performing teams and drive innovation within a large-scale banking technology environment."
+  },
+  {
+   "id": "amazon:10624193",
+   "source": "amazon",
+   "company": "Amazon",
+   "via": "",
+   "title": "Country Lead - Sri Lanka, AWS Sri Lanka",
+   "field": "DevOps & Cloud",
+   "country_code": "LK",
+   "country": "Sri Lanka",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "locations": [
+    "Colombo, Sri Lanka"
+   ],
+   "workplace_type": "",
+   "category": "Sales, Advertising, & Account Management",
+   "posted_date": "2026-12-13",
+   "summary": "AWS Global Sales drives adoption of the AWS cloud worldwide, enabling customers of all sizes to innovate and expand in the cloud. Our team empowers every customer to grow by providing tailored service,",
+   "url": "https://www.amazon.jobs/en/jobs/10624193/country-lead-sri-lanka-aws-sri-lanka",
+   "first_seen": "2026-12-17T18:47:54Z",
+   "description": "AWS Global Sales drives adoption of the AWS cloud worldwide, enabling customers of all sizes to innovate and expand in the cloud. Our team empowers every customer to grow by providing tailored service, unmatched technology, and consistent support. We dive deep to understand each customer's unique challenges, then craft innovative solutions that accelerate their success. This customer-first approach is how we built the world's most adopted cloud. Join us and help us grow.\n\nWe are seeking an exceptional Senior Sales leader to lead and scale the multi industry vertical within AWS Sri Lanka Team. This is a high-impact, strategic leadership role responsible for defining the go-to-market vision, driving revenue growth, and serving some of Sri Lanka's key customers.\n\nThe ideal candidate is a seasoned technology sales executive with deep domain expertise across industries a builder mindset, and the ability to inspire teams while engaging CxO-level stakeholders across complex, multi-stakeholder environments. You thrive in ambiguity, think long-term, are passionate about India's consumer and retail transformation story, and bring the operational rigor to translate strategy into measurable results at scale.\n\nKey job responsibilities\n\nKey job responsibilities\n\nStrategy & Go-to-Market\n\nDefine and execute the go-to-market strategy across industries positioning AWS as the preferred cloud platform\n\nDevelop vertical-specific value propositions tailored to distinct buyer personas – e.g. FMCG CIOs/CTOs, Retail CEOs, D2C founders, Quick Commerce leaders, and emerging consumer-tech organizations\n\nRevenue Ownership & Business Growth\n\nOwn and exceed revenue targets for the portfolio; build and maintain a robust pipeline with clear forecast visibility\n\nDrive strategic commitment conversations with CxO stakeholders; orchestrate complex deal cycles involving multi-year cloud adoption and platform migrations\n\npipeline reviews, QBRs, and deal strategy sessions to track progress and identify expansion opportunities\n\nExecutive Engagement & Ecosystem\n\nBuild trusted C-suite relationships — CEOs, CIOs/CTOs, Chief Digital Officers, and Supply Chain heads .\n\nRepresent AWS at industry forums , and CXO roundtables; drive thought leadership positioning.\n\nOrchestrate AWS OneTeam (Solution Architects, Specialists, Partners, ProServe) to maximize customer outcomes\n\nA day in the life\n\nAs the Principal Account Manager, you own the sales relationship and are responsible for the customer's cloud journey on AWS. Your day combines global strategy, senior executive engagement, cross-region orchestration, and complex deal leadership.\n\nA typical day may include:\n\n• Global Strategy and Alignment: Reviewing the global account plan, analyzing consumption and pipeline across regions.\n\n• Executive Engagement: Running steering committees and executive briefings with the customer's senior leadership, and joining regional business reviews to keep the worldwide plan on track.\n\n• Internal Orchestration: Engaging Solutions Architects and Product teams on technical proposals and roadmap needs.\n\n• Deal Leadership: Advancing the most complex global commercial engagements, structuring multi-region agreements, and removing blockers across legal, procurement, and commercial functions.\n\n• Advocacy: Bringing the voice of the customer into AWS, informing product roadmaps and investment decisions, and representing AWS at senior customer and industry forums.\n\nAbout the team\n\nAmazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating, that's why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.\n\nInclusive Team Culture\n\nAWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.\n\nMentorship & Career Growth\n\nWe're continuously raising our performance bar as we strive to become Earth's Best Employer. That's why you'll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.\n\nWork/Life Balance\n\nWe value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there's nothing we can't achieve.\n\nBasic qualifications\n- • 15+ years of technology related sales, business development or equivalent experience\n\n- • 5+ years of people leadership, or 10+ years of technology sales experience\n\n- • Experience in sales/business development, or experience in e-commerce, retail or advertising\n\n- • Experience working with and presenting to C-level executives, IT, and lines of businesses across organizations or equivalent\n\n- • Bachelor's degree or above\n\n- • Experience in setting up and managing a sales pipeline\n\nPreferred qualifications\n- • Experience driving new business in greenfield accounts at the C-suite level or equivalent\n\n- • MBA, or 6+ years of working with Data & AI related technologies, including, but not limited to, AI/ML (Artificial Intelligence/Machine Learning), GenAI (Generative AI), Analytics, Database, and/or Storage experience\n\n- • Experience managing large teams across multiple locations and languages\n\n- • Master's degree or above in Management, Business Administration, Economics, Engineering, or Marketing\n\n- • Experience with solution-selling methodologies, or experience implementing a cloud-based technology solution\n\n- • Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software)\n\n- • - Experience within specific technology domain areas (e.g., cloud computing, data & analytics, AI/ML, supply chain tech, e-commerce platforms, infrastructure, security)\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+  },
+  {
+   "id": "enec:733305522",
+   "source": "enec",
+   "company": "ENEC",
+   "via": "",
+   "title": "Senior Systems and Cloud Specialist (NAWAH)",
+   "field": "DevOps & Cloud",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "United Arab Emirates, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "",
+   "posted_date": "2026-11-14",
+   "summary": "",
+   "url": "https://careers.enec.ae/job/United-Arab-Emirates-Senior-Systems-and-Cloud-Specialist-%28NAWAH%29-Abu/733305522/",
+   "first_seen": "2026-12-17T18:47:54Z",
+   "description": "Job Purpose\n\r\n\nDefining and executing ENEC’s cloud strategy, as well as designing, implementing, managing, and optimizing both on-premises and cloud-based systems. This involves ensuring secure, scalable, and high-performance infrastructure solutions, managing cloud architecture, system configuration, automation, and performance monitoring across SaaS, PaaS, and IaaS environments. The role also includes supporting compliance through audits, reviews, and true-up exercises, proactive capacity planning, incident root cause analysis, and implementing preventive measures. Leads automation of operational tasks, contributes to IT infrastructure modernization, troubleshoots issues, develops automation scripts, collaborates with IT teams, and may assist in cloud migration planning and infrastructure-as-code implementation. Maintaining system reliability, optimizing resource use, and supporting ENEC’s strategic goals and digital transformation.\n\nKey Activities, Responsibility & Accountability\n\r\n\nIT Infrastructure\nResponsibilities and Accountabilities:\n• Lead the design and technical implementation of infrastructure and Cloud projects, ensuring optimal performance, scalability, and cost-efficiency.\n• Research and evaluate emerging technologies to enhance flexibility, availability, and cost-effectiveness of IT infrastructure.\n• Provide expert guidance on infrastructure & Cloud operations, upgrades, and best practices.\n• Plan, schedule, and implement maintenance activities and approved infrastructure & Cloud changes to ensure system reliability.\n• Leverage automation and management tools to monitor system performance and streamline infrastructure & Cloud operations.\n• Investigate and resolve operational issues, providing improvement recommendations to stakeholders and management.\n• Support virtual server lifecycle management, cloud architecture design, and infrastructure optimization.\n• Define technical requirements, system topology, and infrastructure architecture to align with business needs.\n• Evaluate vendor solutions and designs to ensure technical compliance and alignment with organizational standards.\n• Develop and manage infrastructure and Cloud budgets, covering modernization, operations, and maintenance initiatives.\n• Provide guidance on cloud architecture, design, and migration (SaaS, PaaS, IaaS), with a focus on virtualization and hybrid environments.\n• Maintain infrastructure Application system and Cloud journey roadmaps and ensure alignment with the organization’s strategic goals.\n• Enforce change and incident management processes, ensuring proper escalation and resolution.\n• Maintain accurate infrastructure Application and Cloud documentation, including SOPs, technical designs, and \"as-built\" records.\n• Monitor and report on key performance indicators (KPIs), system health, incidents, and outages to senior management.\n• Ensure seamless transition of infrastructure solutions to operations with full documentation and support readiness\n\nMonitoring and Reporting for Governance Oversight\nResponsibilities and Accountabilities:\n• Maintain a governance framework for infrastructure Application & Cloud environments that addresses specific risks and aligns with organizational objectives.\n• Lead regular governance reviews of technical infrastructure application & Cloud, integrating emerging security threats and industry best practices.\n• Support the creation and enforcement of information security policies, ensuring infrastructure application and Cloud conforms to architectural guidelines and risk mitigation strategies.\n• Coordinate risk management activities across infrastructure & Cloud, identifying enterprise risks and driving effective mitigation plans.\n• Monitor and analyze infrastructure application and Cloud alerts and events to ensure prompt incident detection, investigation, and resolution.\n• Manage availability and capacity of critical infrastructure services and Cloud to meet agreed service levels and performance goals.\n• Continuously evaluate and improve the control environment, leading corrective actions to enhance infrastructure security and operational resilience.\n• Ensure compliance with industry regulations, security standards, and corporate governance across all Infrastructure and Cloud domains.\n• Maintain and review control assessment processes to uphold standards and measure effectiveness consistently\n\nResponsibilities & Accountabilities (contd.)\n\r\n\nCloud & Infrastructure Lifecycle Management\nResponsibilities and Accountabilities:\n• Lead the installation and decommissioning of hardware and software systems, ensuring adherence to safety, quality, and compliance standards.\n• Manage project timelines and installation targets, coordinating activities and overseeing smooth handovers to clients or operations teams.\n• Perform thorough testing of systems using established procedures and diagnostic tools to verify functionality.\n• Diagnose and resolve hardware and software issues, collaborating with team members and external experts as needed.\n• Maintain detailed and accurate documentation of all setup and decommissioning activities, updating configuration management records accordingly.\n• Develop and implement standardized installation procedures, schedules, and best practices to enhance efficiency.\n• Mentor and guide operation team members, promoting resource optimization and continuous improvement in installation workflows.\n\nIncident Management and Problem management\nResponsibilities and Accountabilities:\n• Ensure incidents are managed promptly and in accordance with established procedures.\n• Prioritize, diagnose, and investigate incidents to identify root causes; escalate unresolved issues appropriately.\n• Facilitate recovery and document the resolution before formally closing incidents.\n• Contribute to testing and refining incident management processes for continuous improvement.\n• Initiate and track investigations into underlying problems affecting systems, processes, or services.\n• Identify and recommend effective fixes and preventive measures for recurring problems.\n• Collaborate with stakeholders to implement agreed-upon solutions and preventative actions.\n• Analyze incident and problem trends to enhance management processes and reduce future risks.\n\nProfessional Certifications\n\r\n\nPreferred -\n\nCertification -\n\n• Cloud Technologies ( such as Azure).\n• Cloud Automation (CloudFormation Templates, ARM Templates).\n• Identity & Federation Services.\n• Scripting Languages (PowerShell, Python, Shell, etc).\n• Microsoft Windows Server and Linux Server (OS).\n• DNS / DHCP / Group Policy.\n• Professional certifications in system architecture or cloud architecture such as AWS Certified Solutions Architect, Microsoft Certified: Azure Solutions Architect, or Google Cloud Certified - Professional Cloud Architect are desirable.\n• Certification from Microsoft (MCSE).\n• ITIL v4 Certification.\n• VMware Certified Professional – Cloud Management and Automation.\n• Microsoft Certified: Azure Fundamentals, Azure Administrator, or Azure Solutions Architect.\n\nQualifications\n\r\n\nBachelor’s Degree in Computer Science, Information Systems, Information Technology, or a field closely related to these subjects is required.\n\nPref - Master’s Degree in ICT, project management or business administration.\n\nExperience\n\r\n\n5 years relevant experience is required"
+  },
   {
    "id": "syscolabs:R277563",
    "source": "syscolabs",
@@ -331,7 +443,7 @@
    "category": "",
    "posted_date": "2026-12-17",
    "summary": "",
-   "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---DevOps_R277563",
+   "url": "https://wd5.myworkdaysite.com/en-US/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---DevOps_R277563",
    "first_seen": "2026-12-17T07:58:35Z",
    "description": "JOB DESCRIPTION\n\nIntern – DevOps\n\nThe Big Picture\n\nAbout Sysco LABS:\n\nSysco LABS is the Global In-House Center of Sysco Corporation (NYSE: SYY), the world’s largest foodservice company. Sysco ranks 55th in the Fortune 500 list and is the global leader in the trillion-dollar foodservice industry.\n\nSysco operates 333 distribution centers across 10 countries, with 75,000 colleagues serving approximately 670,000 customer locations, including restaurants, healthcare and educational facilities, lodging establishments, entertainment venues and more. For fiscal year 2026, which ended June 27, 2026, the company generated sales of more than $84 billion.\n\nSysco LABS Sri Lanka delivers the technology that powers Sysco’s end-to-end operations.\n\nSysco LABS’ enterprise technology is present in the end-to-end foodservice journey, enabling the sourcing of food products, merchandising, storage and warehouse operations, order placement and pricing algorithms, the delivery of food and supplies to Sysco’s global network and the in-restaurant dining experience of the end-customer.\n\nResponsibilities:\n\n• Assisting in implementing and improving CI/CD pipelines\n\n• Supporting the deployment and automation of cloud-based systems (AWS, GCP)\n\n• Learning and applying best practices for infrastructure as code and containerization\n\n• Helping monitor system performance and troubleshoot issues under guidance\n\n• Participating in team meetings and contributing to Agile delivery processes\n\n• Documenting processes, configurations, and improvements\n\n• Exploring AI-driven tools and automation opportunities as part of Sysco’s innovation initiatives\n\nRequirements:\n\n• Currently pursuing a Bachelor’s Degree in Computer Science, Information Technology, or a related field\n\n• A basic understanding of cloud computing concepts (AWS knowledge is a plus)\n\n• Familiarity with DevOps tools such as Git, Jenkins, terraform, Docker, or Kubernetes (academic or project experience acceptable)\n\n• Must possesses a keen interest in automation, scripting, and learning programming languages like Python or Groovy\n\n• Strong problem-solving skills and willingness to learn in a fast-paced environment\n\n• Good communication skills and the ability to work collaboratively in a team\n\nBenefits:\n\n• An attractive allowance \n\n• Paid birthday leave \n\n• Exposure to the corporate culture of a Fortune 100 company \n\n• An opportunity to work with and learn from industry specialists, and develop professionally in your chosen field \n\n• Opportunities to network and build lasting professional relationships \n\n• A progressive culture that promotes work-life harmony and personal development \n\n \n\n Sysco LABS is an Equal Opportunity Employer."
   },
@@ -451,12 +563,12 @@
    "description": "ROLE SUMMARY\nThe Category Manager – Technology acts as the Dubai-based procurement partner for the assigned technology scope, translating category strategy into sourcing plans and leading complex, high-value technology sourcing events and strategic supplier relationships. The role drives commercial outcomes, savings and category performance for Dubai-led activities while guiding and overseeing Egypt-led sourcing events, ensuring alignment with Group Procurement standards.\n\nROLE PROFILE\n\n• Partner with Technology, Digital and BU stakeholders to develop and implement category strategies across software, SaaS, cloud, infrastructure, cybersecurity, telecom and IT services.\n• Consolidate technology requirements into an annual sourcing plan, anticipate renewals and drive supplier, licence and contract consolidation through preferred suppliers and framework agreements.\n• Lead complex, high-value and strategic Dubai-led technology sourcing events, including RFPs, supplier evaluations, commercial negotiations and award recommendations.\n• Negotiate technology licensing, subscription and service agreements, ensuring competitive pricing, favourable commercial terms, robust SLAs and appropriate legal, security and data protection provisions.\n• Define sourcing delivery routes, provide category guidance and commercial targets for Egypt-led events, and review and endorse strategic technology sourcing recommendations in line with DoA.\n• Manage strategic technology suppliers, conduct QBRs, monitor supplier performance, drive corrective actions and identify opportunities for innovation, supplier resilience and risk mitigation.\n• Deliver Finance-validated savings on Dubai-led activities, monitor category performance, maintain accurate sourcing and contract data in Coupa, and ensure compliance with procurement policies and governance requirements.\n• Monitor technology market trends, vendor developments, pricing benchmarks and AI innovations while supporting Program LOTUS and the adoption of digital procurement solutions.\n\nREQUIREMENTS\n\n• Finance-validated savings, contract coverage in Coupa, timely renewals, supplier performance, stakeholder satisfaction, governance compliance and data accuracy.\n• Primarily focused on business partnering, category strategy and strategic supplier management, with over 90% of sourcing events executed by the Egypt & International Hub.\n• Strong expertise in IT procurement across software, SaaS, cloud, ERP, cybersecurity, infrastructure and managed services, including licensing, commercial negotiations, contracting and supplier performance management.\n• Strong communication, business acumen, strategic thinking, accountability, stakeholder management, decision-making, adaptability, innovation and change leadership.\n• Minimum 8 years of procurement or sourcing experience, including at least 5 years in IT/Technology procurement, with proven experience managing complex sourcing events and global technology vendors. Proficiency in Coupa, Oracle Fusion or SAP S/4HANA.\n• Bachelor's degree in a relevant discipline. CIPS or equivalent professional certification preferred, with software licensing or IT asset management qualifications considered an advantage.\n\nWHAT WE OFFER\n\n• At Majid Al Futtaim, we’re on a mission to create great moments, to spread happiness, to build, experiences that stay in our memories for a lifetime. We’re proud to say that over the past 27 years, we have built a reputation as a regional market leader in what we do. Join us!\n• Work in a friendly environment, where everyone shares positive vibes and excited about our future.\n• Work with over 45,000 diverse and talented colleagues, all guided by our Leadership Model."
   },
   {
-   "id": "g42:3578",
+   "id": "g42:3570",
    "source": "g42",
    "company": "G42 · Inception42",
    "via": "",
-   "title": "Manager - Training & AI Enablement",
-   "field": "Data & AI",
+   "title": "Principal Forward Deployed Engineer (Inception)",
+   "field": "Other IT",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "countries": [
@@ -466,12 +578,12 @@
     "Abu Dhabi, Abu Dhabi, United Arab Emirates"
    ],
    "workplace_type": "",
-   "category": "Sales & Business Development",
+   "category": "Information Technology Operations",
    "posted_date": "2026-12-16",
-   "summary": "We are seeking a Manager - Training & AI Enablement to lead the delivery of AI training and enablement programmes for government and enterprise clients. This role involves executive briefings, group workshops, and hands-on sessions in Arabic and English. Ideal candidates will have proven experience in AI training and strong facilitation skills.",
-   "url": "https://careers.g42.ai/global/en/job/3578",
+   "summary": "We are seeking a Principal Forward Deployed Engineer to drive the development and deployment of AI-powered investment solutions. You will collaborate with cross-functional teams, translate complex business problems into actionable software, and ensure robust, secure production systems. Ideal candidates bring extensive software engineering experience and deep expertise in AI, infrastructure, and investment management.",
+   "url": "https://careers.g42.ai/global/en/job/3570",
    "first_seen": "2026-12-16T13:04:51Z",
-   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nOwn the delivery of AI training and enablement programs that turn AI understanding into practical use. You will lead executive briefings, group workshops and hands-on sessions in Arabic and English for government and enterprise clients, while building the skills needed to adopt Inception42 products. The role combines confident facilitation, sound stakeholder judgment and end-to-end program delivery, including product training.\n\nResponsibilities:\n\r\n\n• Deliver executive, group and hands-on AI sessions independently in Arabic and English, adapting the content and facilitation style to senior leaders, business users and technical audiences.\n• Lead training across AI fluency, agentic AI, responsible AI and governance, using practical demonstrations and exercises that connect the technology to participants’ work.\n• Manage enablement programs from scoping to completion, aligning program objectives, delivery plans, budgets, schedules, risks, vendors, stakeholders and follow-up activities, tracking milestones against plan and escalating issues to senior sponsors.\n• Build trusted relationships with senior government and enterprise stakeholders; clarify expectations, manage sensitive discussions and resolve delivery issues with confidence and discretion.\n• Write, design and maintain bilingual learning materials, demonstrations, facilitator guides and assessments in professional Arabic and English, with product and subject-matter experts, keeping them accurate as capabilities evolve.\n• Deliver client training for Inception42 products and run adoption reviews that identify barriers to sustained usage after go-live.\n• Measure learning outcomes, participant feedback and product adoption with delivery and product teams; use the findings to improve programs and report progress to stakeholders.\n\nCoach enablement associates through co-facilitation, delivery feedback and readiness assessments, establishing a consistent standard for independent training delivery.\n\nQualifications:\n\r\n\n• Professional fluency in Arabic and English, written and spoken, is mandatory, with the ability to deliver training, present complex ideas and facilitate senior stakeholder discussions in both languages.\n• Proven experience designing and delivering engaging training, workshops and presentations, including hands-on learning and facilitation with senior government audiences.\n• Strong practical knowledge of AI, generative AI tools and agent platforms, with the ability to demonstrate use cases, explain limitations and teach responsible use clearly.\n• Experience leading projects or programs end to end, coordinating multiple stakeholders and managing scope, budget, schedules, risks, dependencies and delivery commitments across concurrent training programs and product rollouts.\n• Excellent presentation, communication and interpersonal skills, with the judgment and composure to handle challenging questions, competing expectations and high-stakes audiences.\n• Ability to translate technical concepts into clear, audience-appropriate learning materials and build working knowledge of evolving AI products and platforms.\n• Evidence of improving training effectiveness or user adoption through feedback, assessment and structured follow-up.\n\nNice to Have\n\n• PMP or an equivalent project or program management qualification.\n• Experience with AI product enablement, academy delivery, learner certification or coaching other trainers.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are seeking an exceptional Forward Deployed Engineer to build and ship AI-powered products directly alongside our investment and corporate teams. This is a deliberately broad profile: you will move fluently across frontend, backend, data, infrastructure and applied AI, owning outcomes end to end, from a whiteboard session with a deal team to a hardened, secured service running in production.\n\nForward deployed means exactly that you will spend significant time embedded with the people who use what you build, investment professionals, portfolio managers, risk, finance and legal, translating ambiguous, high-stakes problems into working software in days and weeks, then hardening what proves its value into durable platform capabilities.\n\nResponsibilities:\n\r\n\nOur Tech Stack:\n\n• Languages: Python (advanced), C# .Net, TypeScript/JavaScript (advanced), SQL\n• Frontend: React / Next.js, design systems, data visualisation (D3, Recharts/ECharts)\n• Backend: FastAPI, REST and GraphQL, event-driven and service-oriented architectures\n• AI: LLM application engineering, RAG, vector databases, agentic systems, tool calling and MCP, evaluation harnesses and guardrails\n• Data: Snowflake, Oracle, PostgreSQL, Airflow, Azure Data Factory, lakehouse patterns\n• Infra & DevOps: Docker, Kubernetes (AKS), Terraform/Bicep, CI/CD (Azure DevOps, GitHub Actions), OpenTelemetry, Grafana\n• Cloud: Azure (AKS, Functions, Azure OpenAI, AI Search, Document Intelligence, Entra ID, Key Vault)\n• Security: OAuth2/OIDC, RBAC and row-level entitlements, secrets management, data residency, audit and lineage\n\nKey Responsibilities:\n\n• Embed directly with investment, portfolio, risk and corporate teams to understand workflows and decision points first-hand, and translate ambiguous business problems into concrete solutions\n• Run rapid discovery and prototyping cycles, delivering working software early and continuously iterating based on real user feedback. ● Strong hands-on coding skills, including the ability to leverage AI for rapid development and prototyping, are essential.\n• Own complete vertical slices: data ingestion and modelling, backend services and APIs, AI orchestration, frontend experience, deployment and operations\n• Design and build production-grade AI features. RAG over structured and unstructured investment data, agentic workflows, document intelligence, AI-generated analytics\n• Build intuitive, information-dense interfaces for investment professionals, including analytical grids, visualisations and human-in-the-loop review flows\n• Deploy and operate workloads on Kubernetes and Azure PaaS; define infrastructure as code, automated CI/CD, and instrumentation for logging, tracing, evaluation and cost\n• Apply enterprise security, entitlement and data-governance standards appropriate to a regulated, highly confidential investment environment\n• Uphold engineering standards across testing, architecture and responsible AI evaluation, and mentor other engineers\n\nQualifications:\n\r\n\nCore Skills Required:\n\n• 8+ years of professional software engineering, with a track record of shipping production systems that real users depend on\n• Genuine full-stack depth: advanced Python, C# and TypeScript, able to own both a performant backend service and a polished, production-quality frontend\n• Applied AI engineering: hands-on experience shipping LLM-based products (RAG, embeddings and vector search, agentic workflows, evaluation and guardrails)\n• Infrastructure ownership: containerisation, Kubernetes, IaC, CI/CD, observability, you deploy and operate what you build\n• Advanced SQL and strong data modelling instincts; comfort with both structured data and messy, unstructured documents\n• Strong cloud experience, especially with Azure (AKS is a must)\n• Clean architecture and engineering rigour: testing, design patterns, maintainability, and the judgement to know when a prototype must be rebuilt properly\n• Outstanding communication skills and autonomy: able to extract requirements from a vague conversation with a senior stakeholder and operate under shifting priorities\n• The ability to work effectively under pressure and adapt flexibly to changing priorities and circumstances is essential\n\nInvestment Management Domain Experience:\n\n• Direct experience in investment management: asset management, sovereign wealth, private equity, private credit, venture capital or institutional investing, or in fintech, investment banking or capital markets technology\n• Working understanding of the investment lifecycle: origination and deal pipeline, due diligence, investment committee process, portfolio monitoring, valuations and exit\n• Familiarity with investment data domains: fund performance and IRR/MOIC, NAV and valuations, capital calls and distributions, cap tables, exposure and benchmark reporting\n• Understanding of the confidentiality, entitlement, audit and regulatory expectations of financial institutions\n\nNice to Have Experience:\n\n• Prior forward-deployed, solutions-engineering or founding-engineer experience at an AI or enterprise software company\n• Experience at a high-growth startup as well as a large regulated enterprise, and the judgement to know which mode a problem calls for Document parsing at scale (financial reports, contracts, IC memos, filings); LLM evaluation frameworks and cost/latency optimisation\n• Streaming systems (Kafka, Event Hubs); data lakehouse architectures; Snowflake and Oracle at enterprise scale\n• Experience in the UAE or wider GCC, or working across distributed international teams\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
    "id": "g42:3577",
@@ -520,12 +632,12 @@
    "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are seeking an experienced hands-on Applied AI & Software Architect to define and deliver the technical architecture of an AI-driven investment platform. You will set the target-state design across data, applications, AI and cloud infrastructure, while working directly with engineering teams to build and productionise solutions. This is a hands-on engineering architecture role, not a slide-deck role. You will write production-quality code, build prototypes and vertical slices, review code, debug complex technical issues and validate architectural patterns yourself. You should be comfortable taking an ambiguous problem from architecture through implementation and into production.\n\nResponsibilities:\n\r\n\nOur Tech Stack:\n\n• Own end-to-end architecture and implementation approach for AI, data and application initiatives, from current-state assessment through production delivery\n• Build working prototypes, reference implementations and vertical slices, particularly for LLM/RAG applications, agentic workflows, APIs, data pipelines and cloud services\n• Write production-quality code, primarily in Python and Typescript, and contribute directly to implementation where required\n• Define reference architectures, reusable patterns and technical standards\n• Translate investment, portfolio, risk, finance and corporate requirements into implementable technical solutions\n• Lead build-vs-buy and technology evaluations, using hands-on POCs to validate critical assumptions\n• Design production-grade AI architectures covering RAG, retrieval, evaluation, guardrails, agents, tool calling, observability and cost/latency optimisation\n• Own integration architecture and troubleshoot complex integration and distributed-system issues\n• Own non-functional requirements including security, entitlements, resilience, scalability, performance, data residency and cost, and validate them through implementation and testing\n• Work directly with engineers on complex technical problems, code reviews and implementation decisions\n• Produce architecture documentation and ADRs that support delivery rather than replace it\n• Mentor engineers and raise engineering and architectural standards across the technology group\n\nKey Responsibilities:\n\n• Own the end-to-end solution architecture for AI, data and application initiatives across the investment platform, from current-state assessment to target-state design\n• Define reference architectures, design patterns and technical standards that delivery teams can adopt directly, covering AI and RAG systems, data pipelines, integration, security and deployment\n• Translate business objectives from investment, portfolio, risk, finance and corporate teams into architecture that is genuinely implementable within real constraints\n• Lead build-versus-buy assessments and vendor and technology evaluations, including proof-of-concept work, commercial trade-offs and total cost of ownership analysis\n• Design AI architectures fit for a regulated environment: model selection, retrieval strategy, evaluation and guardrails, human-in-the-loop controls and auditabilityDesign the integration architecture across internal systems, third-party platforms, market and private-markets data providers, and document repositories\n• Own non-functional requirements end to end, security, entitlements, resilience, scalability, performance, data residency and regulatory alignment, and validate that delivered systems meet them\n• Stay hands-on: build prototypes, review code and designs, and resolve escalated technical problems alongside engineering teams Produce clear architecture documentation, decision records and diagrams, and communicate designs credibly to both engineers and senior non-technical stakeholders\n• Mentor engineers and raise architectural judgement across the wider technology group\n\nQualifications:\n\r\n\nCore Skills Required:\n\n• 10+ years of software engineering and architecture experience, with substantial recent hands-on development experience\n• Proven track record of personally delivering production systems, not only designing them\n• Strong Python and SQL, with practical experience across backend, frontend, data and infrastructure\n• Production experience designing and building LLM/RAG systems, agentic workflows, evaluation, guardrails and AI integrations\n• Strong cloud architecture experience, ideally Azure, including networking, identity, security and cost\n• Strong data architecture experience across modelling, lakehouse/warehouse, integration, quality and governance\n• Security and compliance experience in regulated or data-sensitive environments\n• Ability to take a problem from design → code → deployment → production, while still operating effectively at architecture level\n• Strong communication and influence across engineers, vendors and senior stakeholders\n\nNice to Have Experience:\n\n• Background in asset management, sovereign wealth, private equity, private credit, banking, fintech or capital markets technology\n• Familiarity with investment data domains, deal pipelines, portfolio monitoring, capital calls and distributions\n• Experience establishing an architecture practice, design authority or engineering standards from an early stage\n• Document parsing at scale (financial reports, contracts, IC memos, filings) and unstructured data architecture\n• Streaming and real-time architectures (Kafka, Event Hubs); Snowflake and Oracle at enterprise scale\n• Relevant cloud or architecture certifications (Azure Solutions Architect Expert, TOGAF or equivalent)\n• Experience in the UAE or wider Gulf region, or working across distributed international teams\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
-   "id": "g42:3570",
+   "id": "g42:3578",
    "source": "g42",
    "company": "G42 · Inception42",
    "via": "",
-   "title": "Principal Forward Deployed Engineer (Inception)",
-   "field": "Other IT",
+   "title": "Manager - Training & AI Enablement",
+   "field": "Data & AI",
    "country_code": "AE",
    "country": "United Arab Emirates",
    "countries": [
@@ -535,12 +647,12 @@
     "Abu Dhabi, Abu Dhabi, United Arab Emirates"
    ],
    "workplace_type": "",
-   "category": "Information Technology Operations",
+   "category": "Sales & Business Development",
    "posted_date": "2026-12-16",
-   "summary": "We are seeking a Principal Forward Deployed Engineer to drive the development and deployment of AI-powered investment solutions. You will collaborate with cross-functional teams, translate complex business problems into actionable software, and ensure robust, secure production systems. Ideal candidates bring extensive software engineering experience and deep expertise in AI, infrastructure, and investment management.",
-   "url": "https://careers.g42.ai/global/en/job/3570",
+   "summary": "We are seeking a Manager - Training & AI Enablement to lead the delivery of AI training and enablement programmes for government and enterprise clients. This role involves executive briefings, group workshops, and hands-on sessions in Arabic and English. Ideal candidates will have proven experience in AI training and strong facilitation skills.",
+   "url": "https://careers.g42.ai/global/en/job/3578",
    "first_seen": "2026-12-16T13:04:51Z",
-   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are seeking an exceptional Forward Deployed Engineer to build and ship AI-powered products directly alongside our investment and corporate teams. This is a deliberately broad profile: you will move fluently across frontend, backend, data, infrastructure and applied AI, owning outcomes end to end, from a whiteboard session with a deal team to a hardened, secured service running in production.\n\nForward deployed means exactly that you will spend significant time embedded with the people who use what you build, investment professionals, portfolio managers, risk, finance and legal, translating ambiguous, high-stakes problems into working software in days and weeks, then hardening what proves its value into durable platform capabilities.\n\nResponsibilities:\n\r\n\nOur Tech Stack:\n\n• Languages: Python (advanced), C# .Net, TypeScript/JavaScript (advanced), SQL\n• Frontend: React / Next.js, design systems, data visualisation (D3, Recharts/ECharts)\n• Backend: FastAPI, REST and GraphQL, event-driven and service-oriented architectures\n• AI: LLM application engineering, RAG, vector databases, agentic systems, tool calling and MCP, evaluation harnesses and guardrails\n• Data: Snowflake, Oracle, PostgreSQL, Airflow, Azure Data Factory, lakehouse patterns\n• Infra & DevOps: Docker, Kubernetes (AKS), Terraform/Bicep, CI/CD (Azure DevOps, GitHub Actions), OpenTelemetry, Grafana\n• Cloud: Azure (AKS, Functions, Azure OpenAI, AI Search, Document Intelligence, Entra ID, Key Vault)\n• Security: OAuth2/OIDC, RBAC and row-level entitlements, secrets management, data residency, audit and lineage\n\nKey Responsibilities:\n\n• Embed directly with investment, portfolio, risk and corporate teams to understand workflows and decision points first-hand, and translate ambiguous business problems into concrete solutions\n• Run rapid discovery and prototyping cycles, delivering working software early and continuously iterating based on real user feedback. ● Strong hands-on coding skills, including the ability to leverage AI for rapid development and prototyping, are essential.\n• Own complete vertical slices: data ingestion and modelling, backend services and APIs, AI orchestration, frontend experience, deployment and operations\n• Design and build production-grade AI features. RAG over structured and unstructured investment data, agentic workflows, document intelligence, AI-generated analytics\n• Build intuitive, information-dense interfaces for investment professionals, including analytical grids, visualisations and human-in-the-loop review flows\n• Deploy and operate workloads on Kubernetes and Azure PaaS; define infrastructure as code, automated CI/CD, and instrumentation for logging, tracing, evaluation and cost\n• Apply enterprise security, entitlement and data-governance standards appropriate to a regulated, highly confidential investment environment\n• Uphold engineering standards across testing, architecture and responsible AI evaluation, and mentor other engineers\n\nQualifications:\n\r\n\nCore Skills Required:\n\n• 8+ years of professional software engineering, with a track record of shipping production systems that real users depend on\n• Genuine full-stack depth: advanced Python, C# and TypeScript, able to own both a performant backend service and a polished, production-quality frontend\n• Applied AI engineering: hands-on experience shipping LLM-based products (RAG, embeddings and vector search, agentic workflows, evaluation and guardrails)\n• Infrastructure ownership: containerisation, Kubernetes, IaC, CI/CD, observability, you deploy and operate what you build\n• Advanced SQL and strong data modelling instincts; comfort with both structured data and messy, unstructured documents\n• Strong cloud experience, especially with Azure (AKS is a must)\n• Clean architecture and engineering rigour: testing, design patterns, maintainability, and the judgement to know when a prototype must be rebuilt properly\n• Outstanding communication skills and autonomy: able to extract requirements from a vague conversation with a senior stakeholder and operate under shifting priorities\n• The ability to work effectively under pressure and adapt flexibly to changing priorities and circumstances is essential\n\nInvestment Management Domain Experience:\n\n• Direct experience in investment management: asset management, sovereign wealth, private equity, private credit, venture capital or institutional investing, or in fintech, investment banking or capital markets technology\n• Working understanding of the investment lifecycle: origination and deal pipeline, due diligence, investment committee process, portfolio monitoring, valuations and exit\n• Familiarity with investment data domains: fund performance and IRR/MOIC, NAV and valuations, capital calls and distributions, cap tables, exposure and benchmark reporting\n• Understanding of the confidentiality, entitlement, audit and regulatory expectations of financial institutions\n\nNice to Have Experience:\n\n• Prior forward-deployed, solutions-engineering or founding-engineer experience at an AI or enterprise software company\n• Experience at a high-growth startup as well as a large regulated enterprise, and the judgement to know which mode a problem calls for Document parsing at scale (financial reports, contracts, IC memos, filings); LLM evaluation frameworks and cost/latency optimisation\n• Streaming systems (Kafka, Event Hubs); data lakehouse architectures; Snowflake and Oracle at enterprise scale\n• Experience in the UAE or wider GCC, or working across distributed international teams\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nOwn the delivery of AI training and enablement programs that turn AI understanding into practical use. You will lead executive briefings, group workshops and hands-on sessions in Arabic and English for government and enterprise clients, while building the skills needed to adopt Inception42 products. The role combines confident facilitation, sound stakeholder judgment and end-to-end program delivery, including product training.\n\nResponsibilities:\n\r\n\n• Deliver executive, group and hands-on AI sessions independently in Arabic and English, adapting the content and facilitation style to senior leaders, business users and technical audiences.\n• Lead training across AI fluency, agentic AI, responsible AI and governance, using practical demonstrations and exercises that connect the technology to participants’ work.\n• Manage enablement programs from scoping to completion, aligning program objectives, delivery plans, budgets, schedules, risks, vendors, stakeholders and follow-up activities, tracking milestones against plan and escalating issues to senior sponsors.\n• Build trusted relationships with senior government and enterprise stakeholders; clarify expectations, manage sensitive discussions and resolve delivery issues with confidence and discretion.\n• Write, design and maintain bilingual learning materials, demonstrations, facilitator guides and assessments in professional Arabic and English, with product and subject-matter experts, keeping them accurate as capabilities evolve.\n• Deliver client training for Inception42 products and run adoption reviews that identify barriers to sustained usage after go-live.\n• Measure learning outcomes, participant feedback and product adoption with delivery and product teams; use the findings to improve programs and report progress to stakeholders.\n\nCoach enablement associates through co-facilitation, delivery feedback and readiness assessments, establishing a consistent standard for independent training delivery.\n\nQualifications:\n\r\n\n• Professional fluency in Arabic and English, written and spoken, is mandatory, with the ability to deliver training, present complex ideas and facilitate senior stakeholder discussions in both languages.\n• Proven experience designing and delivering engaging training, workshops and presentations, including hands-on learning and facilitation with senior government audiences.\n• Strong practical knowledge of AI, generative AI tools and agent platforms, with the ability to demonstrate use cases, explain limitations and teach responsible use clearly.\n• Experience leading projects or programs end to end, coordinating multiple stakeholders and managing scope, budget, schedules, risks, dependencies and delivery commitments across concurrent training programs and product rollouts.\n• Excellent presentation, communication and interpersonal skills, with the judgment and composure to handle challenging questions, competing expectations and high-stakes audiences.\n• Ability to translate technical concepts into clear, audience-appropriate learning materials and build working knowledge of evolving AI products and platforms.\n• Evidence of improving training effectiveness or user adoption through feedback, assessment and structured follow-up.\n\nNice to Have\n\n• PMP or an equivalent project or program management qualification.\n• Experience with AI product enablement, academy delivery, learner certification or coaching other trainers.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
    "id": "ifs:744000167366909",
@@ -1416,29 +1528,6 @@
    "description": "ABOUT EDGE\n\r\n\nAt EDGE bold ideas are engineered into technologies that protect, improve and save lives.\n\nHeadquartered in the United Arab Emirates, EDGE is a leading advanced technology group working at the forefront of defence and emerging technologies. Spanning more than 35 specialised companies and multiple centres of excellence, we are purpose-built to move fast. Free from heavy legacy processes, we give our people the autonomy, accountability, and agility to bring breakthrough technologies from concept to reality.\n\nBased in Abu Dhabi, a globally connected hub at the crossroads of Europe, Asia, Africa, and the Middle East, EDGE is home to a truly multicultural community where bold ideas thrive, and the future is shaped.\n\nTogether, we are shaping the future.\n\nABOUT THE ROLE\n\r\n\nBEACON RED is seeking a Security Researcher to support the assessment of embedded systems, firmware, hardware, and software solutions. In this role, you will conduct hands-on security testing, vulnerability analysis, reverse engineering, and attack-based assessments to identify security weaknesses and evaluate potential risks. Working closely with senior researchers, you will contribute to security evaluations, analyze and document technical findings, and support the development of practical, risk-based recommendations to enhance the security posture of assessed systems.\n\nRESPONSIBILITIES\n\r\n\n• Analyze products, firmware, hardware components, interfaces, and technical documentation to identify attack surfaces and potential security risks.\n\n• Perform security testing activities including vulnerability assessments, firmware analysis, reverse engineering, fuzzing, logical attacks, debug interface testing, cryptographic testing, and hardware security assessments.\n\n• Collect, review, and analyze technical evidence such as logs, traces, binaries, signal captures, measurement data, and test outputs.\n\n• Document findings, vulnerabilities, and test results in clear, structured technical reports.\n\n• Maintain accurate records of testing activities, tools, configurations, evidence, and results to ensure full traceability.\n\n• Follow established procedures, quality requirements, information security controls, and applicable cybersecurity standards.\n\n• Support the planning, execution, and delivery of security evaluation projects.\n\n• Contribute to the development and improvement of testing methodologies, scripts, tools, and reusable procedures.\n\n• Participate in technical reviews, knowledge-sharing activities, and continuous improvement initiatives.\n\n• Stay informed of emerging threats, vulnerabilities, attack techniques, and cybersecurity research trends relevant to product security testing.\n\nBASIC QUALIFICATIONS\n\r\n\n• Bachelor’s degree in Computer Engineering, Information Security, Cybersecurity, or a related field.\n\n• Minimum 5 years of experience in cybersecurity evaluation, penetration testing, vulnerability research, software security assessment, hardware security testing, embedded systems security, reverse engineering, or secure product development.\n\n• Hands-on experience in one or more areas including firmware analysis, fuzzing, logical attack testing, exploit development, debug interface testing, Side-Channel Analysis (SCA), Fault Injection (FI), cryptographic implementation testing, and embedded device security testing.\n\n• Good understanding of cybersecurity standards, testing methodologies, vulnerability assessment, and penetration testing practices.\n\n• Awareness of ISO/IEC 17025 and security evaluation processes.\n\n• Good knowledge of the English language.\n\n• Relevant certifications, training, or equivalent practical experience such as CEH, OSCP, hardware security, embedded systems security, reverse engineering, or SCA/FI\n\nPREFERRED QUALIFICATIONS\n\r\n\n• Master’s degree in Cybersecurity, Applied Cryptography, or a related field.\n\n• ISO/IEC 17025 Internal Auditor certification.\n\n• Professional certifications such as CISSP, CISA, GPEN, GWAPT, or equivalent.\n\n• Specialized training in cryptography, hardware security, or security evaluation.\n\nWHY CHOOSE EDGE\n\r\n\nLaunched in November 2019, the UAE's EDGE is one of the world's leading advanced technology groups, established to develop agile, bold and disruptive solutions for defence and beyond, and to be a catalyst for change and transformation. It is dedicated to bringing breakthrough innovations, products, and services to market with greater speed and efficiency, to position the UAE as a leading global hub for future industries, and to creating clear paths within the sector for the next generation of highly skilled talent to thrive.\n\nAt EDGE, the real investment goes beyond compensation. Through our dedicated learning academy and digital learning platforms, employees have access to extensive opportunities to develop new skills, deepen their expertise, and advance their careers. Combined with the freedom to innovate, strong career support, and the opportunity to collaborate with world-class talent from across the globe, EDGE is a place where you can continue to grow, keep learning, and turn ambitious ideas into meaningful outcomes.\n\nWorking at EDGE also comes with a package that genuinely reflects how much we value our people. Salaries are highly competitive and tax-free and, depending on your role and seniority, benefits can include family visas, annual flight tickets, medical insurance for you and your dependents, and education allowances for your children.\n\nCANDIDATE PRIVACY & EQUAL OPPORTUNITY STATEMENT\n\r\n\nIf you feel your skills, experience and potential are a strong match for a role, we encourage you to apply even if you don’t meet every requirement. We are genuinely interested in what you can bring to EDGE.\n\nAny information you share as part of your EDGE candidate profile or job application will be handled in accordance with applicable data protection and privacy regulations.\n\nEDGE is an equal opportunity employer committed to building a diverse, inclusive, and high-performing workforce. We believe every individual deserves to be treated with fairness, respect and dignity, and our employment decisions reflect that. We do not discriminate based on race, colour, nationality, ethnicity, religion, gender, marital status, age, disability, pregnancy or parental status, or any other characteristic protected by applicable law.\n\nAs a global organisation, effective collaboration across international teams is central to how we work, so English proficiency is required for all roles unless otherwise stated in the job posting.\n\nPlease note that EDGE does not accept unsolicited resumes from recruitment agencies. Any resumes in the absence of a formally executed agreement in place will be deemed the property of EDGE, and no placement fees or compensation will be payable in respect of such submissions."
   },
   {
-   "id": "g42:3383",
-   "source": "g42",
-   "company": "G42 · Inception42",
-   "via": "",
-   "title": "Principal Software Engineer",
-   "field": "Software Development",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "Information Technology Operations",
-   "posted_date": "2026-09-22",
-   "summary": "Seeking a Principal Software Engineer to lead technical strategy and architecture for web-scale platforms. Drive system-level design, enforce best practices, and mentor senior engineers. Ideal for experienced professionals with strong full stack and platform engineering expertise.",
-   "url": "https://careers.g42.ai/global/en/job/3383",
-   "first_seen": "2026-12-14T16:44:20Z",
-   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are seeking a highly accomplished Principal Software Engineer to lead end-to-end technical strategy, architecture, and execution across web-scale, platforms. This individual will be instrumental in defining system-level patterns, enforcing engineering best practices, and mentoring senior engineers within a fast-paced, agile environment. Will be leading our critical components of our AI platform and provide technical leadership across projects.\n\nResponsibilities:\n\r\n\n• Architect and build scalable platform systems (frontend platforms, backend services, and shared infrastructure)\n• Develop reusable UI frameworks, design systems, and component libraries\n• Design and maintain platform APIs and shared services used across multiple products\n• Establish and drive platform engineering best practices (modularity, observability, reliability, and security)\n• Build and optimize CI/CD pipelines, internal developer platforms, and automation tooling\n• Improve developer experience (DevEx) by reducing friction in development, testing, and deployment\n• Ensure high availability, performance, and scalability across distributed systems\n• Mentor engineers and guide teams in adopting platform capabilities effectively\n\nQualifications:\n\r\n\nTo qualify for the role, you must have\n\n• 12–15+ years of experience in software engineering with strong full stack and platform engineering expertise\n• Strong experience building shared platforms, frameworks, or internal tooling\n• Proficiency in front-end technologies (React, Angular) and modern JavaScript/TypeScript\n• Strong backend experience (Node.js, Python, or Go) with API and service design at scale\n• Deep understanding of distributed systems, microservices, and platform architectures\n• Experience with API design (REST/gRPC), service contracts, and versioning strategies\n• Strong experience with cloud platforms (AWS, Azure) and platform-native services\n• Hands-on experience with Docker, Kubernetes, and orchestration at scale\n• Experience with observability tools (monitoring, logging, tracing) is a plus\n\nAI & Agentic Systems Expertise:\n\n• Experience designing and building AI agent workflows and orchestration systems\n• Familiarity with LLM-based applications, prompt design, and tool-augmented agents\n• Experience integrating AI agents with APIs, services, and enterprise workflows\n• Understanding of agent frameworks (e.g., LangChain, Semantic Kernel, or similar)\n• Experience with multi-agent systems, task planning, and workflow automation\n• Knowledge of evaluation, guardrails, and reliability patterns for AI systems\n• Exposure to RAG pipelines, vector databases, and context management is a plus\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
-  },
-  {
    "id": "g42:3388",
    "source": "g42",
    "company": "G42 · Inception42",
@@ -1460,6 +1549,29 @@
    "url": "https://careers.g42.ai/global/en/job/3388",
    "first_seen": "2026-12-14T16:44:20Z",
    "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nAs Principal Frontend Engineer at Inception42, you will set technical direction for the frontend systems behind production AI products and platforms. You will remain hands-on while defining architecture, strengthening design systems, improving performance and reliability, and raising engineering standards across teams. The role works closely with Product, Design, Backend, AI/ML, Security, and Platform Engineering to turn complex capabilities into clear, scalable user experiences.\n\nResponsibilities:\n\r\n\n• Define and evolve frontend architecture across web applications, shared platforms, design systems, and backend-for-frontend integrations.\n• Design and ship production-grade frontend systems using TypeScript, React, Next.js, and modern browser technologies.\n• Establish patterns for modularity, state management, data fetching, routing, error handling, and component composition.\n• Build and scale reusable component libraries and design systems that improve product consistency, accessibility, and delivery speed.\n• Drive performance engineering across rendering, Core Web Vitals, profiling, code splitting, caching, and bundle optimization.\n• Guide integration with REST APIs, GraphQL, WebSockets, server-sent events, and event-driven backend services.\n• Define frontend testing strategy across unit, integration, component, end-to-end, and visual regression coverage.\n• Improve frontend observability, reliability, and operational readiness through meaningful telemetry, error monitoring, and service-level thinking.\n• Embed secure development practices across authentication, authorization, dependency management, browser security, and API consumption.\n• Strengthen CI/CD and release workflows for frontend applications, including automated quality gates and repeatable deployment patterns.\n• Lead architecture reviews, code reviews, and technical design discussions; mentor senior engineers and grow frontend technical leadership.\n• Collaborate closely with Product and Design to make pragmatic technical decisions that improve customer outcomes without compromising long-term maintainability.\n• Evaluate new frontend frameworks, AI-assisted engineering tools, and AI-powered interaction patterns when they offer credible product or engineering value.\n\nQualifications:\n\r\n\n• Strong frontend engineering fundamentals across JavaScript, TypeScript, HTML, CSS, browser behavior, accessibility, and responsive application design.\n• Experience shipping and operating complex production applications with React and Next.js; exposure to Angular or comparable frameworks is valuable.\n• Demonstrated ability to make architecture decisions across large frontend codebases, shared libraries, and multi-team delivery environments.\n• Practical experience building design systems and reusable component libraries with clear APIs, documentation, and governance.\n• Strong understanding of SSR, SSG, client rendering, hydration, caching, performance profiling, and Core Web Vitals.\n• Experience with state-management patterns and integration across REST, GraphQL, WebSockets, or event-driven services.\n• A disciplined approach to automated testing using tools such as Jest, React Testing Library, Playwright, or Cypress.\n• Sound judgment across security, reliability, maintainability, developer experience, and delivery speed.\n• Strong debugging and communication skills, with the ability to lead through ambiguity and align engineers across functions.\n• An ownership mindset and a track record of raising technical standards through design, implementation, review, and mentorship.\n\nNice to Have\n\n• Experience with Vue.js, micro frontends, Module Federation, progressive web applications, or multi-tenant frontend platforms.\n• Exposure to backend-for-frontend services, Node.js, cloud-native infrastructure, containers, or Kubernetes-based delivery environments.\n• Experience building high-traffic, regulated, or high-availability enterprise applications.\n• Exposure to AI-powered user experiences, LLM integrations, streaming interfaces, or human-in-the-loop workflows.\n• Open-source contributions, published technical work, or experience leading frontend engineering communities.\n\nInception42 is building AI systems designed for practical deployment at scale — across industries, infrastructure, and national-level initiatives.\n\nIf you want to work close to both advanced AI capability and real-world execution, we’d like to hear from you.\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
+  },
+  {
+   "id": "g42:3383",
+   "source": "g42",
+   "company": "G42 · Inception42",
+   "via": "",
+   "title": "Principal Software Engineer",
+   "field": "Software Development",
+   "country_code": "AE",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "locations": [
+    "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+   ],
+   "workplace_type": "",
+   "category": "Information Technology Operations",
+   "posted_date": "2026-09-22",
+   "summary": "Seeking a Principal Software Engineer to lead technical strategy and architecture for web-scale platforms. Drive system-level design, enforce best practices, and mentor senior engineers. Ideal for experienced professionals with strong full stack and platform engineering expertise.",
+   "url": "https://careers.g42.ai/global/en/job/3383",
+   "first_seen": "2026-12-14T16:44:20Z",
+   "description": "Inception42, a G42 company, is the region’s leading innovator of AI-powered domain-specific as well as industry-agnostic products, built on a rich heritage of research and development. Within the G42 ecosystem, Inception functions as the core intelligence layer – transforming data and compute infrastructure into real-world, applied AI solutions. Beyond its commercial endeavors, Inception is committed to creating positive societal impact. For more information, please visit www.inception42.ai\n\nOverview:\n\r\n\nWe are seeking a highly accomplished Principal Software Engineer to lead end-to-end technical strategy, architecture, and execution across web-scale, platforms. This individual will be instrumental in defining system-level patterns, enforcing engineering best practices, and mentoring senior engineers within a fast-paced, agile environment. Will be leading our critical components of our AI platform and provide technical leadership across projects.\n\nResponsibilities:\n\r\n\n• Architect and build scalable platform systems (frontend platforms, backend services, and shared infrastructure)\n• Develop reusable UI frameworks, design systems, and component libraries\n• Design and maintain platform APIs and shared services used across multiple products\n• Establish and drive platform engineering best practices (modularity, observability, reliability, and security)\n• Build and optimize CI/CD pipelines, internal developer platforms, and automation tooling\n• Improve developer experience (DevEx) by reducing friction in development, testing, and deployment\n• Ensure high availability, performance, and scalability across distributed systems\n• Mentor engineers and guide teams in adopting platform capabilities effectively\n\nQualifications:\n\r\n\nTo qualify for the role, you must have\n\n• 12–15+ years of experience in software engineering with strong full stack and platform engineering expertise\n• Strong experience building shared platforms, frameworks, or internal tooling\n• Proficiency in front-end technologies (React, Angular) and modern JavaScript/TypeScript\n• Strong backend experience (Node.js, Python, or Go) with API and service design at scale\n• Deep understanding of distributed systems, microservices, and platform architectures\n• Experience with API design (REST/gRPC), service contracts, and versioning strategies\n• Strong experience with cloud platforms (AWS, Azure) and platform-native services\n• Hands-on experience with Docker, Kubernetes, and orchestration at scale\n• Experience with observability tools (monitoring, logging, tracing) is a plus\n\nAI & Agentic Systems Expertise:\n\n• Experience designing and building AI agent workflows and orchestration systems\n• Familiarity with LLM-based applications, prompt design, and tool-augmented agents\n• Experience integrating AI agents with APIs, services, and enterprise workflows\n• Understanding of agent frameworks (e.g., LangChain, Semantic Kernel, or similar)\n• Experience with multi-agent systems, task planning, and workflow automation\n• Knowledge of evaluation, guardrails, and reliability patterns for AI systems\n• Exposure to RAG pipelines, vector databases, and context management is a plus\n\nWhat We Look For\n\nIf you are a performance-driven, inquisitive mind with the agility to adapt to ambiguity, you will fit right in. You should be eager to explore opportunities to build meaningful collaborations with stakeholders and aspire to create unique customer-centric solutions. Bias for action and a passion to conquer new frontiers in the AI space is at the heart of the Inception42 community.\n\nWhat Working At Inception42 Offers\n\nCulture: An open, diverse and inclusive environment with a global vision that encourages personal growth and focuses on ground-breaking, industry-first innovations.\n\nCareer: Outstanding learning, development & growth opportunities via structured training programs and innovative, high-tech projects.\n\nRewards: A competitive remuneration package with a host of perks including healthcare, education support, leave benefits and more.\n\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible."
   },
   {
    "id": "adnoc:33608",
@@ -1941,29 +2053,6 @@
    "url": "https://careers.majidalfuttaim.com/global/en/job/22575",
    "first_seen": "2026-12-03T16:13:27Z",
    "description": "JOB TITLE\nIdentity and Access Management Manager | MAF Global Solutions | Global Solutions UAE\n\nROLE SUMMARY\nThe Identity and Access Management Manager is responsible for developing and maintaining the organization's Identity Access Management (IAM) and Privilege Access Management (PAM) strategy, roadmap, and implementation plan, aligning it with business objectives and security best practices. This includes defining the future state of identity and access management and planning for its evolution.\n\nROLE PROFILE\n\n• IAM & PAM Strategy: Develop, implement, and enforce secure IAM/PAM policies, procedures, and controls aligned with least privilege and business requirements.\n• Identity Lifecycle Management: Manage end-to-end user and privileged identity lifecycle, including onboarding, provisioning, access changes, certifications, and offboarding.\n• Access Governance & Authentication: Implement and manage RBAC/ABAC, MFA, SSO, federation, access reviews, and strong authentication/authorization mechanisms.\n• Privileged Access Management: Oversee credential vaulting and rotation, privileged session monitoring/recording, JIT access, and break-glass/emergency access procedures.\n• IAM Operations & Security: Monitor IAM/PAM environments, investigate anomalies and incidents, remediate vulnerabilities, and lead identity-related incident response activities.\n• Technology & Automation: Design and operate enterprise IAM/IGA/PAM solutions such as SailPoint, CyberArk, and Delinea, with automation using workflows, PowerShell, or Python.\n• Compliance, Risk & Reporting: Ensure alignment with NIST, ISO 27001, CIS Controls, GDPR, SOC 2, and audit requirements; establish KPIs, metrics, logging, and reporting.\n• Leadership & Continuous Improvement: Lead IAM initiatives, vendors/MSPs, training, and stakeholder collaboration while continuously improving IAM capabilities, security, automation, and SLA performance.\n\nREQUIREMENTS\n\n• Leadership & Communication: Excellent leadership, interpersonal, teamwork, and communication skills, with the ability to explain technical concepts to non-technical stakeholders.\n• Analytical & Problem-Solving: Strong analytical, problem-solving, organizational, and time-management capabilities.\n• Proactive & Collaborative: Self-motivated, proactive, action-oriented, deadline-driven, and effective in collaborative team environments.\n• Professional Experience: 8+ years of experience working with multiple IAM solutions in large organizations, including 5+ years of hands-on global IDAM platform management.\n• Technical Delivery Experience: Proven experience managing IAM deployments, changes, and environments across Dev, Pre-Prod, Prod, SIT, and UAT, including testing and release processes.\n• Education & Certifications: Bachelor’s/Master’s degree in Computer Science, Engineering, Technology, or equivalent; preferred certifications include CIAM, CISM, CISSP, and ITIL.\n\nWHAT WE OFFER\n\n• At Majid Al Futtaim, we’re on a mission to create great moments, to spread happiness, to build, experiences that stay in our memories for a lifetime. We’re proud to say that over the past 27 years, we have built a reputation as a regional market leader in what we do. Join us!\n• Work in a friendly environment, where everyone shares positive vibes and excited about our future.\n• Work with over 45,000 diverse and talented colleagues, all guided by our Leadership Model."
-  },
-  {
-   "id": "ifs:744000164523720",
-   "source": "ifs",
-   "company": "IFS",
-   "via": "",
-   "title": "IFS Project Manager (IGT1)",
-   "field": "ERP & Business Apps",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Port City, Western Province, Sri Lanka"
-   ],
-   "workplace_type": "Hybrid",
-   "category": "Consulting",
-   "posted_date": "2026-12-01",
-   "summary": "",
-   "url": "https://jobs.smartrecruiters.com/ifs1/744000164523720",
-   "first_seen": "2026-12-02T12:11:16Z",
-   "description": "Job Description\nAbout the Client: Centric\n\nCentric Global is a growing technology company with offices in Kenya, Dubai, and Sri Lanka, specializing in ICT, enterprise applications, and digital transformation solutions.\n\nAs an IFS partner, Centric Global delivers IFS ERP solutions and supports organizations across various industries with implementation, consulting, optimization, and technology services. The company also partners with global technology providers including Microsoft, AWS, SUSE, Kaspersky, and Red Hat.\n\nWith a focus on innovation, regional growth, and customer success, Centric Global brings together talented technology professionals to deliver scalable solutions and create meaningful impact for clients across the region.\n\nJoin Centric Global and be part of a growing team delivering technology solutions that help businesses operate smarter and grow sustainably.\n\nAbout the role:\n\nAs a IFS Project Manager, you will be responsible for leading complex, end-to-end IFS Cloud implementation and transformation programs for enterprise clients across international markets. Working within a delivery-focused consultancy, you will play a key role in ensuring successful project execution in line with IFS implementation methodologies, managing scope, timelines, budgets, risks, and quality while delivering measurable business value and customer satisfaction.\n\nSuccess in this position requires strong ERP project management expertise, extensive experience in enterprise implementations, and the ability to lead cross-functional teams in complex, customer-facing environments. You will drive project delivery from initiation through go-live, establish effective project governance, manage senior stakeholder relationships and coordinate international delivery teams to ensure successful outcomes while maintaining strong commercial control and long-term client relationships.\n\nKey Responsibilities:\n\n•\nLead and manage end-to-end IFS Cloud implementation projects from initiation through go-live and hypercare, ensuring successful delivery within agreed scope, timelines, budgets, and quality standards.\n\n•\nDevelop and maintain comprehensive project plans, schedules, milestones and governance frameworks in alignment with IFS implementation methodologies and contractual commitments.\n\n•\nAct as the primary point of contact for clients and internal stakeholders, managing expectations, building strong relationships and ensuring effective communication across international and multicultural environments.\n\n•\nLead and coordinate cross-functional teams across functional, technical and integration workstreams, ensuring effective collaboration, clear accountability and timely delivery of project milestones.\n\n•\nProactively identify, assess, and manage project risks, issues, dependencies and change requests, evaluating their impact on project timelines, costs and contractual obligations.\n\n•\nManage project budgets, financial forecasts, resource costs and invoicing while maintaining commercial control and ensuring compliance with contractual commitments.\n\n•\nPlan, allocate, and coordinate project resources across workstreams, managing capacity, priorities and dependencies to meet project objectives and delivery commitments.\n\n•\nPrepare and deliver project status reports, financial updates and executive presentations, facilitate steering committee meetings and ensure timely escalation of critical issues and decisions.\n\n•\nMonitor project deliverables against agreed quality standards, business requirements and client expectations, ensuring successful solution delivery and realization of expected business benefits.\n\n•\nMotivate and support project teams, delegate responsibilities effectively, resolve conflicts and foster a collaborative, accountable, and results-driven delivery environment.\n\n•\nManage project delivery across multiple geographies, time zones and cultural environments, ensuring effective coordination between clients, consultants, and other delivery stakeholders.\n\nQualifications\nRequired Skills & Experience:\n\n•\nBachelor’s degree or equivalent qualification, preferably in Information Technology, Business Management, Project Management, or a related discipline.\n\n•\nProven experience managing medium to large-scale ERP implementation and transformation programmes, including end-to-end IFS implementations, in a project management or delivery leadership capacity.\n\n•\nStrong understanding of the ERP implementation lifecycle, project governance and Agile, Waterfall, or Hybrid delivery methodologies.\n\n•\nStrong understanding of IFS Cloud, IFS software, and service offerings.\n\n•\nExperience working across international delivery programmes and managing stakeholders across different cultures locations, and time zones.\n\n•\nExposure to IFS Cloud modules such as Supply Chain, Manufacturing, Finance, Procurement and Human Capital Management is preferred.\n\n•\nExperience working with Public Sector and Service Industry organisations is preferred.\n\n•\nStrong stakeholder management and client-facing communication skills, with the ability to work effectively across complex delivery environments.\n\n•\nProven ability to manage multiple stakeholders and priorities while maintaining scope, timelines, budgets, and delivery risks.\n\n•\nPrevious consultancy or customer-facing ERP delivery experience is preferred.\n\n•\nProfessional project management certification is preferred.\n\n•\nExcellent command of English, both written and spoken.\n\nAdditional Information\nWe champion flexibility and hybrid work options to support varying lifestyles and personal needs. At the same time, we value the power of in-person collaboration to build community, spark innovation, and strengthen connections. Our approach ensures you can work in ways that suit you best while still engaging with colleagues to share ideas and grow together. #LI-Hybrid #LI-DNP"
   },
   {
    "id": "syscolabs:R276777",
@@ -3476,29 +3565,6 @@
    "description": "The Amazon Saudi Arabia Marketplace team is seeking a talented, customer-obsessed Category Merchant Manager (CMM) to help shape the future of our Home and Electronics marketplace. This role offers a unique opportunity to own substantial portions of our rapidly expanding Home and Electronics category P&Ls while driving large-scale, high-visibility strategic projects across multiple teams.\n\nIn this position, you'll take ownership of significant portions of our fast-growing Home and Electronics category P&Ls, driving both top-line growth and bottom-line efficiency. But your impact will extend far beyond the numbers. You'll be the architect of strategic initiatives that redefine how third-party sellers engage with our Home and Electronics marketplace, crafting incentive frameworks that align seller success with customer satisfaction. Your influence will span across the organization, from collaborating with our Quality Assurance team to ensure the highest standards for electronics and home goods, to partnering with our Supply Chain experts to optimize the complex logistics of large home items and delicate electronics.\n\nThe ideal candidate for this role brings a wealth of retail experience in Home and Electronics, coupled with a forward-thinking approach to digital commerce. You'll leverage your deep understanding of both categories to curate an unparalleled selection for our customers in Saudi Arabia. Your analytical prowess will be put to the test as you dive deep into data, unearthing insights that inform category growth strategies and drive decision-making at the highest levels of the organization. Most importantly, you'll be a collaborative leader, adept at navigating cross-functional partnerships and influencing senior stakeholders across Amazon's vast ecosystem.\n\nThis is more than just a job – it's an opportunity to shape the future of Home and Electronics retail in the digital age within the Saudi Arabian market. You'll be at the intersection of technology, consumer behavior, and cultural preferences, developing expertise that spans from supply chain optimization to advanced analytics. If you're ready to bring your passion for Home and Electronics and your hunger for innovation to one of the world's most customer-centric companies, we want to hear from you. Join us in Saudi Arabia as we revolutionize the way the Kingdom shops for home goods and electronics.\n\nKey job responsibilities\n\nCATEGORY STRATEGIC PLANNING\n\n- Collaborate closely with Home and Electronics Leadership on planning and business strategy\n\n- Drive a best-in-class shopping experience for customers in Home and Electronics categories\n\n- Maximize unit sales and Gross Merchandise Sales (GMS) growth through timely analysis and action\n\n- Optimize assortments across various home goods and electronics product lines\n\n- Develop strategies to enhance seasonal offerings and stay ahead of technological trends\n\nBUSINESS DEVELOPMENT\n\n- Partner with Marketplace teams to identify and recruit strategic sellers in Home and Electronics\n\n- Focus on expanding category group selection offerings\n\n- Develop frameworks to onboard and support small to mid-size brands in both categories\n\n- Create incentive structures to attract top-tier national and international brands to the platform\n\nCX AND SX IMPROVEMENT\n\n- Innovate with our sellers to drive optimal customer experience across the Home and Electronics 3P business\n\n- Deploy the Amazon vision for Home and Electronics on the 3P side, ensuring seamless integration with 1P offerings\n\n- Ensure customer experience parity between 1P and 3P items in both categories\n\n- Collaborate with Quality Assurance teams to maintain highest standards for electronics and home goods\n\n- Work with Supply Chain to optimize delivery experience for large home items and delicate electronics\n\nA day in the life\n\nAs HL CMM, you'll drive strategic decision-making through data-driven insights and market analysis. Your day involves monitoring category performance metrics, collaborating with sellers to optimize their offerings, and working with cross-functional teams to enhance the customer shopping experience. Key activities include reviewing daily sales performance, conducting seller business reviews, participating in supply chain optimization meetings, and developing strategies to expand product lines and stay ahead of technological trends. You'll focus on maintaining high-quality standards for home goods and ensuring that electronics offerings meet the latest industry specifications and consumer demands.\n\nBasic qualifications\n- Bachelor's degree in Business Administration, Finance, Economics, Computer Science, or a related field\n\n- Knowledge of Microsoft Office including PowerPoint, Excel, and Word\n\n- Experience influencing internal and external stakeholders\n\n- Experience that includes strong analytical skills, attention to detail, and effective communication abilities, or experience in managing and troublshooting network\n\n- 4+ years of working cross functionally with non-tech teams experience\n\n- Experience that includes strong analytical skills, attention to detail, and effective communication abilities, or experience in software development\n\n- Experience with tools/systems to analyze data including Excel, Access, SQL or other data management systems\n\nPreferred qualifications\n- Master of Business Administration, or Associate's degree or above\n\n- Experience with strong project management skills and the ability to thrive in a fast-paced environment\n\n- Experience working with data analytics and using these metrics to identify problems, or experience communicating with a wide range of stakeholders, including colleagues and leadership\n\n- Experience leading cross-functional projects and managing large, complicated programs\n\n- Experience with P&L responsibility and delivering strong financial results\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
-   "id": "fortinet:24037",
-   "source": "fortinet",
-   "company": "Fortinet",
-   "via": "",
-   "title": "Systems Engineer - SASE",
-   "field": "Cybersecurity",
-   "country_code": "AE",
-   "country": "United Arab Emirates",
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "locations": [
-    "Dubai, Dubai, United Arab Emirates"
-   ],
-   "workplace_type": "",
-   "category": "",
-   "posted_date": "2026-11-16",
-   "summary": "Systems Engineer - SASE \n\nLocation – UAE (Dubai)                          \n\nWe are looking for a Systems Engineer to work closely with a sales representative in a defined territory. The Systems Engineer's main mission will be to support the sales organization in all technical matters regarding pre-sales, sales calls, and post-sales.",
-   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24037",
-   "first_seen": "2026-11-16T08:54:48Z",
-   "description": "Systems Engineer - SASE\n\nLocation – UAE (Dubai)\n\nWe are looking for a Systems Engineer to work closely with a sales representative in a defined territory. The Systems Engineer's main mission will be to support the sales organization in all technical matters regarding pre-sales, sales calls, and post-sales.\n\nWith us you will\n\n• Lead all technical aspects of a sales cycle with the Enterprise customers, from the initial RFIs, through to RFPs & RFQs when required. This includes the project management and active participation in POCs in partnership with the relevant teams both internally and within the customer and/or commercial partner.\n• Have the ability to listen and to understand the technical requirements of the customer, reading between the lines to build a solution which outperforms the competitor offering.\n• Be the primary technical point of contact for the customer(s) and partners in close collaboration with your sales partner.\n• Continuously strive to improve knowledge around the Fortinet products and solutions, along with maintaining a deep understanding of the competitive landscape and Fortinet’s ability to provide long lasting protection against the ever-evolving threats.\n• Collaborate with Regional Sales Managers and Regional Systems Engineers ensuring customers understand how to deliver value to their customers and partners with FortiSASE\n• Establish yourself as a trusted advisor to prospects and customers working with the Field Sales and Engineering teams\n• Deliver outstanding service and problem resolution to Fortinet customers\n• Have a strong ability to position Fortinet solutions to the customer, whether this be remotely or in person. This requires strong communication skills and the ability to confidently present through whiteboarding, technical white papers, technical plans or customer discussions.\n• Manage your time effectively when working on multiple deals simultaneously, ensuring a positive customer experience is maintained.\n• Maintain accurate activity, contact, and account technical information of all customers and prospects in our CRM (Salesforce).\n\nApply if you\n\n• Have a high aptitude for security technology, specifically encryption, authentication, with further knowledge of network security, intrusion detection, anti-virus, routing, switching, LAN and WAN being desirable. The CISSP accreditation would also be beneficial.\n• Previous experience in network security. Knowledgeable in the following technologies SASE, VPN, Firewall, Anti-Virus, Anti-Spam, Intrusion Prevention, and Content Filtering.\n• Strong analytical, communication and presentation skills to evaluate complex problems to find a systematic approach to gain a quick resolution\n• Ability to work independently with little direction – travel will be required in territory\n• Are currently or have previously worked in a pre-sales engineer role, managing end to end technical aspects of deals, through to technical closure.\n• Can demonstrate your problem solving skills and how this has impacted key wins within your current organisation.\n• Understand and can demonstrate your ability to build and maintain customer relationships, including your ability to effectively communicate technically to a range of both external and internal stakeholders.\n• Have a strong understanding of RADIUS, PKI, IKE, Certificates, L2TP, IPSEC, FIREWALL, 802.1Q, MD5, SSH, SSL, SHA1, DES, 3DES\n\nWhat you can expect from us\n\n• Excellent training and development opportunities, providing you with all the tools you need to be successful.\n• An open working environment, sharing knowledge and information collaboratively and transparently, with respect to everyone’s thoughts and opinions.\n• The opportunity to be part of an innovative, collaborative and winning team.\n• A competitive salary and incentive compensation package, including stock awards, health and welfare benefits.\n\nFrom the start, the Fortinet vision has been to deliver broad, truly integrated, high-performance security across the IT infrastructure. Today, we secure the largest enterprises, service providers and government organizations around the world.\n\nFortinet empowers its customers with intelligent, seamless protection across the expanding attack surface and the power to take on ever-increasing performance requirements of the borderless network – today and into the future. We have proven to be a truly innovative technology driven network security company with over 619 registered Global Patents. This is over 3 times more than our closest most innovative competitor!"
-  },
-  {
    "id": "g42:3464",
    "source": "g42",
    "company": "G42 · Inception42",
@@ -4004,29 +4070,6 @@
    "url": "https://careers.g42.ai/global/en/job/3492",
    "first_seen": "2026-11-02T22:33:19Z",
    "description": "Overview:\n\r\n\nThe Manager - AI & Automation is responsible for leading the design, development, deployment, governance, and continuous improvement of AI and automation capabilities within a multi-customer Managed Security Service Provider, or MSSP, Security Operations Center.\n\nThe role combines technical leadership, security operations, AI engineering, service management, customer engagement, and people management. The manager will lead a multidisciplinary team responsible for developing and operating AI agents, agentic workflows, security automation, SOAR playbooks, detection engineering solutions, and AI-assisted incident response capabilities.\n\nThe role has two primary areas of focus:\n\n• AI for Security: Applying AI, agents, automation, orchestration, and machine learning to improve alert triage, investigation, threat hunting, detection engineering, incident response, reporting, and SOC efficiency.\n• Security for AI: Protecting AI applications, agents, models, retrieval systems, APIs, tools, data, and supporting infrastructure against misuse, unauthorized access, data leakage, prompt injection, excessive agency, model manipulation, and supply-chain risks.\n\nThe manager is accountable for ensuring that AI-enabled SOC capabilities are secure, reliable, explainable, auditable, cost-effective, tenant-aware, and governed through appropriate Human-in-the-Loop and Human-on-the-Loop controls.\n\nResponsibilities:\n\r\n\nAI and Automation Service Leadership\n\n• • Translate the AI and automation strategy into roadmaps, engineering backlogs, delivery plans, and measurable outcomes.\n• Manage the delivery and continuous improvement of AI agents, agentic workflows, integrations, SOAR playbooks, and security automation.\n• Prioritize initiatives based on security value, customer impact, operational risk, analyst effort, scalability, complexity, and cost.\n\nVendor-Agnostic Agent Engineering\n\n• Lead the architecture and hands-on development of enterprise-grade AI agents and agentic workflows for security operations.\n• Build agents from scratch using a vendor-agnostic approach, avoiding unnecessary dependency on a single model provider, cloud platform, orchestration product, or security vendor.\n• Design solutions that allow models, tools, data sources, prompts, and orchestration components to be replaced or upgraded with limited impact.\n• Apply abstraction layers, standard interfaces, structured outputs, reusable tools, model gateways, and portable integration patterns.\n• Evaluate and select agent development frameworks based on the use case, security requirements, maintainability, performance, licensing, and operational cost.\n• Develop agents using common frameworks such as Agno, LangChain, LangGraph, Google Agent Development Kit, OpenAI Agents SDK, and Mastra.\n• Guide the design of single-agent and multi-agent architectures for triage, enrichment, investigation, threat hunting, detection engineering, case management, reporting, and response recommendations.\n• Ensure agents preserve customer context, tenant boundaries, evidence traceability, and decision history.\n• Integrate agents with SIEM, SOAR, EDR/XDR, NDR, cloud security, identity, email security, threat intelligence, vulnerability management, ITSM, and collaboration platforms.\n\nSecure Development and Production Operations\n\n• Establish secure development practices covering version control, peer review, automated testing, secrets management, CI/CD, staged deployment, change control, and rollback.\n• Define evaluation criteria for accuracy, groundedness, consistency, evidence quality, tool selection, action success, latency, resilience, security, and cost.\n• Ensure agents are tested against incomplete, ambiguous, conflicting, malicious, and customer-specific inputs.\n• Implement production safeguards such as execution boundaries, approval gates, rate limits, timeouts, circuit breakers, kill switches.\n\nQualifications:"
-  },
-  {
-   "id": "ifs:744000159100950",
-   "source": "ifs",
-   "company": "IFS",
-   "via": "",
-   "title": "Senior UX Designer - Research-Led (IGT1)",
-   "field": "UI/UX Design",
-   "country_code": "LK",
-   "country": "Sri Lanka",
-   "countries": [
-    "Sri Lanka"
-   ],
-   "locations": [
-    "Port City, Western Province, Sri Lanka"
-   ],
-   "workplace_type": "Hybrid",
-   "category": "Design",
-   "posted_date": "2026-11-02",
-   "summary": "",
-   "url": "https://jobs.smartrecruiters.com/ifs1/744000159100950",
-   "first_seen": "2026-11-02T22:33:19Z",
-   "description": "Job Description\nAbout the role:\n\nWe're looking for a UX Designer who thrives on understanding people. You're at your best when talking to users, uncovering their needs, and translating those insights into better products. Research isn't just part of your process, it's what drives your decisions.\n\nIn this role, you'll lead the research side of our design practice, from planning studies and running usability tests to uncovering insights that directly influence our product direction. You'll also help shape how AI can enhance research by making it faster, more scalable, and more effective, while ensuring that human judgment remains at the center of every decision.\n\nKey Responsibilities:\n\nWhat you'll do\n\n• Lead user research activities, including interviews, contextual inquiries, field studies, and usability testing (moderated and unmoderated).\n• Design and execute research plans that answer real product questions, from participant recruitment and study design to scripts, tasks, and analysis.\n• Turn qualitative and quantitative findings into clear insights, customer journeys, opportunities, and actionable recommendations.\n• Validate concepts, designs, and prototypes early and frequently, then measure success through post-release research.\n• Leverage AI throughout the research process, including transcription, tagging, clustering, synthesis, interview preparation, and test design, while critically evaluating outputs and safeguarding participant privacy.\n• Build and maintain a scalable research practice through templates, research repositories, standards, and shared ways of working.\n• Collaborate closely with product owners, developers, and designers in an agile environment, ensuring the voice of the user is represented in product decisions, refinements, and roadmap discussions.\n• Advocate for evidence-based decision making and help foster a culture of continuous learning and user-centered design.\n\nQualifications\n• 3+ years of experience in UX Research, or UX Design with a strong research focus.\n• A bachelor’s in Human-Computer Interaction (HCI), User Experience Design, Interaction Design, Design Research, or a related field. Equivalent practical experience will also be considered.\n• Strong expertise across a variety of research methods and the ability to choose the right approach for the problem at hand.\n• Proven ability to transform complex and sometimes ambiguous user feedback into compelling insights and clear recommendations.\n• Practical experience using AI tools to support research workflows, combined with a healthy skepticism and understanding of their limitations.\n• Solid understanding of research ethics, informed consent, accessibility, and data privacy regulations such as GDPR.\n• Strong prototyping and design skills, with experience using tools such as Figma to explore, test, and validate ideas.\n• Excellent communication and storytelling skills, enabling you to influence stakeholders across disciplines.\n• Fluency in English, both written and spoken.\n\nAdditional Information\nWe champion flexibility and hybrid work options to support varying lifestyles and personal needs. At the same time, we value the power of in-person collaboration to build community, spark innovation, and strengthen connections. Our approach ensures you can work in ways that suit you best while still engaging with colleagues to share ideas and grow together. #LI-Hybrid #LI-DNP"
   },
   {
    "id": "syscolabs:R273165",
